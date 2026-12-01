@@ -4,6 +4,7 @@
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "e-world-dai-star", "file": "e-world-dai-star.json", "releaseDate": "2026-07-06" },
     { "id": "e-sao-alternative-ggo", "file": "e-sao-alternative-ggo.json", "releaseDate": "2026-06-08" },
     { "id": "p-rezero-season2-249", "file": "p-rezero-season2-249.json", "releaseDate": "2026-03-02" },
     { "id": "p-hokuto-no-ken-bokyosei", "file": "p-hokuto-no-ken-bokyosei.json", "releaseDate": "2023-05-08" },
