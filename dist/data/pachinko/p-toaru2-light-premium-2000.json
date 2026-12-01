@@ -1,0 +1,327 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "p-toaru2-light-premium-2000",
+  "officialNameJa": "Pとある魔術の禁書目録2 Light PREMIUM 2000 ver.",
+  "nameKo": "P 어떤 마술의 금서목록 2 Light PREMIUM 2000 ver.",
+  "aliases": [
+    "とある魔術の禁書目録2 Light PREMIUM 2000",
+    "禁書目録2 ライトプレミアム",
+    "禁書2 甘デジ",
+    "禁書目録2 99",
+    "금서목록2 라이트 프리미엄",
+    "금서목록 2 아마데지"
+  ],
+  "modelCode": "Pとある魔術の禁書目録2 Light JWX",
+  "machineType": "pachinko",
+  "format": "P",
+  "maker": "JFJ",
+  "brand": "JFJ",
+  "releaseDate": "2025-02-03",
+  "probabilities": {
+    "base": "1/99.9",
+    "symbolHit": null,
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/68.0"
+  },
+  "rush": {
+    "nameJa": "最強激突(ヒーローズRUSH)",
+    "type": "ST70回転→ラッキートリガー(最強領域・ST162回転)",
+    "entryRatePercent": 50,
+    "totalEntryRatePercent": 50,
+    "continuationRatePercent": 65,
+    "spins": 70,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "初当り(約200個)の50%が最強激突(ST70回転)に突入、残り50%は時短なしで通常に戻る",
+      "最強激突はST70回転・当選確率1/68.0(電チューロング開放確率)・継続率約65%",
+      "最強激突中の大当りの約11.0%が最強領域チャレンジBONUS(約2,000個)でラッキートリガーが発動する",
+      "ラッキートリガー(最強領域)はST162回転・継続率約91%・獲得期待出玉約11,844個"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約200個(時短なし)",
+        "payoutBalls": 200,
+        "ratePercent": 50,
+        "destination": "통상",
+        "confidence": "official",
+        "notes": [
+          "禁書目録チャレンジBONUS(偶数図柄)",
+          "RUSH 없음"
+        ]
+      },
+      {
+        "label": "約200個＋RUSH",
+        "payoutBalls": 200,
+        "ratePercent": 50,
+        "destination": "最強激突",
+        "confidence": "official",
+        "notes": [
+          "ST70回転",
+          "とある魔術の幻想BONUS(奇数図柄)는 ST로 이동(p-town)"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約2000個＋最強領域(LT)",
+        "payoutBalls": 2000,
+        "ratePercent": 11,
+        "destination": "最強領域(ラッキートリガー)",
+        "confidence": "official",
+        "notes": [
+          "最強領域チャレンジBONUS(演出成功)",
+          "特図2大当り2回分の出玉の合計値・V入賞が条件"
+        ]
+      },
+      {
+        "label": "約1150個＋ST継続",
+        "payoutBalls": 1150,
+        "ratePercent": 44.5,
+        "destination": "最強激突継続",
+        "confidence": "official",
+        "notes": [
+          "最強領域チャレンジBONUS(演出失敗)",
+          "特図2大当り2回分の出玉の合計値・V入賞が条件"
+        ]
+      },
+      {
+        "label": "約300個＋ST継続",
+        "payoutBalls": 300,
+        "ratePercent": 44.5,
+        "destination": "最強激突継続",
+        "confidence": "official",
+        "notes": [
+          "禁書目録BONUS"
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 17.9,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4728",
+    "checkedAt": "2026-12-01"
+  },
+  "gameFlow": [
+    "通常時の大当り確率は1/99.9(特図1小当りからのV当りの確率・V入賞が条件)",
+    "初当りは約200個。50%が最強激突(ヒーローズRUSH・ST70回転)に突入し、50%は時短なしで通常に戻る",
+    "最強激突の継続率は約65%。大当りの約11.0%が最強領域チャレンジBONUS(約2,000個)でラッキートリガーが発動",
+    "最強領域(ラッキートリガー)はST162回転・継続率約91%。大当りは約300個・約1,150個・約2,000個"
+  ],
+  "notes": [
+    "藤商事 공식 사이트(fujimarukun.co.jp/products/machine/p_toaru2ama/sp/)의 '스펙'(09-pc.png)·'게임 플로우'(04-pc.png) 이미지를 직접 읽어 확인했다: 통상 시 1/99.9 · RUSH 돌입률 50% · 상품구 1&1&2&4&10 · 카운트 5C·10C · 통상 시 배분 200개 통상 50% / 200개 최강 격돌 50%, 최강 격돌 1/68.0 · 70회 · 계속률 약 65%(2000개 약 11.0% / 300개 약 44.5% / 1150개 약 44.5%), 최강 영역 1/68.0 · 162회 · 계속률 약 91% · 기대 출옥 약 11,844개(같은 배분). 공식은 컴플리트 기능 탑재라고 안내한다.",
+    "p-town 대당첨 비율 이미지(hit_rate.jpg)의 값(통상 시 200개 시단 없음 50% / ST70회 50%, 최강 격돌 중 300개 약 44.5% · 1150개 약 44.5% · 2000개 ST162회 약 11.0%, 최강 영역 중 같은 배분)과 공식 값이 모두 일치한다. 각 표의 합계는 100%다.",
+    "공식 페이지 제목은 'Light PREMIUM 2000 ver.'이며 p-town 제목은 'Light PREMIUM 2000 ver.'(공백 포함)·P-WORLD 제목은 'LightPREMIUM2000ver.'(공백 없음)로 표기 차이만 있다. 型式은 p-town 기준 'Pとある魔術の禁書目録2 Light JWX'이고 같은 기종이다.",
+    "'RUSH 돌입 50%'는 초당첨(약 200개) 후 최강 격돌(ST70회전)에 돌입하는 비율이다(p-town은 RUSH 돌입률 50%로 표기). 실질 확률은 통상 시 1/99.9, 최강 격돌·최강 영역 중 1/68.0(전동 튤립 롱 개방 확률)이다.",
+    "공식 스펙 이미지의 '禁書目録チャレンジBONUS'는 통상 시 짝수 도안·약 200개로 통상 또는 ST로 이동, 'とある魔術の幻想BONUS'는 홀수 도안·약 200개로 ST로 이동한다(p-town 대당첨 종류). 어느 쪽이든 초당첨의 50%만 RUSH에 들어가는 점은 공식 스펙 이미지의 배분과 같다.",
+    "보더 17.9회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 1,403개(p-town 산출, 컴플리트 기능 미고려). 제조사 공식 값이 아니다. 유타임(遊タイム)은 탑재하지 않았다.",
+    "한국어명 `P 어떤 마술의 금서목록 2 Light PREMIUM 2000 ver.`와 용어(최강 격돌·최강 영역·러키 트리거·금서목록 챌린지 BONUS 등)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "藤商事 公式製品ページ(Pとある魔術の禁書目録2 Light PREMIUM 2000ver.)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/p_toaru2ama/sp/",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "藤商事 公式 スペック画像(번역 이미지 원본)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/p_toaru2ama/sp/img/09-pc.png",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "藤商事 公式 ゲームフロー画像(번역 이미지 원본)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/p_toaru2ama/sp/img/04-pc.png",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "p-town 機種情報(ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/4728",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10192",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-01",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/toaru2-light2000/machine.png",
+      "alt": "JFJ Pとある魔術の禁書目録2 Light PREMIUM 2000 ver. 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10192"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 스펙",
+        "title": "통상 시·최강 격돌·최강 영역 스펙과 배분",
+        "url": "./assets/images/official/toaru2-light2000/spec-ko.png",
+        "alt": "藤商事 공식 제품 페이지 스펙 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상 시 → 최강 격돌 → 최강 영역",
+        "url": "./assets/images/official/toaru2-light2000/flow-ko.png",
+        "alt": "藤商事 공식 제품 페이지 게임 플로우 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/99.9",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "50%",
+        "label": "RUSH 돌입"
+      },
+      {
+        "value": "65%",
+        "label": "RUSH 계속(약)"
+      },
+      {
+        "value": "91%",
+        "label": "LT 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초당첨 배분 (약 200개)",
+        "source": "initial",
+        "centerValue": "50%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "RUSH 중 배분 (최강 격돌·최강 영역 공통)",
+        "source": "rush",
+        "centerValue": "11%",
+        "centerLabel": "2000개(LT)"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "P 어떤 마술의 금서목록 2 Light PREMIUM 2000 ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/99.9 · 초당첨은 약 200개"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 200개",
+          "description": "시단 없음",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        },
+        {
+          "rate": "50%",
+          "title": "약 200개 + RUSH",
+          "description": "최강 격돌 돌입\nST 70회전",
+          "route": "RUSH",
+          "tone": "rush"
+        }
+      ],
+      "mergeLabel": "RUSH 돌입 50%",
+      "rush": {
+        "eyebrow": "ST",
+        "title": "최강 격돌",
+        "detail": "ST 70회전 · 계속률 약 65% · 대당첨 1/68.0"
+      },
+      "rushConnector": "ST 중 대당첨",
+      "rushAriaLabel": "최강 격돌 중 대당첨 결과 3가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 11.0%",
+          "title": "약 2,000개",
+          "description": "최강 영역 챌린지 BONUS\n연출 성공으로 LT 발동",
+          "route": "→ 최강 영역(LT)",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 44.5%",
+          "title": "약 1,150개",
+          "description": "최강 영역 챌린지 BONUS\n연출 실패",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 44.5%",
+          "title": "약 300개",
+          "description": "금서목록 BONUS",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        }
+      ],
+      "secondaryConnector": "LT 발동",
+      "secondaryRush": {
+        "eyebrow": "ST",
+        "title": "최강 영역(LT)",
+        "detail": "ST 162회전 · 계속률 약 91% · 기대 출옥 약 11,844개"
+      },
+      "secondaryRushConnector": "ST 중 대당첨",
+      "secondaryAriaLabel": "최강 영역 중 대당첨 결과 3가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "약 11.0%",
+          "title": "약 2,000개",
+          "description": "최강 영역 챌린지 BONUS",
+          "route": "↻ 계속 / 종료",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 44.5%",
+          "title": "약 1,150개",
+          "description": "최강 영역 챌린지 BONUS",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 44.5%",
+          "title": "약 300개",
+          "description": "금서목록 BONUS",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "RUSH 중 대당첨 배분은 최강 격돌·최강 영역 모두 같다(2,000개 약 11.0% · 1,150개 약 44.5% · 300개 약 44.5%). 전동 튤립 경유 대당첨은 V 입상이 조건이며 2,000·1,150개는 대당첨 2회분 합계 · 컴플리트 기능 탑재"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "1/99.9 확률의 대당첨을 노립니다. 초당첨은 약 200개이며, 50%가 최강 격돌(ST 70회전)에 돌입하고 50%는 시단 없이 통상으로 돌아갑니다."
+      },
+      {
+        "phase": "STEP 02 · 최강 격돌",
+        "title": "ST 70회·계속률 약 65%",
+        "description": "ST 70회전 동안 대당첨(1/68.0)을 노립니다. 대당첨은 약 300개 44.5%, 약 1,150개 44.5%, 약 2,000개 11.0%이며 2,000개(최강 영역 챌린지 BONUS 성공)가 되면 LT가 발동합니다."
+      },
+      {
+        "phase": "STEP 03 · 최강 영역(LT)",
+        "title": "ST 162회·계속률 약 91%",
+        "description": "LT가 발동하면 ST 162회전·계속률 약 91%의 최강 영역으로 이어집니다. 배분은 최강 격돌과 같고, 돌입 시 획득 기대 출옥은 약 11,844개입니다."
+      }
+    ]
+  }
+}
