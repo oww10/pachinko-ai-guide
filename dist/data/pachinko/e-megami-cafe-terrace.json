@@ -1,0 +1,298 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-megami-cafe-terrace",
+  "officialNameJa": "e女神のカフェテラス",
+  "nameKo": "e 여신의 카페테라스",
+  "aliases": [
+    "女神のカフェテラス",
+    "女神のカフェテラス スマパチ",
+    "女神のカフェテラス LT",
+    "女カフェ",
+    "여신의 카페테라스",
+    "여신 카페테라스 스마파치"
+  ],
+  "modelCode": "e女神のカフェテラスJLZ",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "JFJ",
+  "brand": "JFJ",
+  "releaseDate": "2025-08-18",
+  "probabilities": {
+    "base": "1/399",
+    "symbolHit": null,
+    "charge": "1/2721",
+    "highState": null,
+    "rushHit": "1/73"
+  },
+  "rush": {
+    "nameJa": "女神の交響曲TIME(ラッキートリガー3.0プラス)",
+    "type": "ST100回転",
+    "entryRatePercent": 40,
+    "totalEntryRatePercent": 40,
+    "continuationRatePercent": 75,
+    "spins": 100,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "図柄揃い(約300個・BIGスタート)の約40%が女神の交響曲TIME(ラッキートリガー)に突入、約60%は時短なしで通常に戻る",
+      "女神の交響曲TIMEはST100回転・当選確率1/73(電チューロング開放確率)・LT継続率約75%",
+      "右打ち中の大当りは約1,500個25%・約3,000個50%・約4,500個+α 25%(3,000個以上の比率約75%)",
+      "初回の女神の交響曲TIME突入時の大当りは約4,500個のみ(+αなし・吐息CHANCEなし)"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約300個(時短なし)",
+        "payoutBalls": 300,
+        "ratePercent": 60,
+        "destination": "통상",
+        "confidence": "official",
+        "notes": [
+          "女神のカフェテラスBONUS(7図柄以外)",
+          "RUSH 없음"
+        ]
+      },
+      {
+        "label": "約300個＋LT",
+        "payoutBalls": 300,
+        "ratePercent": 40,
+        "destination": "女神の交響曲TIME",
+        "confidence": "official",
+        "notes": [
+          "ST100回転",
+          "7図柄揃い·ハーレムチャレンジ成功·TERRACE Charge昇格 포함"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約4500個＋α",
+        "payoutBalls": 4500,
+        "ratePercent": 25,
+        "destination": "女神の交響曲TIME継続",
+        "confidence": "official",
+        "notes": [
+          "特図2大当り3回分以上の出玉の合計値・V入賞が条件",
+          "LT初回は4500個(+αなし)"
+        ]
+      },
+      {
+        "label": "約3000個",
+        "payoutBalls": 3000,
+        "ratePercent": 50,
+        "destination": "女神の交響曲TIME継続",
+        "confidence": "official",
+        "notes": [
+          "特図2大当り2回分の出玉の合計値・V入賞が条件"
+        ]
+      },
+      {
+        "label": "約1500個",
+        "payoutBalls": 1500,
+        "ratePercent": 25,
+        "destination": "女神の交響曲TIME継続",
+        "confidence": "official",
+        "notes": [
+          "V当りはV入賞が条件"
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 27.4,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4848",
+    "checkedAt": "2026-12-01"
+  },
+  "gameFlow": [
+    "通常時の図柄揃い確率は1/399(TERRACE CHARGEからの突入を含む大当り確率は1/348)・TERRACE CHARGE確率は1/2721",
+    "図柄揃いは約300個(BIGスタート)。約40%が女神の交響曲TIME(LT)に突入し、約60%は時短なしで通常に戻る",
+    "女神の交響曲TIMEはST100回転・当選確率1/73・LT継続率約75%",
+    "右打ち中の大当りは約1,500個25%・約3,000個50%・約4,500個+α 25%。4,500個獲得で吐息CHANCE(成功率約25%)が発生し、成功すると超Wedding BONUSで上乗せ"
+  ],
+  "notes": [
+    "藤商事 공식 사이트(fujimarukun.co.jp/products/machine/e_megami/sp/)의 '스펙①②'(02-pc.png)·'전체 게임 플로우'(03-pc.png)·'RUSH 중 BONUS'(05-pc.png) 이미지를 직접 읽어 확인했다: 도안 정렬 확률 1/399(※대당첨 확률은 1/348, TERRACE CHARGE에서의 돌입 포함) · LT 돌입률 약 40% · TERRACE CHARGE 확률 1/2721(돌입 당첨 제외) · 300개 · 상품구 1&1&5&15 · 카운트 10C · 도안 정렬 시 통상 약 60% / 여신의 교향곡 TIME 약 40%(출옥 300개), 여신의 교향곡 TIME 당첨 확률 1/73 · 100회 · LT 계속률 약 75%, 우타 시 1,500개 약 25% / 3,000개 약 50% / 4,500개+α 약 25%.",
+    "공식 값은 p-town 대당첨 비율 이미지(hit_rate.jpg)의 값(통상 시 도안 정렬 300개 시단 없음 약 60% / ST100회전 약 40%, 우타 중 1500개 약 25% · 3000개 약 50% · 4500개+α 약 25%)과 모두 일치한다. 각 표의 합계는 100%다.",
+    "'1/399'는 도안 정렬 확률이다. 공식·p-town 모두 TERRACE CHARGE(1/2721)에서의 돌입을 포함한 대당첨 확률은 1/348로 따로 표기한다. 이 페이지의 기본 확률은 도안 정렬 확률 1/399를 사용하고, TERRACE CHARGE 확률을 별도 필드(charge)에 1/2721로 둔다.",
+    "TERRACE CHARGE(아이콘 정지·약 300개)는 통상 또는 승격 시 여신의 교향곡 TIME으로 이동한다. 'LT 돌입률 약 40%'는 7도안 정렬·하렘 챌린지 성공·TERRACE CHARGE 승격 등을 모두 합친 값이다(공식). 4,500개 이상 비율은 약 25%, 3,000개 이상 비율은 약 75%다.",
+    "4,500개 BONUS를 얻으면 숨결 CHANCE(성공률 약 25%)가 발생하고 성공하면 초 Wedding BONUS로 합계 6,000개 약 25% / 7,500개 약 50% / 9,000개 이상 약 25%가 된다(p-town). LT 첫 회 대당첨에서는 숨결 CHANCE가 발생하지 않으며 첫 4,500개에는 +α가 없다.",
+    "보더 27.4회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 3,618개(p-town 산출, 컴플리트 기능 미고려). 제조사 공식 값이 아니다. 유타임(遊タイム)은 탑재하지 않았다.",
+    "한국어명 `e 여신의 카페테라스`와 용어(여신의 교향곡 TIME·숨결 CHANCE·초 Wedding BONUS·도안 정렬 등)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "藤商事 公式製品ページ(e女神のカフェテラス)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_megami/sp/",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "藤商事 公式 スペック画像(번역 이미지 원본)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_megami/sp/img/02-pc.png",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "藤商事 公式 ゲームフロー画像(번역 이미지 원본)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_megami/sp/img/03-pc.png",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "藤商事 公式 RUSH中のBONUS画像(번역 이미지 원본)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_megami/sp/img/05-pc.png",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "p-town 機種情報(ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/4848",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10311",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-01",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/megami-cafe/machine.png",
+      "alt": "JFJ e女神のカフェテラス 스마파치 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10311"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 스펙",
+        "title": "통상 시·여신의 교향곡 TIME 스펙과 배분",
+        "url": "./assets/images/official/megami-cafe/spec-ko.png",
+        "alt": "藤商事 공식 제품 페이지 스펙 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 게임 플로우",
+        "title": "도안 정렬 → 여신의 교향곡 TIME(LT)",
+        "url": "./assets/images/official/megami-cafe/flow-ko.png",
+        "alt": "藤商事 공식 제품 페이지 게임 플로우 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 RUSH 중 BONUS",
+        "title": "4500 BONUS와 숨결 CHANCE",
+        "url": "./assets/images/official/megami-cafe/bonus-ko.png",
+        "alt": "藤商事 공식 제품 페이지 RUSH 중 BONUS 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/399",
+        "label": "도안 정렬 확률"
+      },
+      {
+        "value": "40%",
+        "label": "LT 돌입(약)"
+      },
+      {
+        "value": "75%",
+        "label": "LT 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "도안 정렬 배분 (약 300개)",
+        "source": "initial",
+        "centerValue": "40%",
+        "centerLabel": "LT 돌입"
+      },
+      {
+        "title": "우타 중 배분 (여신의 교향곡 TIME)",
+        "source": "rush",
+        "centerValue": "50%",
+        "centerLabel": "3000개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 여신의 카페테라스 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "도안 정렬 1/399 · 대당첨 1/348 · BIG 스타트(약 300개)"
+      },
+      "initialConnector": "도안 정렬",
+      "initialAriaLabel": "도안 정렬 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 60%",
+          "title": "약 300개",
+          "description": "시단 없음",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        },
+        {
+          "rate": "약 40%",
+          "title": "약 300개 + LT",
+          "description": "여신의 교향곡 TIME 돌입\nST 100회전",
+          "route": "LT",
+          "tone": "rush"
+        }
+      ],
+      "mergeLabel": "LT 돌입 약 40%",
+      "rush": {
+        "eyebrow": "ST",
+        "title": "여신의 교향곡 TIME",
+        "detail": "ST 100회전 · 계속률 약 75% · 당첨 1/73"
+      },
+      "rushConnector": "ST 중 대당첨",
+      "rushAriaLabel": "여신의 교향곡 TIME 중 대당첨 결과 3가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 25%",
+          "title": "약 1,500개",
+          "description": "V 입상이 조건",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 50%",
+          "title": "약 3,000개",
+          "description": "대당첨 2회분 합계",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 25%",
+          "title": "약 4,500개+α",
+          "description": "대당첨 3회분 이상 합계\n숨결 CHANCE 약 25%",
+          "route": "↻ 계속 / 종료",
+          "tone": "premium"
+        }
+      ],
+      "loopNote": "3,000개 이상 비율 약 75% · 4,500개 이상 비율 약 25%. 4,500개 획득 시 숨결 CHANCE(성공률 약 25%)로 초 Wedding BONUS 상승(6,000/7,500/9,000개 이상). LT 첫 회는 4,500개(+α·숨결 CHANCE 없음) · 컴플리트 기능 탑재"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "도안 정렬 노리기",
+        "description": "도안 정렬 확률 1/399(TERRACE CHARGE 포함 대당첨 1/348)를 노립니다. 도안 정렬은 약 300개이며, 약 40%가 여신의 교향곡 TIME(LT)에 돌입하고 약 60%는 시단 없이 통상으로 돌아갑니다."
+      },
+      {
+        "phase": "STEP 02 · 여신의 교향곡 TIME",
+        "title": "ST 100회·계속률 약 75%",
+        "description": "ST 100회전 동안 당첨 1/73을 노립니다. 대당첨은 약 1,500개 25%, 약 3,000개 50%, 약 4,500개+α 25%이며, 4,500개를 얻으면 숨결 CHANCE로 출옥이 더 늘어날 수 있습니다."
+      }
+    ]
+  }
+}

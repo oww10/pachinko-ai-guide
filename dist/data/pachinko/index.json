@@ -4,6 +4,7 @@
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "e-megami-cafe-terrace", "file": "e-megami-cafe-terrace.json", "releaseDate": "2025-08-18" },
     { "id": "p-toaru2-light-premium-2000", "file": "p-toaru2-light-premium-2000.json", "releaseDate": "2025-02-03" },
     { "id": "p-ring3-amadeji", "file": "p-ring3-amadeji.json", "releaseDate": "2024-11-05" },
     { "id": "e-bancho-otoko-no-itadaki-99", "file": "e-bancho-otoko-no-itadaki-99.json", "releaseDate": "2026-08-03" },
