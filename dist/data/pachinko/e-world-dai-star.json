@@ -1,0 +1,286 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-world-dai-star",
+  "officialNameJa": "eワールドダイスター",
+  "nameKo": "e 월드 다이스타",
+  "aliases": [
+    "ワールドダイスター",
+    "ワルスタ",
+    "スマパチ ワールドダイスター",
+    "ラッキートリガー ワルスタ",
+    "월드 다이스타",
+    "와루스타"
+  ],
+  "modelCode": "e/ワールドダイスター/L04",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "大都技研",
+  "brand": "大都技研",
+  "releaseDate": "2026-07-06",
+  "probabilities": {
+    "base": "1/159.9",
+    "symbolHit": null,
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/3.5"
+  },
+  "rush": {
+    "nameJa": "ワールドダイスターRUSH(LT)",
+    "type": "LT・ST7回転",
+    "entryRatePercent": 25,
+    "totalEntryRatePercent": 25,
+    "continuationRatePercent": 91,
+    "spins": 7,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "初当りはBONUS(約710個)で、演出(チャレンジ)に成功した25%がRUSH(ラッキートリガー)に突入、75%は時短なしで通常に戻る",
+      "ワールドダイスターRUSHはST7回転のショートSTで、実質大当り確率1/3.5・継続率約91%",
+      "RUSH中の大当りは300個90%・5050個10%(5050個=1500個+710個×5)",
+      "RUSH中は大当りがすべて出玉あり。特殊演出が発生すると超演激BONUSで5050個の上乗せがある"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約710個(時短なし)",
+        "payoutBalls": 710,
+        "ratePercent": 75,
+        "destination": "통상",
+        "confidence": "official",
+        "notes": [
+          "RUSH 없음",
+          "시단 없음"
+        ]
+      },
+      {
+        "label": "約710個＋RUSH",
+        "payoutBalls": 710,
+        "ratePercent": 25,
+        "destination": "ワールドダイスターRUSH",
+        "confidence": "official",
+        "notes": [
+          "ST7回転"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約5050個＋RUSH",
+        "payoutBalls": 5050,
+        "ratePercent": 10,
+        "destination": "RUSH継続",
+        "confidence": "official",
+        "notes": [
+          "超演激ワールドダイスターBONUS5050",
+          "1500個+710個×5回"
+        ]
+      },
+      {
+        "label": "約300個＋RUSH",
+        "payoutBalls": 300,
+        "ratePercent": 90,
+        "destination": "RUSH継続",
+        "confidence": "official",
+        "notes": [
+          "BONUS"
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 16.7,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5041",
+    "checkedAt": "2026-12-01"
+  },
+  "gameFlow": [
+    "通常時の大当り確率は1/159.9(右打ち中の実質確率は1/3.5)",
+    "初当りはBONUS(約710個)で、チャレンジ演出に成功した25%がRUSHに突入。失敗(75%)は時短なしで通常に戻る",
+    "ワールドダイスターRUSH(ST7回転・継続率約91%)は小出玉(300個)を高継続で積み重ねるショートST",
+    "RUSH中の大当りの10%が超演激BONUS(5050個)。特殊演出が発生すると5050個を上乗せ"
+  ],
+  "notes": [
+    "대도기연 공식 제품 페이지(daitogiken.com/contents/product/pachinko/wds/info.html)의 기본 정보 이미지(info1_basic.jpg)를 직접 읽어 확인했다: 통상 시 1/159.9 · RUSH 중 1/3.5 · RUSH 돌입률 25% · RUSH 횟수 7회 · RUSH 계속률 약 91% · 카운트 10C · 상품구 1&4&14&15, 통상 시 배분 710개+RUSH 25% / 710개 75%, RUSH 중 5050개 10% / 300개 90%(5050개 = 1500개+710개×5).",
+    "공식 이미지의 배분은 p-town 대당첨 비율 이미지(hit_rate.jpg)의 값(헤소 710개 ST7회전 25% / 시단 없음 75%, 전동 튤립 5050개 10% / 300개 90%)과 모두 일치한다. 각 표의 합계는 100%다.",
+    "RUSH 계속률 약 91%는 7회전 동안 1/3.5를 한 번이라도 맞출 확률(약 90.5%)과 일치한다. RUSH 돌입 25%는 '연출(챌린지) 성공률'이며 초당첨 BONUS(710개) 후 챌린지 연출로 고지된다.",
+    "게임 플로우 이미지의 '특수 연출이 발생하면…!?'은 RUSH 중 超演激BONUS 10100(5050개+5050개 상승)을 가리키며, p-town에는 '출옥 5050개를 상승'으로만 기재돼 별도 확률 정보는 없다. 이 페이지는 확률을 추정하지 않고 설명만 적었다.",
+    "공식 사이트의 나머지 이미지(info3·4·7·8)는 연출·RUSH 모드·커스텀 소개라 번역하지 않았다.",
+    "보더 16.7회전/1,000엔(등가)은 p-town 산출값이며 이 기종은 전지원 중 출옥 증감 없음, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 2,399개(p-town 산출, 컴플리트 기능 미고려). 제조사 공식 값이 아니다.",
+    "P-WORLD ID 10507이 파칭코판이며, 10517은 같은 제목의 슬롯(스마스로)판이라 별개 기종이다. 유타임(遊タイム)은 탑재하지 않았다.",
+    "한국어명 `e 월드 다이스타`와 용어(월드 다이스타 RUSH·초연격 BONUS·챌린지·센스 등)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "大都技研 公式製品ページ(ワールドダイスター)",
+      "url": "https://www.daitogiken.com/contents/product/pachinko/wds/info.html",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "大都技研 公式 基本情報画像(번역 이미지 원본)",
+      "url": "https://www.daitogiken.com/contents/product/pachinko/wds/img/info/info1_basic.jpg",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "大都技研 公式 ゲームフロー画像(번역 이미지 원본)",
+      "url": "https://www.daitogiken.com/contents/product/pachinko/wds/img/info/info2_gameflow.jpg",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "p-town 機種情報(ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5041",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10507",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-01",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/world-dai-star/machine.png",
+      "alt": "大都技研 eワールドダイスター 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10507"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 기본 정보",
+        "title": "확률·RUSH·대당첨 배분",
+        "url": "./assets/images/official/world-dai-star/basic-ko.png",
+        "alt": "대도기연 공식 기본 정보 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상시·BONUS·월드 다이스타 RUSH",
+        "url": "./assets/images/official/world-dai-star/gameflow-ko.png",
+        "alt": "대도기연 공식 게임 플로우 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 BONUS 안내",
+        "title": "710개·RUSH 돌입 25%·챌린지 4종",
+        "url": "./assets/images/official/world-dai-star/bonus-ko.png",
+        "alt": "대도기연 공식 BONUS 안내 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 RUSH(LT) 안내",
+        "title": "7회·계속률 약 91%·최대 5050개",
+        "url": "./assets/images/official/world-dai-star/rush-ko.png",
+        "alt": "대도기연 공식 RUSH 안내 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/159.9",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "25%",
+        "label": "RUSH 돌입"
+      },
+      {
+        "value": "91%",
+        "label": "RUSH 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초당첨 배분 (BONUS 710개)",
+        "source": "initial",
+        "centerValue": "25%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "RUSH 중 배분",
+        "source": "rush",
+        "centerValue": "10%",
+        "centerLabel": "5050개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 월드 다이스타 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/159.9 · 초당첨은 BONUS(약 710개)"
+      },
+      "initialConnector": "초당첨 BONUS",
+      "initialAriaLabel": "초당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "75%",
+          "title": "약 710개",
+          "description": "챌린지 실패\n시단 없음",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        },
+        {
+          "rate": "25%",
+          "title": "약 710개 + RUSH",
+          "description": "챌린지 성공\n월드 다이스타 RUSH",
+          "route": "RUSH",
+          "tone": "rush"
+        }
+      ],
+      "mergeLabel": "RUSH 돌입 25%",
+      "rush": {
+        "eyebrow": "LT",
+        "title": "월드 다이스타 RUSH",
+        "detail": "ST 7회전 · 계속률 약 91% · 실질 대당첨 1/3.5"
+      },
+      "rushConnector": "RUSH 중 대당첨",
+      "rushAriaLabel": "RUSH 중 대당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "10%",
+          "title": "초연격 BONUS 5050",
+          "description": "약 5,050개\n1,500개 + 710개 × 5",
+          "route": "↻ 계속 / 종료",
+          "tone": "premium"
+        },
+        {
+          "rate": "90%",
+          "title": "BONUS",
+          "description": "약 300개",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "RUSH 중 대당첨 배분이며 모든 대당첨은 출옥이 있다. 특수 연출이 발생하면 5,050개를 상승(초연격 BONUS 10100)"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "1/159.9 확률의 대당첨을 노립니다. 초당첨은 BONUS(약 710개)이며, 이후 챌린지 연출에 성공하면 RUSH로 이어집니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨 판정",
+        "title": "RUSH 돌입 25% / 통상 75%",
+        "description": "BONUS 후 챌린지 연출(일격·연타·주곤·유성 4종) 성공 25%는 RUSH에 돌입하고, 75%는 시단 없이 통상으로 돌아갑니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "ST 7회·계속률 약 91%",
+        "description": "ST 7회전의 쇼트 ST이며 대당첨은 300개 90%, 5,050개 10%입니다. 5,050개는 1,500개+710개×5이고, 특수 연출이 발생하면 5,050개를 상승합니다."
+      }
+    ]
+  }
+}
