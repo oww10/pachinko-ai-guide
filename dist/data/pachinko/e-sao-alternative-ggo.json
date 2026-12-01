@@ -1,0 +1,392 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-sao-alternative-ggo",
+  "officialNameJa": "eソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+  "nameKo": "e 소드 아트 온라인 얼터너티브 건게일 온라인",
+  "aliases": [
+    "SAO GGO",
+    "SAOガンゲイル",
+    "スマパチ GGO",
+    "ラッキートリガー GGO",
+    "소드 아트 온라인 GGO",
+    "SAO 건게일"
+  ],
+  "modelCode": "e/ガンゲイル・オンライン/M08",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "大都技研",
+  "brand": "大都技研",
+  "releaseDate": "2026-06-08",
+  "probabilities": {
+    "base": "1/319.9",
+    "symbolHit": null,
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/99.9"
+  },
+  "rush": {
+    "nameJa": "SJ RUSH(LT)",
+    "type": "LT・ST50回転(SJ JUDGE)→LT160回転(SJ RUSH)",
+    "entryRatePercent": 100,
+    "totalEntryRatePercent": 42,
+    "continuationRatePercent": 80,
+    "spins": 160,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "初当りは必ずST(SJ JUDGE)に突入(100%)。うち3%は4,500個＋LTに直行",
+      "SJ JUDGEはST50回転で、突破率は約40%。ST中の大当りは3,600個＋LT突入",
+      "LT(SJ RUSH)は160回転・継続率約80%、実質大当り確率1/99.9",
+      "LT中の大当りは300〜3,600個の6種類(3,600個30%)。SJ RUSH期待値は約12,300個"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約300個⇒ST50回",
+        "payoutBalls": 300,
+        "ratePercent": 97,
+        "destination": "SJ JUDGE(ST50回)",
+        "confidence": "official",
+        "notes": [
+          "初当り時は必ずSTに突入"
+        ]
+      },
+      {
+        "label": "約4500個＋LT",
+        "payoutBalls": 4500,
+        "ratePercent": 3,
+        "destination": "SJ RUSH(LT160回)直行",
+        "confidence": "official",
+        "notes": [
+          "7図柄揃い(直撃)",
+          "900個(300個×3)＋3,600個(300個×12)"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約3600個＋LT",
+        "payoutBalls": 3600,
+        "ratePercent": 30,
+        "destination": "SJ RUSH継続",
+        "confidence": "official",
+        "notes": [
+          "300個×12"
+        ]
+      },
+      {
+        "label": "約2100個＋LT",
+        "payoutBalls": 2100,
+        "ratePercent": 20,
+        "destination": "SJ RUSH継続",
+        "confidence": "official",
+        "notes": [
+          "300個×7"
+        ]
+      },
+      {
+        "label": "約1500個＋LT",
+        "payoutBalls": 1500,
+        "ratePercent": 25,
+        "destination": "SJ RUSH継続",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約900個＋LT",
+        "payoutBalls": 900,
+        "ratePercent": 10,
+        "destination": "SJ RUSH継続",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約600個＋LT",
+        "payoutBalls": 600,
+        "ratePercent": 10,
+        "destination": "SJ RUSH継続",
+        "confidence": "official",
+        "notes": [
+          "ASSAULT CHARGE"
+        ]
+      },
+      {
+        "label": "約300個＋LT",
+        "payoutBalls": 300,
+        "ratePercent": 5,
+        "destination": "SJ RUSH継続",
+        "confidence": "official",
+        "notes": [
+          "ASSAULT CHARGE"
+        ]
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "SJ JUDGE(ST50回) 중 대당첨 배분",
+        "items": [
+          {
+            "label": "約3600個＋LT",
+            "payoutBalls": 3600,
+            "ratePercent": 100,
+            "destination": "SJ RUSH(LT160回)",
+            "confidence": "official",
+            "notes": [
+              "ST 중 당첨은 모두 3,600개 + LT 돌입",
+              "ST 돌파 시 LT 돌입, 돌파하지 못하면 통상 복귀"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 16.9,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5021",
+    "checkedAt": "2026-12-01"
+  },
+  "gameFlow": [
+    "通常時の大当り確率は1/319.9(右打ち中の実質確率は1/99.9)",
+    "初当りは必ずST(SJ JUDGE・50回転・突破率約40%)に突入。7図柄揃いの3%は4,500個＋LTに直行",
+    "ST中の大当りは3,600個＋LT突入。LT(SJ RUSH)は160回転・継続率約80%",
+    "LT中の大当りは300〜3,600個の6種類。SQUAD JAM BONUS BURSTは900個以上、ASSAULT CHARGEは300・600・3,600個"
+  ],
+  "notes": [
+    "대도기연 공식 제품 페이지(daitogiken.com/contents/product/pachinko/ggo/info.html)의 기본 정보 이미지(info1_basic.jpg)를 직접 읽어 확인했다: 통상 시 1/319.9 · 우타 중 1/99.9 · 초당첨 ST 돌입률 100% · SJ JUDGE ST 50회·돌파율 약 40% · SJ RUSH LT 160회·계속률 약 80% · 카운트 10C · 상품구 1&4&15, 통상 시 배분 300개⇒ST50회 97% / 4,500개+LT 3%, ST 중 3,600개+LT 100%, LT 중 3,600개 30% · 2,100개 20% · 1,500개 25% · 900개 10% · 600개 10% · 300개 5%.",
+    "공식 이미지의 배분은 p-town 대당첨 비율 이미지(hit_rate.jpg)의 값과 모두 일치한다. 각 표의 합계는 100%다.",
+    "RUSH 돌입률 42%는 공식 값이 아니라 계산값이다(LT 직행 3% + ST 돌입 97% × 돌파율 약 40% ≒ 41.8%). 카드의 'RUSH 돌입률'에 이 값을 표시한다. 공식이 명시한 값은 ST 돌입률 100%, 돌파율 약 40%, LT 계속률 약 80%다.",
+    "ST 돌파율 약 40%는 50회전 동안 1/99.9를 한 번이라도 맞출 확률(약 39.5%)과, LT 계속률 약 80%는 160회전 동안의 확률(약 80.4%)과 일치한다.",
+    "초당첨 4,500개+LT는 900개(300개×3)+3,600개(300개×12)이며 7도안 맞춤(직격)이다(공식 각주). SJ RUSH 기대값 약 12,300개는 LT 돌입까지의 평균 출옥과 LT 기대값의 합계(공식 각주 ※2)다.",
+    "LT 중 SQUAD JAM BONUS BURST는 900·1,500·2,100·3,600개, ASSAULT CHARGE는 300·600·3,600개이며 3,600개는 SUPER SQUAD JAM BONUS 3600이다(p-town). 공식 사이트의 나머지 이미지(info3·4·8)는 연출·포인트 소개라 번역하지 않았다.",
+    "보더 16.9회전/1,000엔(등가)은 p-town 산출값이며 이 기종은 전지원 중 출옥 증감 -5%, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 4,744개(p-town 산출, 컴플리트 기능 미고려). 제조사 공식 값이 아니다.",
+    "P-WORLD ID 10484가 파칭코판이며, 10535는 같은 제목의 슬롯(스마스로)판이라 별개 기종이다. 유타임(遊タイム)은 탑재하지 않았다.",
+    "한국어명과 용어(SJ JUDGE·SJ RUSH·SQUAD JAM BONUS BURST·ASSAULT CHARGE·특수 상태)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "大都技研 公式製品ページ(ガンゲイル・オンライン)",
+      "url": "https://www.daitogiken.com/contents/product/pachinko/ggo/info.html",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "大都技研 公式 基本情報画像(번역 이미지 원본)",
+      "url": "https://www.daitogiken.com/contents/product/pachinko/ggo/img/info/info1_basic.jpg",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "大都技研 公式 ゲームフロー画像(번역 이미지 원본)",
+      "url": "https://www.daitogiken.com/contents/product/pachinko/ggo/img/info/info2_gameflow.jpg",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "p-town 機種情報(ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5021",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10484",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-01",
+    "needsReviewFields": [
+      "nameKo",
+      "rush.totalEntryRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/sao-ggo/machine.png",
+      "alt": "大都技研 eソードアート・オンライン オルタナティブ ガンゲイル・オンライン 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10484"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 기본 정보",
+        "title": "확률·ST/LT·대당첨 배분",
+        "url": "./assets/images/official/sao-ggo/basic-ko.png",
+        "alt": "대도기연 공식 기본 정보 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상시부터 SJ JUDGE·SJ RUSH까지",
+        "url": "./assets/images/official/sao-ggo/gameflow-ko.png",
+        "alt": "대도기연 공식 게임 플로우 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 SJ JUDGE(ST)",
+        "title": "ST 50회·돌파율 약 40%",
+        "url": "./assets/images/official/sao-ggo/judge-ko.png",
+        "alt": "대도기연 공식 SJ JUDGE 안내 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 SJ RUSH(LT)",
+        "title": "LT 160회·계속률 약 80%·기대값",
+        "url": "./assets/images/official/sao-ggo/rush-ko.png",
+        "alt": "대도기연 공식 SJ RUSH 안내 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 SJ BONUS BURST",
+        "title": "900~3600개 출옥 고지 타입",
+        "url": "./assets/images/official/sao-ggo/bonus-ko.png",
+        "alt": "대도기연 공식 SJ BONUS BURST 안내 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/319.9",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "40%",
+        "label": "ST 돌파(약)"
+      },
+      {
+        "value": "80%",
+        "label": "LT 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초당첨 배분",
+        "source": "initial",
+        "centerValue": "3%",
+        "centerLabel": "LT 직행"
+      },
+      {
+        "title": "LT 중 배분 (SJ RUSH)",
+        "source": "rush",
+        "centerValue": "30%",
+        "centerLabel": "3600개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e SAO GGO 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/319.9 · 초당첨은 반드시 ST 돌입"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "97%",
+          "title": "약 300개 ⇒ ST 50회",
+          "description": "SJ JUDGE 돌입",
+          "route": "ST",
+          "tone": "rush"
+        },
+        {
+          "rate": "3%",
+          "title": "약 4,500개 + LT",
+          "description": "7도안 맞춤(직격)\nSJ RUSH 직행",
+          "route": "LT 직행",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "초당첨은 반드시 ST (LT 직행 3% 포함)",
+      "rush": {
+        "eyebrow": "ST",
+        "title": "SJ JUDGE",
+        "detail": "ST 50회전 · 돌파율 약 40% · 실질 대당첨 1/99.9"
+      },
+      "rushConnector": "ST 중 대당첨",
+      "rushAriaLabel": "ST 중 대당첨 결과 1가지",
+      "rushOutcomes": [
+        {
+          "rate": "100%",
+          "title": "약 3,600개 + LT",
+          "description": "300개 × 12\nST 중 당첨은 모두 LT 돌입",
+          "route": "→ SJ RUSH",
+          "tone": "premium"
+        }
+      ],
+      "secondaryConnector": "LT 돌입",
+      "secondaryRush": {
+        "eyebrow": "LT",
+        "title": "SJ RUSH",
+        "detail": "LT 160회전 · 계속률 약 80% · 실질 대당첨 1/99.9 · SJ RUSH 기대값 약 12,300개"
+      },
+      "secondaryRushConnector": "LT 중 대당첨",
+      "secondaryAriaLabel": "LT 중 대당첨 결과 6가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "30%",
+          "title": "약 3,600개",
+          "description": "SUPER SQUAD JAM\nBONUS 3600",
+          "route": "↻ 계속 / 종료",
+          "tone": "premium"
+        },
+        {
+          "rate": "20%",
+          "title": "약 2,100개",
+          "description": "SQUAD JAM\nBONUS BURST",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        },
+        {
+          "rate": "25%",
+          "title": "약 1,500개",
+          "description": "SQUAD JAM\nBONUS BURST",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        },
+        {
+          "rate": "10%",
+          "title": "약 900개",
+          "description": "SQUAD JAM\nBONUS BURST",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        },
+        {
+          "rate": "10%",
+          "title": "약 600개",
+          "description": "ASSAULT CHARGE",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        },
+        {
+          "rate": "5%",
+          "title": "약 300개",
+          "description": "ASSAULT CHARGE",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "LT 중 대당첨 배분이며 모든 대당첨은 출옥이 있다. LT 중에는 특수 상태(다음 대당첨이 3,600개 농후)가 발생할 수 있다"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "1/319.9 확률의 대당첨을 노립니다. 초당첨은 반드시 ST(SJ JUDGE)에 돌입하며, 3%는 약 4,500개와 함께 LT(SJ RUSH)로 직행합니다."
+      },
+      {
+        "phase": "STEP 02 · ST(SJ JUDGE)",
+        "title": "ST 50회·돌파율 약 40%",
+        "description": "초당첨 후 ST 50회전 동안 우타로 대당첨을 노립니다. 당첨되면 약 3,600개를 얻고 LT에 돌입하며, 당첨하지 못하면 통상으로 돌아갑니다."
+      },
+      {
+        "phase": "STEP 03 · LT(SJ RUSH)",
+        "title": "LT 160회·계속률 약 80%",
+        "description": "LT 중 대당첨은 3,600개 30%, 2,100개 20%, 1,500개 25%, 900개 10%, 600개 10%, 300개 5%입니다. SJ RUSH 기대값은 약 12,300개입니다."
+      }
+    ]
+  }
+}
