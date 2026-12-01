@@ -4,6 +4,7 @@
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "e-bancho-otoko-no-itadaki-99", "file": "e-bancho-otoko-no-itadaki-99.json", "releaseDate": "2026-08-03" },
     { "id": "e-world-dai-star", "file": "e-world-dai-star.json", "releaseDate": "2026-07-06" },
     { "id": "e-sao-alternative-ggo", "file": "e-sao-alternative-ggo.json", "releaseDate": "2026-06-08" },
     { "id": "p-rezero-season2-249", "file": "p-rezero-season2-249.json", "releaseDate": "2026-03-02" },
