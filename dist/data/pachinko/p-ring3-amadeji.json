@@ -1,0 +1,250 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "p-ring3-amadeji",
+  "officialNameJa": "Pリング 呪いの7日間3 甘デジver.",
+  "nameKo": "P 링 저주의 7일간 3 아마데지 ver.",
+  "aliases": [
+    "リング3 甘デジ",
+    "リング呪いの7日間3 甘デジ",
+    "リング3 99",
+    "링 저주의 7일간 3",
+    "링 아마데지"
+  ],
+  "modelCode": "Pリング 呪いの7日間3 Light JVZ",
+  "machineType": "pachinko",
+  "format": "P",
+  "maker": "JFJ",
+  "brand": "JFJ",
+  "releaseDate": "2024-11-05",
+  "probabilities": {
+    "base": "1/99.9",
+    "symbolHit": null,
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/99.9"
+  },
+  "rush": {
+    "nameJa": "呪いの連鎖",
+    "type": "ST40回転(呪いの始まり)→ST145回転(呪いの連鎖)",
+    "entryRatePercent": 100,
+    "totalEntryRatePercent": 36,
+    "continuationRatePercent": 78,
+    "spins": 145,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "初当り(超リングBONUS・約200個)は必ず呪いの始まり(ST40回転・実質大当り確率1/99.9)に突入する",
+      "呪いの始まりの40回転以内(残り保留4個を含む)に大当りを獲得すると、約36%で呪いの連鎖に突入する",
+      "呪いの連鎖はST145回転・継続率約78%(残り保留4個の引き戻しを含む)",
+      "右打ち中の大当りは約300個(貞子BONUS)約18%・約1,000個(超貞子BONUS)約82%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約200個＋呪いの始まり",
+        "payoutBalls": 200,
+        "ratePercent": 100,
+        "destination": "呪いの始まり(ST40回転)",
+        "confidence": "secondary",
+        "notes": [
+          "超リングBONUS",
+          "初当りは必ず呪いの始まりに突入"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約1000個＋呪いの連鎖",
+        "payoutBalls": 1000,
+        "ratePercent": 82,
+        "destination": "呪いの連鎖(ST145回転)",
+        "confidence": "secondary",
+        "notes": [
+          "超貞子BONUS",
+          "特図2(電チュー) 経由はV入賞が条件"
+        ]
+      },
+      {
+        "label": "約300個＋呪いの連鎖",
+        "payoutBalls": 300,
+        "ratePercent": 18,
+        "destination": "呪いの連鎖(ST145回転)",
+        "confidence": "secondary",
+        "notes": [
+          "貞子BONUS",
+          "特図2(電チュー) 経由はV入賞が条件"
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 17.5,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4663",
+    "checkedAt": "2026-12-01"
+  },
+  "gameFlow": [
+    "通常時の大当り確率は1/99.9(特図1大当り1/100.0と小当りからのV入賞当りの合算)",
+    "初当りは超リングBONUS(約200個)で、必ず呪いの始まり(ST40回転・実質1/99.9)に突入",
+    "呪いの始まり中に大当りすると約36%で呪いの連鎖(ST145回転・継続率約78%)に突入",
+    "右打ち中の大当りは約82%が超貞子BONUS(約1,000個)、約18%が貞子BONUS(約300個)"
+  ],
+  "notes": [
+    "이 기종은 제조사 공식 제품 페이지가 없어 p-town 기재값을 기준으로 작성했다(출처 구분 secondary). 藤商事 공식 사이트(fujimarukun.co.jp)의 'Pリング 呪いの7日間3'(/products/machine/p_ring3/sp/, 2023년 본기)는 통상 1/319·ALL 약 1,500개의 다른 기종이며, 공식 제품 목록(products.json)에는 甘デジver.·ラッキートリガーVer.가 별도로 올라와 있지 않다. 공식 스펙·번역 이미지는 구하지 못해 번역본 없이 자체 도식만 두었다.",
+    "p-town 기본 스펙: 통상 시 1/99.9(※특도 1 대당첨 1/100.0과 특도 1 소당첨의 V 입상 당첨 1/155930.4의 합산) · ST 중 1/99.9(※특도 2 대당첨 1/100.0과 소당첨 1/65536.0의 합산) · 상품구 1&3&4&10 · 대당첨 출옥 약 200·300·1,000개 · 컴플리트 기능 탑재 · 유타임 비탑재. p-town 대당첨 비율 이미지(hit_rate.jpg)는 헤소 200개 ST40회전 100%, 전동 튤립 300개 ST145회전 약 18% · 1,000개 ST145회전 약 82%이며 각 표의 합계는 100%다.",
+    "'RUSH 돌입률 36%'는 초당첨 후 저주의 시작(ST40회전)에서 저주의 연쇄로 이어지는 성공률(p-town 기재 약 36% = ST40회전 되돌림률 약 33.1% + 잔여 보류 4개 약 3.9%)이다. 저주의 시작 돌입 자체는 100%다. 저주의 연쇄 계속률 약 78%는 145회전 되돌림률 약 76.7%와 잔여 보류 4개 약 3.9%의 합산이다(p-town).",
+    "ST 중 대당첨의 약 82%가 출옥 1,000개다(p-town 개요). 전동 튤립 경유 대당첨은 V 입상이 조건이다. 보더 17.5회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 1,435개(p-town 산출, 컴플리트 기능 미고려). 제조사 공식 값이 아니다.",
+    "기기 사진은 P-WORLD에 이 甘デジver.가 등록돼 있지 않아(본기 9883·LT판 10087은 다른 기기) p-town 기종 페이지의 기기 이미지(360×550)를 사용했다. 해상도가 낮다. 한국어명 `P 링 저주의 7일간 3 아마데지 ver.`와 용어(저주의 시작·저주의 연쇄·사다코 BONUS·초 링 BONUS 등)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/4663",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "p-town 機種画像(기기 이미지)",
+      "url": "https://cdn.p-town.dmm.com/machines/4663/image.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "藤商事 公式 Pリング 呪いの7日間3(2023 본기, 참고용·다른 스펙)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/p_ring3/sp/",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-01",
+    "needsReviewFields": [
+      "nameKo",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.totalEntryRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/ring3-amadeji/machine.png",
+      "alt": "JFJ Pリング 呪いの7日間3 甘デジver. 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/4663"
+    },
+    "translatedImages": [],
+    "keyStats": [
+      {
+        "value": "1/99.9",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "36%",
+        "label": "연쇄 돌입(약)"
+      },
+      {
+        "value": "78%",
+        "label": "연쇄 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "ST 중 대당첨 배분 (전동 튤립)",
+        "source": "rush",
+        "centerValue": "82%",
+        "centerLabel": "1000개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "P 링 저주의 7일간 3 아마데지 ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/99.9 · 초당첨은 초 링 BONUS(약 200개)"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 1가지",
+      "initialOutcomes": [
+        {
+          "rate": "100%",
+          "title": "약 200개 + 저주의 시작",
+          "description": "초 링 BONUS\n반드시 ST 40회전 돌입",
+          "route": "ST",
+          "tone": "rush"
+        }
+      ],
+      "mergeLabel": "초당첨은 반드시 저주의 시작",
+      "rush": {
+        "eyebrow": "ST",
+        "title": "저주의 시작",
+        "detail": "ST 40회전 · 실질 대당첨 1/99.9 · 연쇄 돌입 약 36%"
+      },
+      "rushConnector": "ST 중 대당첨",
+      "rushAriaLabel": "ST 중 대당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 82%",
+          "title": "약 1,000개",
+          "description": "초 사다코 BONUS",
+          "route": "→ 저주의 연쇄",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 18%",
+          "title": "약 300개",
+          "description": "사다코 BONUS",
+          "route": "→ 저주의 연쇄",
+          "tone": "rush"
+        }
+      ],
+      "secondaryConnector": "저주의 연쇄 돌입",
+      "secondaryRush": {
+        "eyebrow": "ST",
+        "title": "저주의 연쇄",
+        "detail": "ST 145회전 · 계속률 약 78% · 실질 대당첨 1/99.9"
+      },
+      "secondaryRushConnector": "ST 중 대당첨",
+      "secondaryAriaLabel": "저주의 연쇄 중 대당첨 결과 2가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "약 82%",
+          "title": "약 1,000개",
+          "description": "초 사다코 BONUS",
+          "route": "↻ 계속 / 종료",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 18%",
+          "title": "약 300개",
+          "description": "사다코 BONUS",
+          "route": "↻ 계속 / 종료",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "ST 중 대당첨 배분은 저주의 시작·연쇄 모두 같다(약 1,000개 약 82% / 약 300개 약 18%). 전동 튤립 경유 대당첨은 V 입상이 조건이며 컴플리트 기능 탑재"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "1/99.9 확률의 대당첨을 노립니다. 초당첨은 초 링 BONUS(약 200개)이며, 반드시 저주의 시작(ST 40회전)에 돌입합니다."
+      },
+      {
+        "phase": "STEP 02 · 저주의 시작",
+        "title": "ST 40회·연쇄 돌입 약 36%",
+        "description": "저주의 시작 40회전(잔여 보류 4개 포함) 안에 대당첨을 얻으면 약 36%로 저주의 연쇄에 돌입합니다. 실질 대당첨 확률은 1/99.9입니다."
+      },
+      {
+        "phase": "STEP 03 · 저주의 연쇄",
+        "title": "ST 145회·계속률 약 78%",
+        "description": "ST 145회전 동안 대당첨을 노리며, 대당첨은 약 1,000개 약 82%, 약 300개 약 18%입니다. 계속률은 잔여 보류 4개를 포함해 약 78%입니다."
+      }
+    ]
+  }
+}

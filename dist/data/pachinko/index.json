@@ -4,6 +4,7 @@
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "p-ring3-amadeji", "file": "p-ring3-amadeji.json", "releaseDate": "2024-11-05" },
     { "id": "e-bancho-otoko-no-itadaki-99", "file": "e-bancho-otoko-no-itadaki-99.json", "releaseDate": "2026-08-03" },
     { "id": "e-world-dai-star", "file": "e-world-dai-star.json", "releaseDate": "2026-07-06" },
     { "id": "e-sao-alternative-ggo", "file": "e-sao-alternative-ggo.json", "releaseDate": "2026-06-08" },
