@@ -1,9 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "p-rezero-season2-249", "file": "p-rezero-season2-249.json", "releaseDate": "2026-03-02" },
     { "id": "p-hokuto-no-ken-bokyosei", "file": "p-hokuto-no-ken-bokyosei.json", "releaseDate": "2023-05-08" },
     { "id": "e-tokyo-revengers", "file": "e-tokyo-revengers.json", "releaseDate": "2025-07-07" },
     { "id": "e-nanatsu-no-taizai-3", "file": "e-nanatsu-no-taizai-3.json", "releaseDate": "2026-08-03" },
