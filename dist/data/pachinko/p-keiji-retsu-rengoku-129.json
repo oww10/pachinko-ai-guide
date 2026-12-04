@@ -1,0 +1,320 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "p-keiji-retsu-rengoku-129",
+  "officialNameJa": "P花の慶次 裂 蓮極129ver.",
+  "nameKo": "P 꽃의 케이지 열(裂) 연극(蓮極) 129ver.",
+  "aliases": [
+    "花の慶次 裂",
+    "蓮極129",
+    "慶次 129",
+    "꽃의 케이지",
+    "하나노 케이지",
+    "렌고쿠 루프",
+    "극황전"
+  ],
+  "modelCode": "P花の慶次〜裂N2-VC",
+  "machineType": "pachinko",
+  "format": "P",
+  "maker": "ニューギン",
+  "brand": "ニューギン",
+  "releaseDate": "2025-01-20",
+  "probabilities": {
+    "base": "1/129.77",
+    "symbolHit": null,
+    "charge": null,
+    "highState": "1/49.98",
+    "rushHit": null
+  },
+  "rush": {
+    "nameJa": "煌戦MODE＋殿MODE(上位:極煌戦MODE)",
+    "type": "전락형(다음 대당첨 또는 전락까지) + 시단 15회",
+    "entryRatePercent": 50,
+    "totalEntryRatePercent": 50,
+    "continuationRatePercent": 70,
+    "spins": null,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "初当り(1/129.77・2R約300個)の50%が煌戦MODEに突入",
+      "煌戦MODEは大当り(1/49.98)か転落(1/61.07)まで。転落後は時短15回転の殿MODE(引き戻し約33%)",
+      "煌戦・殿MODE中の大当りの15%でラッキートリガー(極煌戦MODE)に突入。トータル継続率約70%",
+      "極煌戦MODE(転落1/193.8)＋極殿MODEの継続率は約91%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "2R(約300個)＋RUSH突入",
+        "payoutBalls": 300,
+        "ratePercent": 50,
+        "destination": "煌戦MODE",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "2R通常(約300個)",
+        "payoutBalls": 300,
+        "ratePercent": 50,
+        "destination": "통상",
+        "confidence": "official",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "10R(約1500個)＋LT突入",
+        "payoutBalls": 1500,
+        "ratePercent": 15,
+        "destination": "極煌戦MODE",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "10R(約1500個)＋煌戦MODE",
+        "payoutBalls": 1500,
+        "ratePercent": 35,
+        "destination": "煌戦MODE",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "2R(約300個)＋煌戦MODE",
+        "payoutBalls": 300,
+        "ratePercent": 50,
+        "destination": "煌戦MODE",
+        "confidence": "official",
+        "notes": []
+      }
+    ],
+    "climax": [
+      {
+        "label": "10R(約1500個)＋LT",
+        "payoutBalls": 1500,
+        "ratePercent": 50,
+        "destination": "極煌戦MODE",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "2R(約300個)＋LT",
+        "payoutBalls": 300,
+        "ratePercent": 50,
+        "destination": "極煌戦MODE",
+        "confidence": "official",
+        "notes": []
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 16.6,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4705",
+    "checkedAt": "2026-12-04"
+  },
+  "gameFlow": [
+    "初当り(1/129.77)は2R約300個の漢BONUS。50%が煌戦MODEに突入",
+    "煌戦MODEは大当りか転落まで。転落後は殿MODE(時短15回転・引き戻し約33%)",
+    "煌戦・殿MODE中の大当りは10R+LT 15%・10R+煌戦 35%・2R+煌戦 50%",
+    "LT(極煌戦・極殿)中は10R 50%・2R 50%。継続率約91%"
+  ],
+  "notes": [
+    "ニューギン 공식 페이지(newgin.co.jp/pub/machine/keiji_retsu_ama/)의 스펙(img/pc/spec_02.png)과 게임 플로우(img/pc/gameflow_02.png) 이미지를 직접 읽어 확인했다. 99ver.는 하위 경로(99ver/)의 별도 사양이다. 대당첨 배분은 p-town 이미지(hit_rate.jpg)와 일치하며 각 표의 합계는 100%다.",
+    "황전 MODE 계속률 약 55%, 후위(殿) MODE 되찾기율 약 33.3%, 토털 계속률 약 70%, 극황전 약 85.8%, 연극 루프 약 91%는 공식 값이다. 토털 계속률은 (극)황전 계속률과 (극)후위 되찾기의 합산값이다.",
+    "p-town 게임 플로우는 극황전 MODE에 전락이 없는 상태(∞)가 있다고 설명한다. 그 비율은 공식·p-town에서 수치를 확인하지 못했다. 시단 1000회는 이 상태로 보이나 공식 이미지에 설명이 없다.",
+    "보더 16.6회전/1,000엔(등가)과 초당첨 1회당 기대 출옥 1,956개는 p-town 산출값(전지원 중 출옥 증감 -5%, 통상 2,000회전)이다.",
+    "공식 번역 원본은 해상도가 낮아(904px·915px) 2배 확대한 뒤 번역했다.",
+    "한국어명 `P 꽃의 케이지 열(裂) 연극(蓮極) 129ver.`와 용어(황전 MODE·후위 MODE·운명의 일태도·오토코 싸움 축제·인물명)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "ニューギン 公式スペックページ",
+      "url": "https://www.newgin.co.jp/pub/machine/keiji_retsu_ama/spec.html",
+      "type": "official",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "ニューギン 公式ゲームフローページ",
+      "url": "https://www.newgin.co.jp/pub/machine/keiji_retsu_ama/gameflow.html",
+      "type": "official",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "p-town 機種情報(ボーダー・大当り詳細・ゲームフロー)",
+      "url": "https://p-town.dmm.com/machines/4705",
+      "type": "secondary",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10181",
+      "type": "secondary",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-04",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/keiji-retsu-129/machine.png",
+      "alt": "ニューギン P花の慶次 裂 129ver. 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10181"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "첫 당첨 → 황전 MODE → 극황전 MODE",
+        "url": "./assets/images/official/keiji-retsu-129/flow-ko.png",
+        "alt": "ニューギン 공식 게임 플로우 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙",
+        "title": "확률·계속률과 라운드 배분",
+        "url": "./assets/images/official/keiji-retsu-129/spec-ko.png",
+        "alt": "ニューギン 공식 스펙 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/129.8",
+        "label": "대당첨 확률"
+      },
+      {
+        "value": "50%",
+        "label": "RUSH 돌입"
+      },
+      {
+        "value": "91%",
+        "label": "LT 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "통상 시 배분",
+        "source": "initial",
+        "centerValue": "50%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "황전·후위 MODE 중 배분",
+        "source": "rush",
+        "centerValue": "15%",
+        "centerLabel": "LT 돌입"
+      },
+      {
+        "title": "LT 중 배분",
+        "source": "climax",
+        "centerValue": "50%",
+        "centerLabel": "1500개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "P 꽃의 케이지 열 연극 129ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/129.77 · 첫 당첨은 2R 약 300개"
+      },
+      "initialConnector": "첫 당첨",
+      "initialAriaLabel": "첫 당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 300개",
+          "description": "통상 대당첨",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        },
+        {
+          "rate": "50%",
+          "title": "약 300개 + RUSH",
+          "description": "싸움 축제 승리",
+          "route": "황전 MODE",
+          "tone": "rush"
+        }
+      ],
+      "mergeLabel": "RUSH 돌입 50%",
+      "rush": {
+        "eyebrow": "RUSH",
+        "title": "황전 MODE ↔ 후위 MODE",
+        "detail": "1/49.98 · 전락 1/61.07 후 시단 15회 · 토털 계속 약 70%"
+      },
+      "rushConnector": "RUSH 중 대당첨",
+      "rushAriaLabel": "RUSH 중 대당첨 결과 3가지",
+      "rushOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 300개",
+          "description": "2R",
+          "route": "↻ 황전",
+          "tone": "rush"
+        },
+        {
+          "rate": "35%",
+          "title": "약 1,500개",
+          "description": "10R",
+          "route": "↻ 황전",
+          "tone": "rush"
+        },
+        {
+          "rate": "15%",
+          "title": "약 1,500개 + LT",
+          "description": "운명의 일태도 성공",
+          "route": "→ 극황전",
+          "tone": "premium"
+        }
+      ],
+      "secondaryConnector": "LT 돌입",
+      "secondaryRush": {
+        "eyebrow": "LT",
+        "title": "극황전 MODE ↔ 극후위 MODE",
+        "detail": "1/49.98 · 전락 1/193.8 · 계속 약 91%"
+      },
+      "secondaryRushConnector": "LT 중 대당첨",
+      "secondaryAriaLabel": "LT 중 대당첨 결과 2가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 300개",
+          "description": "2R",
+          "route": "↻ LT",
+          "tone": "rush"
+        },
+        {
+          "rate": "50%",
+          "title": "약 1,500개",
+          "description": "10R",
+          "route": "↻ LT",
+          "tone": "premium"
+        }
+      ],
+      "loopNote": "후위(殿) MODE 15회에서 당첨되지 않으면 통상 복귀. 극후위에서 당첨되면 극황전으로 복귀"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "첫 당첨 1/129.77",
+        "description": "첫 당첨은 2R 약 300개이며 50%가 황전 MODE(RUSH)에 돌입합니다."
+      },
+      {
+        "phase": "STEP 02 · RUSH",
+        "title": "토털 계속 약 70%",
+        "description": "황전 MODE는 대당첨(1/49.98) 또는 전락(1/61.07)까지 이어지고, 전락하면 시단 15회의 후위 MODE(되찾기 약 33.3%)로 이동합니다. 대당첨의 15%는 LT에 돌입합니다."
+      },
+      {
+        "phase": "STEP 03 · LT",
+        "title": "연극 루프 약 91%",
+        "description": "극황전 MODE는 전락 확률이 1/193.8로 낮아지며, LT 중 대당첨은 약 300개 50%와 약 1,500개 50%입니다."
+      }
+    ]
+  }
+}
