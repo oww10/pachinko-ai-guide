@@ -4,6 +4,7 @@
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "p-steinsgate0-mayushi-99", "file": "p-steinsgate0-mayushi-99.json", "releaseDate": "2025-10-06" },
     { "id": "p-keiji-retsu-rengoku-129", "file": "p-keiji-retsu-rengoku-129.json", "releaseDate": "2025-01-20" },
     { "id": "p-009-recyborg-accelerator-99", "file": "p-009-recyborg-accelerator-99.json", "releaseDate": "2023-03-06" },
     { "id": "p-009-recyborg-accelerator", "file": "p-009-recyborg-accelerator.json", "releaseDate": "2021-11-08" },
