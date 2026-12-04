@@ -4,6 +4,7 @@
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "p-009-recyborg-accelerator-99", "file": "p-009-recyborg-accelerator-99.json", "releaseDate": "2023-03-06" },
     { "id": "p-009-recyborg-accelerator", "file": "p-009-recyborg-accelerator.json", "releaseDate": "2021-11-08" },
     { "id": "e-majo-to-yaju", "file": "e-majo-to-yaju.json", "releaseDate": "2026-09-07" },
     { "id": "e-komari-vampire-princess", "file": "e-komari-vampire-princess.json", "releaseDate": "2026-05-11" },
