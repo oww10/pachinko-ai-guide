@@ -4,6 +4,14 @@ const DATA_SOURCES = [
 ];
 const accents = ["var(--accent-text)"];
 const AI_CONFIG = window.PACHI_AI_CONFIG || { mode: "mock", endpoint: "" };
+// 파칭코 확률 구간: 분모가 min 이상 max 미만. 당첨 확률이 있으면 그 값, 없으면 기본 확률.
+const ODDS_RANGES = [
+  { id: "all", label: "전체", min: 0, max: Infinity },
+  { id: "amadeji", label: "아마데지", min: 0, max: 120 },
+  { id: "light-middle", label: "라이트미들", min: 120, max: 290 },
+  { id: "middle", label: "미들", min: 290, max: 349 },
+  { id: "max", label: "MAX", min: 349, max: Infinity }
+];
 
 const state = {
   machines: [],
@@ -11,6 +19,7 @@ const state = {
   category: "all",
   year: "all",
   status: "all",
+  odds: "all",
   expanded: new Set(),
   aiBusy: false,
   lastAIRequestAt: 0
@@ -25,6 +34,7 @@ const elements = {
   empty: document.querySelector("#empty-state"),
   categoryFilters: document.querySelector("#category-filters"),
   yearFilters: document.querySelector("#year-filters"),
+  oddsFilters: document.querySelector("#odds-filters"),
   statusFilter: document.querySelector("#status-filter"),
   machineDialog: document.querySelector("#machine-dialog"),
   dialogContent: document.querySelector("#dialog-content"),
@@ -88,6 +98,18 @@ function machineSearchText(machine) {
   ].join(" "));
 }
 
+function hitDenominator(machine) {
+  const { base, symbolHit } = machine.probabilities;
+  return Number(String(symbolHit ?? base ?? "").split("1/")[1]?.replaceAll(",", "")) || null;
+}
+
+function matchesOdds(machine) {
+  if (state.odds === "all") return true;
+  const { min, max } = ODDS_RANGES.find((range) => range.id === state.odds);
+  const denominator = hitDenominator(machine);
+  return denominator !== null && denominator >= min && denominator < max;
+}
+
 function currentResults() {
   const query = normalize(state.query.trim());
   return state.machines.filter((machine) => {
@@ -95,7 +117,7 @@ function currentResults() {
     const matchesCategory = state.category === "all" || machine.machineType === state.category;
     const matchesYear = state.year === "all" || machine.releaseDate.startsWith(state.year);
     const matchesStatus = state.status === "all" || machine.verification.status === state.status;
-    return matchesQuery && matchesCategory && matchesYear && matchesStatus;
+    return matchesQuery && matchesCategory && matchesYear && matchesStatus && matchesOdds(machine);
   });
 }
 
@@ -115,6 +137,16 @@ function renderYearFilters() {
     <button class="filter-pill ${year === state.year ? "is-active" : ""}"
       type="button" data-year="${escapeHtml(year)}" aria-pressed="${year === state.year}">
       ${year === "all" ? "전체" : escapeHtml(year)}
+    </button>
+  `).join("");
+}
+
+function renderOddsFilters() {
+  elements.oddsFilters.hidden = state.category !== "pachinko";
+  elements.oddsFilters.innerHTML = ODDS_RANGES.map(({ id, label }) => `
+    <button class="filter-pill ${id === state.odds ? "is-active" : ""}"
+      type="button" data-odds="${id}" aria-pressed="${id === state.odds}">
+      ${label}
     </button>
   `).join("");
 }
@@ -298,10 +330,12 @@ function resetFilters() {
   state.category = "all";
   state.year = "all";
   state.status = "all";
+  state.odds = "all";
   elements.search.value = "";
   elements.statusFilter.value = "all";
   renderCategoryFilters();
   renderYearFilters();
+  renderOddsFilters();
   renderMachines();
 }
 
@@ -940,7 +974,17 @@ elements.categoryFilters.addEventListener("click", (event) => {
   const button = event.target.closest("[data-category]");
   if (!button) return;
   state.category = button.dataset.category;
+  if (state.category !== "pachinko") state.odds = "all";
   renderCategoryFilters();
+  renderOddsFilters();
+  renderMachines();
+});
+
+elements.oddsFilters.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-odds]");
+  if (!button) return;
+  state.odds = button.dataset.odds;
+  renderOddsFilters();
   renderMachines();
 });
 
