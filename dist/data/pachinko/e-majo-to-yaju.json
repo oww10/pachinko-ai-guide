@@ -1,0 +1,396 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-majo-to-yaju",
+  "officialNameJa": "e魔女と野獣",
+  "nameKo": "e 마녀와 야수",
+  "aliases": [
+    "魔女と野獣",
+    "まじょとやじゅう",
+    "마녀와 야수",
+    "The Witch and the Beast",
+    "기도",
+    "アシャフ",
+    "복수 RUSH"
+  ],
+  "modelCode": "e魔女と野獣FKZ",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "藤商事",
+  "brand": "藤商事",
+  "releaseDate": "2026-09-07",
+  "probabilities": {
+    "base": "1/349",
+    "symbolHit": "1/399",
+    "charge": "1/2799",
+    "highState": null,
+    "rushHit": "1/95"
+  },
+  "rush": {
+    "nameJa": "復讐RUSH(ラッキートリガー3.0プラス)",
+    "type": "ST75회전",
+    "entryRatePercent": 51,
+    "totalEntryRatePercent": 51,
+    "continuationRatePercent": 55,
+    "spins": 75,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "通常時の図柄揃い・魔女決戦(合算1/399)は約400個。約50%が復讐RUSH、約1%が運命分岐付きで突入、約49%は通常に戻る",
+      "復讐RUSHはST75回転・当選確率1/95(電チューロング開放確率)・継続率約55%",
+      "初回RUSHの大当りは運命分岐100%、2回目以降は約1,500個48%・運命分岐52%",
+      "運命分岐は約3,000個50% / 約6,000個+BEAST ATTACK 29% / 約9,000個+超BEAST ATTACK 21%",
+      "BEAST ATTACKは約3,000個が約65%、超BEAST ATTACKは約6,000個が約30%でループ"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約400個(通常に戻る)",
+        "payoutBalls": 400,
+        "ratePercent": 49,
+        "destination": "통상",
+        "confidence": "official",
+        "notes": [
+          "通常時の図柄揃い・魔女決戦(特図1)"
+        ]
+      },
+      {
+        "label": "約400個＋復讐RUSH",
+        "payoutBalls": 400,
+        "ratePercent": 50,
+        "destination": "復讐RUSH",
+        "confidence": "official",
+        "notes": [
+          "ST75回転"
+        ]
+      },
+      {
+        "label": "約400個＋運命分岐",
+        "payoutBalls": 400,
+        "ratePercent": 1,
+        "destination": "運命分岐",
+        "confidence": "official",
+        "notes": [
+          "復讐RUSH(ST75回転)"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約1500個＋復讐RUSH",
+        "payoutBalls": 1500,
+        "ratePercent": 48,
+        "destination": "復讐RUSH",
+        "confidence": "official",
+        "notes": [
+          "2回目以降",
+          "V入賞が条件"
+        ]
+      },
+      {
+        "label": "運命分岐(約3000個以上)",
+        "payoutBalls": 3000,
+        "ratePercent": 52,
+        "destination": "運命分岐",
+        "confidence": "official",
+        "notes": [
+          "2回目以降。内訳は下の配分表"
+        ]
+      }
+    ],
+    "climax": [
+      {
+        "label": "約3000個＋復讐RUSH",
+        "payoutBalls": 3000,
+        "ratePercent": 50,
+        "destination": "復讐RUSH",
+        "confidence": "official",
+        "notes": [
+          "特図2大当り2回分・V入賞が条件"
+        ]
+      },
+      {
+        "label": "約6000個＋BEAST ATTACK",
+        "payoutBalls": 6000,
+        "ratePercent": 29,
+        "destination": "BEAST ATTACK",
+        "confidence": "official",
+        "notes": [
+          "特図2大当り4回分・V入賞が条件",
+          "通常時からの直行時を除く"
+        ]
+      },
+      {
+        "label": "約9000個＋超BEAST ATTACK",
+        "payoutBalls": 9000,
+        "ratePercent": 21,
+        "destination": "超BEAST ATTACK",
+        "confidence": "official",
+        "notes": [
+          "特図2大当り6回分・V入賞が条件",
+          "通常時からの直行時を除く"
+        ]
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "첫 RUSH 중 배분",
+        "items": [
+          {
+            "label": "運命分岐",
+            "payoutBalls": 3000,
+            "ratePercent": 100,
+            "destination": "運命分岐",
+            "confidence": "official",
+            "notes": [
+              "初回RUSHの大当りはすべて運命分岐"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 27.9,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5077",
+    "checkedAt": "2026-12-04"
+  },
+  "gameFlow": [
+    "通常時の図柄揃い・魔女決戦(1/399)は約400個。約51%(うち約1%は運命分岐付き)が復讐RUSHへ",
+    "復讐RUSHはST75回転・1/95・継続率約55%",
+    "初回の大当りは運命分岐100%、2回目以降は約1500個48%か運命分岐52%",
+    "運命分岐は3000個50% / 6000個+BEAST ATTACK 29% / 9000個+超BEAST ATTACK 21%。上乗せループ後は復讐RUSHへ"
+  ],
+  "notes": [
+    "藤商事 공식 제품 페이지(fujimarukun.co.jp/products/machine/e_majo/sp/)의 '스펙' ①~④(pd-03~06)와 '게임 플로우'(pd-07) 이미지를 직접 읽어 확인했다. p-town 대당첨 비율 이미지(hit_rate.jpg)와 일치하며 각 배분 표의 합계는 100%다.",
+    "'1/399'는 통상 시 도안 당첨과 마녀 결전 BONUS 당첨 확률의 합산값(공식)이고, 대당첨 확률은 1/349, 복수 CHARGE는 1/2799다. 챠지의 출옥은 p-town 개요의 '약 300개' 항목으로 보이나 공식 이미지에는 수치가 없어 배분에 넣지 않았다.",
+    "운명 분기의 성공률 약 50%는 공식 '돌입 시 평균 성공률'이다. 약 6,000개·9,000개는 통상 시 대당첨 후 직접 운명 분기에 돌입한 경우를 제외한 값이다.",
+    "BEAST ATTACK 종료 후 복수 RUSH 복귀는 공식 이미지가 '!?'를 붙여 표기한다. 챠지에서의 승격은 '일부'로만 표기되며 확률은 공개되지 않았다.",
+    "보더 27.9회전/1,000엔(등가)과 초당첨 1회당 기대 출옥 3,146개는 p-town 산출값(전지원 중 출옥 증감 -5%, 통상 2,000회전, 컴플리트 기능 미고려)이며 제조사 공식 값이 아니다.",
+    "한국어명 `e 마녀와 야수`와 용어(복수 RUSH·운명 분기·BEAST ATTACK·마녀 결전·복수 CHARGE·인물명 기도)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "藤商事 公式製品ページ(e魔女と野獣)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_majo/sp/lp.html",
+      "type": "official",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "藤商事 公式 スペック画像(번역 이미지 원본)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_majo/sp/assets/img/lp/pd-03.webp",
+      "type": "official",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "藤商事 公式 ゲームフロー画像(번역 이미지 원본)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_majo/sp/assets/img/lp/pd-07.webp",
+      "type": "official",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "p-town 機種情報(ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5077",
+      "type": "secondary",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10545",
+      "type": "secondary",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-04",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/majo-yaju/machine.png",
+      "alt": "藤商事 e魔女と野獣 스마파치 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10545"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상 시 → 복수 RUSH → 운명 분기",
+        "url": "./assets/images/official/majo-yaju/flow-ko.png",
+        "alt": "藤商事 공식 게임 플로우 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙 ① 통상 시",
+        "title": "당첨 확률·돌입률",
+        "url": "./assets/images/official/majo-yaju/spec1-ko.png",
+        "alt": "藤商事 공식 스펙(통상 시) 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙 ② 복수 RUSH",
+        "title": "첫 RUSH와 2회째 이후",
+        "url": "./assets/images/official/majo-yaju/spec2-ko.png",
+        "alt": "藤商事 공식 스펙(복수 RUSH) 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙 ③ 운명 분기",
+        "title": "운명 분기 배분",
+        "url": "./assets/images/official/majo-yaju/spec3-ko.png",
+        "alt": "藤商事 공식 스펙(운명 분기) 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙 ④ BEAST ATTACK",
+        "title": "상승 루프",
+        "url": "./assets/images/official/majo-yaju/spec4-ko.png",
+        "alt": "藤商事 공식 스펙(BEAST ATTACK) 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/399",
+        "label": "당첨 확률"
+      },
+      {
+        "value": "51%",
+        "label": "RUSH 돌입(약)"
+      },
+      {
+        "value": "55%",
+        "label": "RUSH 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "통상 시 당첨 배분 (약 400개)",
+        "source": "initial",
+        "centerValue": "51%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "RUSH 2회째 이후 배분",
+        "source": "rush",
+        "centerValue": "52%",
+        "centerLabel": "운명 분기"
+      },
+      {
+        "title": "운명 분기 배분",
+        "source": "climax",
+        "centerValue": "50%",
+        "centerLabel": "6000개 이상"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 마녀와 야수 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "당첨 1/399(마녀 결전 포함) · 대당첨 1/349 · 복수 CHARGE 1/2799"
+      },
+      "initialConnector": "당첨(약 400개)",
+      "initialAriaLabel": "통상 시 당첨 결과 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 49%",
+          "title": "약 400개",
+          "description": "RUSH 없음",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        },
+        {
+          "rate": "약 50%",
+          "title": "약 400개 + RUSH",
+          "description": "복수 RUSH 돌입",
+          "route": "RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 1%",
+          "title": "약 400개 + 운명 분기",
+          "description": "운명 분기 직행",
+          "route": "운명 분기",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "복수 RUSH 돌입 약 51%",
+      "rush": {
+        "eyebrow": "LT · ST75",
+        "title": "복수 RUSH",
+        "detail": "75회전 · 약 1/95 · 계속 약 55% · 첫 대당첨은 운명 분기 100%"
+      },
+      "rushConnector": "2회째 이후 대당첨",
+      "rushAriaLabel": "RUSH 2회째 이후 대당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 48%",
+          "title": "약 1,500개",
+          "description": "BIG 1500 BONUS",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 52%",
+          "title": "운명 분기",
+          "description": "3,000개 이상",
+          "route": "→ 운명 분기",
+          "tone": "premium"
+        }
+      ],
+      "secondaryConnector": "운명 분기",
+      "secondaryRush": {
+        "eyebrow": "JUDGE",
+        "title": "운명 분기",
+        "detail": "성공률 약 50% · 3,000개 이상"
+      },
+      "secondaryRushConnector": "결과",
+      "secondaryAriaLabel": "운명 분기 결과 3가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "약 50%",
+          "title": "약 3,000개",
+          "description": "복수 RUSH 계속",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 29%",
+          "title": "약 6,000개",
+          "description": "BEAST ATTACK",
+          "route": "3,000개 · 약 65% 루프",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 21%",
+          "title": "약 9,000개",
+          "description": "초 BEAST ATTACK",
+          "route": "6,000개 · 약 30% 루프",
+          "tone": "premium"
+        }
+      ],
+      "loopNote": "상승 루프가 끝나도 복수 RUSH 복귀(공식 표기 '!?'). 약 6,000·9,000개는 통상 시 직행을 제외한 값 · 우타 중 대당첨은 V 입상이 조건 · 컴플리트 기능 탑재"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "당첨 1/399",
+        "description": "도안 당첨과 마녀 결전 BONUS를 합쳐 약 1/399, 대당첨 확률은 1/349입니다. 당첨 출옥은 약 400개입니다."
+      },
+      {
+        "phase": "STEP 02 · 돌입 판정",
+        "title": "RUSH 돌입 약 51%",
+        "description": "약 50%는 복수 RUSH, 약 1%는 운명 분기 직행이며 약 49%는 통상으로 돌아갑니다."
+      },
+      {
+        "phase": "STEP 03 · 복수 RUSH",
+        "title": "ST 75회·계속 약 55%",
+        "description": "약 1/95를 노립니다. 첫 대당첨은 운명 분기, 이후는 약 1,500개(48%) 또는 운명 분기(52%)입니다. 운명 분기에서는 3,000개(50%), 6,000개+BEAST ATTACK(29%), 9,000개+초 BEAST ATTACK(21%)을 노립니다."
+      }
+    ]
+  }
+}
