@@ -1,0 +1,319 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-ring-saikyo-ryoiki",
+  "officialNameJa": "eリング 最恐領域",
+  "nameKo": "e 링 최공 영역",
+  "aliases": [
+    "リング 最恐領域",
+    "eリング",
+    "貞子",
+    "링 최공영역",
+    "사다코",
+    "링 스마파치",
+    "최공 영역"
+  ],
+  "modelCode": "eリング最恐領域RHA",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "ORANGE",
+  "brand": "ORANGE",
+  "releaseDate": "2026-04-20",
+  "probabilities": {
+    "base": "1/348",
+    "symbolHit": "1/399",
+    "charge": "1/2723",
+    "highState": "1/129",
+    "rushHit": "1/8"
+  },
+  "rush": {
+    "nameJa": "最恐領域(ラッキートリガー3.0プラス)",
+    "type": "ST75회전(전반 5회 + 후반 70회)",
+    "entryRatePercent": 57,
+    "totalEntryRatePercent": 57,
+    "continuationRatePercent": 70,
+    "spins": 75,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "通常時の3・7図柄揃いは最恐領域へ直行、その他の図柄揃いは貞子覚醒BURSTチャレンジ成功で突入(図柄揃い全体の突入率 約57%)",
+      "貞子チャージ(約1/2723・300個)は図柄停止時の手役物落下で最恐領域に昇格する場合がある",
+      "ST前半5回転(貞子覚醒BURST・約1/8)の大当りは3,000個50% / 6,000個50%",
+      "ST後半70回転(呪いの連鎖・約1/129)の大当りは1,500個100%。大当りごとにST75回転が再スタートし、トータル継続率は約70%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約1500個(通常に戻る)",
+        "payoutBalls": 1500,
+        "ratePercent": 43,
+        "destination": "통상",
+        "confidence": "official",
+        "notes": [
+          "通常時の図柄揃い(特図1)"
+        ]
+      },
+      {
+        "label": "約1500個＋最恐領域",
+        "payoutBalls": 1500,
+        "ratePercent": 57,
+        "destination": "最恐領域",
+        "confidence": "official",
+        "notes": [
+          "通常時の図柄揃い(特図1)"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約3000個＋最恐領域継続",
+        "payoutBalls": 3000,
+        "ratePercent": 50,
+        "destination": "最恐領域",
+        "confidence": "official",
+        "notes": [
+          "ST前半5回転",
+          "特図2大当り2回分の出玉の合計値・V入賞が条件"
+        ]
+      },
+      {
+        "label": "約6000個＋最恐領域継続",
+        "payoutBalls": 6000,
+        "ratePercent": 50,
+        "destination": "最恐領域",
+        "confidence": "official",
+        "notes": [
+          "ST前半5回転",
+          "特図2大当り4回分の出玉の合計値・V入賞が条件"
+        ]
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "ST 후반 70회전(呪いの連鎖) 배분",
+        "items": [
+          {
+            "label": "約1500個＋最恐領域継続",
+            "payoutBalls": 1500,
+            "ratePercent": 100,
+            "destination": "最恐領域",
+            "confidence": "official",
+            "notes": [
+              "V入賞が条件"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 17.4,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4994",
+    "checkedAt": "2026-12-04"
+  },
+  "gameFlow": [
+    "通常時の図柄揃いは約1/399。約57%で最恐領域(LT)に突入し、約43%は通常に戻る(出玉は約1500個)",
+    "貞子チャージ(約1/2723・約300個)でも手役物が落下すれば最恐領域へ昇格",
+    "最恐領域はST75回転。前半5回転は約1/8で3000個か6000個",
+    "後半70回転は約1/129で1500個。大当りでST75回転が再スタート(トータル継続率 約70%)"
+  ],
+  "notes": [
+    "藤商事 공식 제품 페이지(fujimarukun.co.jp/products/machine/e_ring/sp/)의 '게임 플로우'(03-pc.png)와 '스펙'(02-pc.png: 통상 시·ST 전반·ST 후반) 이미지를 직접 읽어 확인했다. 배분은 p-town 대당첨 비율 이미지(hit_rate.jpg)와 일치하며 각 표의 합계는 100%다.",
+    "공식 스펙 이미지는 '당첨(図柄揃い) 약 1/399, ※대당첨 확률은 1/348'로 구분해 표기한다. p-town은 챠지 확률 1/2723을 함께 표기하므로 1/348은 챠지를 포함한 합산 확률이다.",
+    "최공 영역 돌입률 약 57%는 통상 시 도안이 맞은 경우의 비율이다. 사다코 챠지에서의 승격 확률은 공식·p-town 모두 수치를 공개하지 않았다. 3·7 도안과 그 외 도안의 비율, 사다코 각성 BURST 챌린지의 성공률도 수치가 없다.",
+    "ST 전반 확률 약 1/8은 특도 2 대당첨과 소당첨에서의 V 당첨 합산값, 후반 약 1/129는 전동 튤립 롱 개방 확률이다. 전반 5회 안의 당첨 기대도 약 49%는 p-town 값이며, 트타 계속률 약 70%는 전·후반을 합친 공식 값이다.",
+    "보더 17.4회전/1,000엔(등가)과 초당첨 1회당 기대 출옥 5,010개는 p-town 산출값(전지원 중 출옥 증감 -5%, 통상 2,000회전, 컴플리트 기능 미고려)이며 제조사 공식 값이 아니다.",
+    "한국어명 `e 링 최공 영역`과 용어(최공 영역·사다코 각성 BURST·저주의 연쇄·사다코 챠지·초 사다코 BONUS)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "藤商事 公式製品ページ(eリング 最恐領域)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_ring/sp/lp.html",
+      "type": "official",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "藤商事 公式 スペック画像(번역 이미지 원본)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_ring/sp/img/02-pc.png",
+      "type": "official",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "藤商事 公式 ゲームフロー画像(번역 이미지 원본)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_ring/sp/img/03-pc.png",
+      "type": "official",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "p-town 機種情報(ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/4994",
+      "type": "secondary",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10456",
+      "type": "secondary",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-04",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/ring-saikyo/machine.png",
+      "alt": "ORANGE eリング 最恐領域 스마파치 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10456"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상 시 → 최공 영역",
+        "url": "./assets/images/official/ring-saikyo/flow-ko.png",
+        "alt": "藤商事 공식 제품 페이지 게임 플로우 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙 ① 통상 시",
+        "title": "당첨 확률·돌입률·챠지",
+        "url": "./assets/images/official/ring-saikyo/spec1-ko.png",
+        "alt": "藤商事 공식 제품 페이지 스펙(통상 시) 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙 ② ST 전반",
+        "title": "사다코 각성 BURST 5회",
+        "url": "./assets/images/official/ring-saikyo/spec2-ko.png",
+        "alt": "藤商事 공식 제품 페이지 스펙(ST 전반) 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙 ③ ST 후반",
+        "title": "저주의 연쇄 70회",
+        "url": "./assets/images/official/ring-saikyo/spec3-ko.png",
+        "alt": "藤商事 공식 제품 페이지 스펙(ST 후반) 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/399",
+        "label": "당첨 확률"
+      },
+      {
+        "value": "57%",
+        "label": "LT 돌입(약)"
+      },
+      {
+        "value": "70%",
+        "label": "LT 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "통상 시 당첨 배분 (약 1,500개)",
+        "source": "initial",
+        "centerValue": "57%",
+        "centerLabel": "LT 돌입"
+      },
+      {
+        "title": "ST 전반 5회 중 배분",
+        "source": "rush",
+        "centerValue": "50%",
+        "centerLabel": "6000개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 링 최공 영역 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "당첨 1/399 · 사다코 챠지 1/2723(약 300개, 손 역물 낙하 시 승격)"
+      },
+      "initialConnector": "당첨(약 1,500개)",
+      "initialAriaLabel": "통상 시 당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 43%",
+          "title": "약 1,500개",
+          "description": "챌린지 실패",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        },
+        {
+          "rate": "약 57%",
+          "title": "약 1,500개 + LT",
+          "description": "3·7 직행 또는 챌린지 성공",
+          "route": "최공 영역",
+          "tone": "rush"
+        }
+      ],
+      "mergeLabel": "최공 영역 돌입 약 57%",
+      "rush": {
+        "eyebrow": "ST 전반",
+        "title": "사다코 각성 BURST",
+        "detail": "5회 · 약 1/8 · 당첨 기대도 약 49%"
+      },
+      "rushConnector": "전반 당첨",
+      "rushAriaLabel": "ST 전반 당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 3,000개",
+          "description": "ST 75회 재시작",
+          "route": "↻ 최공 영역",
+          "tone": "rush"
+        },
+        {
+          "rate": "50%",
+          "title": "약 6,000개",
+          "description": "ST 75회 재시작",
+          "route": "↻ 최공 영역",
+          "tone": "premium"
+        }
+      ],
+      "secondaryConnector": "전반 미당첨",
+      "secondaryRush": {
+        "eyebrow": "ST 후반",
+        "title": "저주의 연쇄",
+        "detail": "70회 · 약 1/129"
+      },
+      "secondaryRushConnector": "후반 당첨",
+      "secondaryAriaLabel": "ST 후반 당첨 결과",
+      "secondaryOutcomes": [
+        {
+          "rate": "100%",
+          "title": "약 1,500개",
+          "description": "ST 75회 재시작",
+          "route": "↻ 최공 영역",
+          "tone": "reset"
+        }
+      ],
+      "loopNote": "최공 영역 트타 계속률 약 70%(ST 전반·후반 합산). ST 75회 안에 당첨되지 않으면 통상 복귀. ST 중 당첨은 V 입상이 조건 · 컴플리트 기능 탑재"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "당첨 또는 챠지",
+        "description": "도안이 맞는 당첨은 약 1/399, 챠지까지 합친 합산 확률은 1/348입니다. 사다코 챠지(약 1/2723, 약 300개)는 손 역물이 떨어지면 최공 영역으로 승격합니다."
+      },
+      {
+        "phase": "STEP 02 · 당첨 판정",
+        "title": "LT 돌입 약 57%",
+        "description": "당첨 출옥은 약 1,500개입니다. 3·7 도안은 최공 영역으로 직행하고, 그 외 도안은 사다코 각성 BURST 챌린지에 성공하면 돌입합니다."
+      },
+      {
+        "phase": "STEP 03 · 최공 영역",
+        "title": "ST 75회·계속 약 70%",
+        "description": "전반 5회(약 1/8)에 당첨되면 약 3,000개 또는 6,000개가 각각 50%, 후반 70회(약 1/129)는 약 1,500개입니다. 당첨되면 ST 75회가 다시 시작됩니다."
+      }
+    ]
+  }
+}

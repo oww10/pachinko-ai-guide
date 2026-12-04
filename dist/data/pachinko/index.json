@@ -1,9 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-04",
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "e-ring-saikyo-ryoiki", "file": "e-ring-saikyo-ryoiki.json", "releaseDate": "2026-04-20" },
     { "id": "e-jigoku-shoujo-7500", "file": "e-jigoku-shoujo-7500.json", "releaseDate": "2025-12-08" },
     { "id": "e-megami-cafe-terrace", "file": "e-megami-cafe-terrace.json", "releaseDate": "2025-08-18" },
     { "id": "p-toaru2-light-premium-2000", "file": "p-toaru2-light-premium-2000.json", "releaseDate": "2025-02-03" },
