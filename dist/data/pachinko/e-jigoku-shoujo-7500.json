@@ -1,0 +1,393 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-jigoku-shoujo-7500",
+  "officialNameJa": "e地獄少女 7500Ver.",
+  "nameKo": "e 지옥소녀 7500Ver.",
+  "aliases": [
+    "地獄少女 7500",
+    "地獄少女 スマパチ",
+    "地獄少女 LT",
+    "e地獄少女",
+    "지옥소녀 7500",
+    "지옥소녀 스마파치",
+    "극지옥 BONUS"
+  ],
+  "modelCode": "e地獄少女7500Ver.RHZ",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "ORANGE",
+  "brand": "ORANGE",
+  "releaseDate": "2025-12-08",
+  "probabilities": {
+    "base": "1/349",
+    "symbolHit": null,
+    "charge": "1/429",
+    "highState": null,
+    "rushHit": "1/6"
+  },
+  "rush": {
+    "nameJa": "極地獄BONUS(ラッキートリガー3.0プラス)",
+    "type": "極地獄BONUSループ→地獄チャレンジ(4回転)",
+    "entryRatePercent": 52,
+    "totalEntryRatePercent": 52,
+    "continuationRatePercent": 77,
+    "spins": null,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "通常時はBIGスタート。きくりチャレンジ(約1/49で発生・成功率約1/2)→地獄ジャッジ(成功率約1/18)の成功、または地獄チャージ(約1/429)の昇格で初当り(超大当り7500)を獲得する",
+      "初当りは約7500個。約48%は通常に戻り、約52%で極地獄BONUS(突入時約3000個)に突入する",
+      "極地獄BONUSは約1500個が約77%でループ。ラウンド演出に失敗した約23%は地獄チャレンジ(4回転・当選確率約1/6)へ移行する",
+      "地獄チャレンジで大当りした約50%が極地獄BONUSに再突入、残り約50%は約1500個を獲得して地獄チャレンジが再スタートする"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約7500個(通常に戻る)",
+        "payoutBalls": 7500,
+        "ratePercent": 48,
+        "destination": "통상",
+        "confidence": "official",
+        "notes": [
+          "超大当り7500(地獄ジャッジ成功・図柄揃い・地獄チャージ昇格)",
+          "特図1・特図2大当り5回分の出玉の合計値・V入賞が条件"
+        ]
+      },
+      {
+        "label": "約7500個＋極地獄BONUS(3000)",
+        "payoutBalls": 7500,
+        "ratePercent": 52,
+        "destination": "極地獄BONUS",
+        "confidence": "official",
+        "notes": [
+          "突入時は約3000個(特図2大当り2回分)",
+          "ラウンド演出の成功で極地獄BONUS獲得"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約1500個＋極地獄BONUS継続",
+        "payoutBalls": 1500,
+        "ratePercent": 77,
+        "destination": "極地獄BONUS(ループ)",
+        "confidence": "official",
+        "notes": [
+          "ラウンド演出に成功",
+          "V当りはV入賞が条件"
+        ]
+      },
+      {
+        "label": "約1500個＋地獄チャレンジ",
+        "payoutBalls": 1500,
+        "ratePercent": 23,
+        "destination": "地獄チャレンジ",
+        "confidence": "official",
+        "notes": [
+          "ラウンド演出に失敗",
+          "V当りはV入賞が条件"
+        ]
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "地獄チャレンジ 中 배분",
+        "items": [
+          {
+            "label": "約3000個＋極地獄BONUS",
+            "payoutBalls": 3000,
+            "ratePercent": 50,
+            "destination": "極地獄BONUS再突入",
+            "confidence": "official",
+            "notes": [
+              "特図2大当り2回分の出玉の合計値・V入賞が条件"
+            ]
+          },
+          {
+            "label": "約1500個＋地獄チャレンジ",
+            "payoutBalls": 1500,
+            "ratePercent": 50,
+            "destination": "地獄チャレンジ再スタート",
+            "confidence": "official",
+            "notes": [
+              "V当りはV入賞が条件"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "極地獄BONUS 돌입 시 기대 출옥 배분",
+        "items": [
+          {
+            "label": "約3000個",
+            "payoutBalls": 3000,
+            "ratePercent": 23,
+            "destination": "極地獄BONUS",
+            "confidence": "official",
+            "notes": [
+              "特図2大当り2回分の出玉の合計値"
+            ]
+          },
+          {
+            "label": "約4500個",
+            "payoutBalls": 4500,
+            "ratePercent": 18,
+            "destination": "極地獄BONUS",
+            "confidence": "official",
+            "notes": [
+              "特図2大当り3回分の出玉の合計値"
+            ]
+          },
+          {
+            "label": "約6000個",
+            "payoutBalls": 6000,
+            "ratePercent": 14,
+            "destination": "極地獄BONUS",
+            "confidence": "official",
+            "notes": [
+              "特図2大当り4回分の出玉の合計値"
+            ]
+          },
+          {
+            "label": "約7500個",
+            "payoutBalls": 7500,
+            "ratePercent": 11,
+            "destination": "極地獄BONUS",
+            "confidence": "official",
+            "notes": [
+              "特図2大当り5回分の出玉の合計値"
+            ]
+          },
+          {
+            "label": "9000個以上",
+            "payoutBalls": 9000,
+            "ratePercent": 34,
+            "destination": "極地獄BONUS",
+            "confidence": "official",
+            "notes": [
+              "特図2大当り6回分以上の出玉の合計値"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 32.9,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4920",
+    "checkedAt": "2026-12-01"
+  },
+  "gameFlow": [
+    "通常時はBIGスタート。きくりチャレンジ(約1/49)→地獄ジャッジ(成功率約1/18)の成功または地獄チャージ(約1/429)昇格で初当り(超大当り7500)を獲得",
+    "初当りは約7500個。約52%が極地獄BONUS(突入時約3000個)に突入し、約48%は通常に戻る",
+    "極地獄BONUSは約1500個が約77%でループ。失敗時は地獄チャレンジ(4回転・当選確率約1/6)へ移行",
+    "地獄チャレンジで大当りした約50%が極地獄BONUS(約3000個)に再突入、約50%は約1500個を獲得して地獄チャレンジ再スタート"
+  ],
+  "notes": [
+    "藤商事 공식 사이트(fujimarukun.co.jp/products/machine/e_jigoku/sp/)의 '스펙'(07-pc.png: 통상 시·극지옥 BONUS·지옥 챌린지)과 '게임 플로우'(02-pc.png) 이미지를 직접 읽어 확인했다: 키쿠리 챌린지 발생 확률 약 1/49 · 성공률 약 1/2 · 지옥 저지 성공률 약 1/18(※대당첨 확률은 1/349) · 극지옥 BONUS 돌입률 약 52% · 지옥 챠지 확률 약 1/429, 도안 정렬 시 7,500개 통상 약 48% / 7,500개+극지옥 BONUS 3000 약 52%, 극지옥 BONUS 중 1,500개 지옥 챌린지 약 23% / 극지옥 BONUS 계속 약 77%(루프율 약 77%), 돌입 시 기대 출옥 3,000개 약 23% · 4,500개 약 18% · 6,000개 약 14% · 7,500개 약 11% · 9,000개 이상 약 34%(평균 약 7,800개 이상), 지옥 챌린지 당첨 확률 약 1/6 · 4회 · 성공률 약 50% · 1,500개 약 50% / 3,000개 극지옥 BONUS 약 50%.",
+    "공식 값은 p-town 대당첨 비율 이미지(hit_rate.jpg)의 값과 모두 일치한다(좌타 시 7500개 통상 약 48% / 극지옥 BONUS3000 약 52%, 극지옥 BONUS(3000) 중 1500개 지옥 챌린지 약 23% / 극지옥 BONUS 약 77%, 지옥 챌린지 중 1500개 약 50% / 3000개 극지옥 BONUS 약 50%). 각 표의 합계는 100%다.",
+    "'1/349'는 지옥 챠지(약 1/429)를 포함한 대당첨 확률이다. 공식 스펙 이미지는 '※대당첨 확률은 1/349'로 표기하고, 키쿠리 챌린지(약 1/49)·지옥 저지(약 1/18)의 확률은 연출의 발생·성공 확률이며 조건 장치 작동 확률과 다르다고 명시한다. 이 기종의 실제 도안 정렬 확률(지옥 챠지 제외)은 공식·p-town 모두 수치로 명시하지 않았다.",
+    "초당첨은 특도 1·특도 2 대당첨 5회분 합계 약 7,500개(V 입상이 조건)이며, 극지옥 BONUS 돌입 시에는 별도로 약 3,000개(특도 2 대당첨 2회분)를 얻는다. 극지옥 BONUS 돌입 시 평균 출옥은 약 7,800개 이상(공식), 한 번이라도 돌입한 후의 기대 출옥은 p-town에서 확인하지 못했다.",
+    "보더 32.9회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 2,661개(p-town 산출, 컴플리트 기능 미고려). 제조사 공식 값이 아니다. 유타임(遊タイム)은 탑재하지 않았다.",
+    "한국어명 `e 지옥소녀 7500Ver.`와 용어(극지옥 BONUS·지옥 챌린지·키쿠리 챌린지·지옥 저지·지옥 챠지·초대당첨 7500)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "藤商事 公式製品ページ(e地獄少女 7500Ver.)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_jigoku/sp/",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "藤商事 公式 スペック画像(번역 이미지 원본)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_jigoku/sp/img/07-pc.png",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "藤商事 公式 ゲームフロー画像(번역 이미지 원본)",
+      "url": "https://www.fujimarukun.co.jp/products/machine/e_jigoku/sp/img/02-pc.png",
+      "type": "official",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "p-town 機種情報(ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/4920",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10384",
+      "type": "secondary",
+      "checkedAt": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-01",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/jigoku-7500/machine.png",
+      "alt": "ORANGE e地獄少女 7500Ver. 스마파치 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10384"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 스펙 ① 통상 시",
+        "title": "시작 사양·확률·초당첨 배분",
+        "url": "./assets/images/official/jigoku-7500/spec1-ko.png",
+        "alt": "藤商事 공식 제품 페이지 스펙(통상 시) 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙 ② 극지옥 BONUS",
+        "title": "극지옥 BONUS 배분과 돌입 시 기대 출옥",
+        "url": "./assets/images/official/jigoku-7500/spec2-ko.png",
+        "alt": "藤商事 공식 제품 페이지 스펙(극지옥 BONUS) 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙 ③ 지옥 챌린지",
+        "title": "지옥 챌린지 스펙과 배분",
+        "url": "./assets/images/official/jigoku-7500/spec3-ko.png",
+        "alt": "藤商事 공식 제품 페이지 스펙(지옥 챌린지) 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상 시 → 초대당첨 7500 → 극지옥 BONUS",
+        "url": "./assets/images/official/jigoku-7500/flow-ko.png",
+        "alt": "藤商事 공식 제품 페이지 게임 플로우 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/349",
+        "label": "대당첨 확률"
+      },
+      {
+        "value": "52%",
+        "label": "BONUS 돌입(약)"
+      },
+      {
+        "value": "77%",
+        "label": "BONUS 루프(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초당첨 배분 (약 7,500개)",
+        "source": "initial",
+        "centerValue": "52%",
+        "centerLabel": "BONUS 돌입"
+      },
+      {
+        "title": "극지옥 BONUS 중 배분",
+        "source": "rush",
+        "centerValue": "77%",
+        "centerLabel": "루프"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 지옥소녀 7500Ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/349 · 키쿠리 챌린지→지옥 저지·지옥 챠지 성공으로 초당첨"
+      },
+      "initialConnector": "초당첨(초대당첨 7500)",
+      "initialAriaLabel": "초당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 48%",
+          "title": "약 7,500개",
+          "description": "극지옥 BONUS 없음",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        },
+        {
+          "rate": "약 52%",
+          "title": "약 7,500개 + 극지옥 BONUS",
+          "description": "돌입 시 약 3,000개",
+          "route": "BONUS",
+          "tone": "rush"
+        }
+      ],
+      "mergeLabel": "극지옥 BONUS 돌입 약 52%",
+      "rush": {
+        "eyebrow": "LOOP",
+        "title": "극지옥 BONUS",
+        "detail": "약 1,500개 루프 · 루프율 약 77% · 돌입 시 평균 약 7,800개 이상"
+      },
+      "rushConnector": "라운드 연출",
+      "rushAriaLabel": "극지옥 BONUS 라운드 연출 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 77%",
+          "title": "약 1,500개",
+          "description": "연출 성공",
+          "route": "↻ 극지옥 BONUS 계속",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 23%",
+          "title": "약 1,500개",
+          "description": "연출 실패",
+          "route": "→ 지옥 챌린지",
+          "tone": "rush"
+        }
+      ],
+      "secondaryConnector": "연출 실패",
+      "secondaryRush": {
+        "eyebrow": "RETRY",
+        "title": "지옥 챌린지",
+        "detail": "4회전 · 당첨 확률 약 1/6 · 성공률 약 50% · 보류 없음"
+      },
+      "secondaryRushConnector": "지옥 챌린지 중 대당첨",
+      "secondaryAriaLabel": "지옥 챌린지 중 대당첨 결과 2가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "약 50%",
+          "title": "약 3,000개",
+          "description": "극지옥 BONUS 재돌입",
+          "route": "→ 극지옥 BONUS",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 50%",
+          "title": "약 1,500개",
+          "description": "지옥 챌린지 재시작",
+          "route": "↻ 지옥 챌린지",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "극지옥 BONUS 돌입 시 기대 출옥 3,000개 약 23% · 4,500개 약 18% · 6,000개 약 14% · 7,500개 약 11% · 9,000개 이상 약 34%(평균 약 7,800개 이상). V 입상이 조건이며 3,000개 이상은 특도 2 대당첨 2회분 이상의 합계 · 컴플리트 기능 탑재"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "초대당첨 7500 노리기",
+        "description": "BIG 스타트로 키쿠리 챌린지(약 1/49, 성공률 약 1/2)→지옥 저지(성공률 약 1/18)를 넘기거나 지옥 챠지(약 1/429)에서 승격하면 약 7,500개 초당첨입니다. 대당첨 확률은 1/349입니다."
+      },
+      {
+        "phase": "STEP 02 · 극지옥 BONUS",
+        "title": "돌입 약 52%·루프율 약 77%",
+        "description": "초당첨의 약 52%가 극지옥 BONUS(돌입 시 약 3,000개)에 들어갑니다. 약 1,500개가 약 77%로 루프하며, 연출에 실패하면 지옥 챌린지로 이동합니다."
+      },
+      {
+        "phase": "STEP 03 · 지옥 챌린지",
+        "title": "4회전·성공률 약 50%",
+        "description": "4회전 동안 당첨(약 1/6)을 노립니다. 대당첨의 약 50%는 약 3,000개와 함께 극지옥 BONUS에 재돌입하고, 나머지 약 50%는 약 1,500개를 얻고 지옥 챌린지가 다시 시작됩니다."
+      }
+    ]
+  }
+}
