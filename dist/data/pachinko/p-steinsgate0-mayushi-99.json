@@ -1,0 +1,334 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "p-steinsgate0-mayushi-99",
+  "officialNameJa": "デカスタPシュタインズ・ゲート ゼロ まゆしぃば～じょん",
+  "nameKo": "데카스타 P 슈타인즈 게이트 제로 마유시 ver.",
+  "aliases": [
+    "シュタインズ・ゲート ゼロ まゆしぃ",
+    "シュタゲ0 甘デジ",
+    "슈타인즈 게이트 제로",
+    "슈타게 제로",
+    "마유시 ver",
+    "RUSH 0 HYPER"
+  ],
+  "modelCode": "PSTEINS;GATE0N3",
+  "machineType": "pachinko",
+  "format": "P",
+  "maker": "ニューギン",
+  "brand": "ニューギン",
+  "releaseDate": "2025-10-06",
+  "probabilities": {
+    "base": "1/99.9",
+    "symbolHit": null,
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/59.4"
+  },
+  "rush": {
+    "nameJa": "RUSH 0(上位:RUSH 0 HYPER・鳳凰院凶真ZONE)",
+    "type": "ST50회 + 잔여 보류 4개",
+    "entryRatePercent": 50,
+    "totalEntryRatePercent": 50,
+    "continuationRatePercent": 60,
+    "spins": 50,
+    "remainingHolds": 4,
+    "timeShortSpins": null,
+    "gates": [
+      "初当り(4R約400個)の50%がRUSH 0に突入。7図柄は直行、それ以外は昇格成功で突入",
+      "RUSH 0はST50回転＋残り保留4個・実質確率1/59.4・継続率約60%",
+      "RUSH 0中のタイムリープ(出玉なし)の50%でラッキートリガー(RUSH 0 HYPER・ST150回転・継続率約93%)",
+      "LT中のタイムリープは次回大当りまで継続する鳳凰院凶真ZONE(ST10000回転)へ"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "4R(約400個)通常",
+        "payoutBalls": 400,
+        "ratePercent": 50,
+        "destination": "통상",
+        "confidence": "secondary",
+        "notes": [
+          "時短なし"
+        ]
+      },
+      {
+        "label": "4R(約400個)＋RUSH 0",
+        "payoutBalls": 400,
+        "ratePercent": 50,
+        "destination": "RUSH 0(ST50回)",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "10R(約1000個)＋ST50回",
+        "payoutBalls": 1000,
+        "ratePercent": 48,
+        "destination": "RUSH 0",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "3R(約300個)＋ST50回",
+        "payoutBalls": 300,
+        "ratePercent": 48,
+        "destination": "RUSH 0",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "タイムリープ(出玉なし)＋ST50回",
+        "payoutBalls": 0,
+        "ratePercent": 2,
+        "destination": "RUSH 0",
+        "confidence": "secondary",
+        "notes": [
+          "STリセット"
+        ]
+      },
+      {
+        "label": "タイムリープ(出玉なし)＋ST150回",
+        "payoutBalls": 0,
+        "ratePercent": 2,
+        "destination": "RUSH 0 HYPER",
+        "confidence": "secondary",
+        "notes": [
+          "ラッキートリガー"
+        ]
+      }
+    ],
+    "climax": [
+      {
+        "label": "10R(約1000個)＋ST150回",
+        "payoutBalls": 1000,
+        "ratePercent": 48,
+        "destination": "RUSH 0 HYPER",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "3R(約300個)＋ST150回",
+        "payoutBalls": 300,
+        "ratePercent": 48,
+        "destination": "RUSH 0 HYPER",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "タイムリープ(出玉なし)＋ST10000回",
+        "payoutBalls": 0,
+        "ratePercent": 4,
+        "destination": "鳳凰院凶真ZONE",
+        "confidence": "secondary",
+        "notes": [
+          "実質次回大当りまで"
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 29.5,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4886",
+    "checkedAt": "2026-12-04"
+  },
+  "gameFlow": [
+    "初当り(1/99.9)は4R約400個。50%がRUSH 0に突入",
+    "RUSH 0はST50回転＋残り保留4個・1/59.4・継続率約60%",
+    "タイムリープの50%でLT(RUSH 0 HYPER・ST150回転・継続率約93%)",
+    "LT中のタイムリープは鳳凰院凶真ZONEで次回大当りまで継続"
+  ],
+  "notes": [
+    "제조사 공식 자료를 확보하지 못했다(2026-12-04). 뉴긴 공식 'Pシュタインズ・ゲート ゼロ' 페이지(steinsgate0)는 RUSH 전지원 140회·계속 약 80%의 다른 사양이어서 사용하지 않았고, 이 기종의 공식 페이지는 찾지 못했다. 따라서 공식 이미지 번역본은 없으며 수치는 p-town 값(secondary)이다.",
+    "p-town 본문과 대당첨 비율 이미지(hit_rate.jpg)·게임 플로우 이미지(flow.jpg)를 읽어 대조했다. 각 배분 표의 합계는 100%다. 해당 이미지는 '수치 등은 독자 조사'라고 표기한다.",
+    "계속률 약 60%·약 93%는 잔여 보류 4개를 포함한 값이며, 잔여 보류에서의 대당첨 배분은 RUSH 0과 같다.",
+    "보더 29.5회전/1,000엔(등가)과 초당첨 1회당 기대 출옥 848개는 p-town 산출값(전지원 중 출옥 증감 -5%, 통상 2,000회전)이다.",
+    "한국어명 `데카스타 P 슈타인즈 게이트 제로 마유시 ver.`와 용어(타임 리프·호오인 쿄마 ZONE·운명석의 문 BONUS)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "p-town 機種情報(スペック・大当り詳細・ゲームフロー・ボーダー)",
+      "url": "https://p-town.dmm.com/machines/4886",
+      "type": "secondary",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10347",
+      "type": "secondary",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-04",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities.base",
+      "probabilities.rushHit",
+      "payouts"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/steinsgate0-mayushi/machine.png",
+      "alt": "ニューギン デカスタPシュタインズ・ゲート ゼロ まゆしぃば～じょん 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10347"
+    },
+    "translatedImages": [],
+    "keyStats": [
+      {
+        "value": "1/99.9",
+        "label": "대당첨 확률"
+      },
+      {
+        "value": "50%",
+        "label": "RUSH 돌입"
+      },
+      {
+        "value": "93%",
+        "label": "LT 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초당첨 배분 (약 400개)",
+        "source": "initial",
+        "centerValue": "50%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "RUSH 0 중 배분",
+        "source": "rush",
+        "centerValue": "48%",
+        "centerLabel": "1000개"
+      },
+      {
+        "title": "RUSH 0 HYPER 중 배분",
+        "source": "climax",
+        "centerValue": "48%",
+        "centerLabel": "1000개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "데카스타 P 슈타인즈 게이트 제로 마유시 ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/99.9 · 초당첨은 4R 약 400개"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 400개",
+          "description": "승격 실패",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        },
+        {
+          "rate": "50%",
+          "title": "약 400개 + RUSH",
+          "description": "7 도안 직행 또는 승격",
+          "route": "RUSH 0",
+          "tone": "rush"
+        }
+      ],
+      "mergeLabel": "RUSH 돌입 50%",
+      "rush": {
+        "eyebrow": "ST50",
+        "title": "RUSH 0",
+        "detail": "50회 + 보류 4개 · 1/59.4 · 계속 약 60%"
+      },
+      "rushConnector": "RUSH 0 중 당첨",
+      "rushAriaLabel": "RUSH 0 중 결과 4가지",
+      "rushOutcomes": [
+        {
+          "rate": "48%",
+          "title": "약 1,000개",
+          "description": "10R",
+          "route": "↻ ST50",
+          "tone": "rush"
+        },
+        {
+          "rate": "48%",
+          "title": "약 300개",
+          "description": "3R",
+          "route": "↻ ST50",
+          "tone": "rush"
+        },
+        {
+          "rate": "2%",
+          "title": "출옥 없음",
+          "description": "타임 리프",
+          "route": "↻ ST50",
+          "tone": "reset"
+        },
+        {
+          "rate": "2%",
+          "title": "출옥 없음",
+          "description": "타임 리프",
+          "route": "→ HYPER",
+          "tone": "premium"
+        }
+      ],
+      "secondaryConnector": "LT 돌입",
+      "secondaryRush": {
+        "eyebrow": "LT · ST150",
+        "title": "RUSH 0 HYPER",
+        "detail": "150회 + 보류 4개 · 1/59.4 · 계속 약 93%"
+      },
+      "secondaryRushConnector": "HYPER 중 당첨",
+      "secondaryAriaLabel": "HYPER 중 결과 3가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "48%",
+          "title": "약 1,000개",
+          "description": "10R",
+          "route": "↻ ST150",
+          "tone": "premium"
+        },
+        {
+          "rate": "48%",
+          "title": "약 300개",
+          "description": "3R",
+          "route": "↻ ST150",
+          "tone": "rush"
+        },
+        {
+          "rate": "4%",
+          "title": "출옥 없음",
+          "description": "타임 리프",
+          "route": "호오인 쿄마 ZONE",
+          "tone": "reset"
+        }
+      ],
+      "loopNote": "ST 회전수 안에 당첨되지 않으면 통상 복귀. 호오인 쿄마 ZONE(ST10000회)은 다음 대당첨까지 이어지는 구간. 잔여 보류의 배분은 RUSH 0과 동일"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 1/99.9",
+        "description": "초당첨은 4R 약 400개이며 50%가 RUSH 0에 돌입합니다. 7 도안은 직행, 그 외 도안은 승격에 성공하면 돌입합니다."
+      },
+      {
+        "phase": "STEP 02 · RUSH 0",
+        "title": "ST 50회·계속 약 60%",
+        "description": "실질 1/59.4를 50회(잔여 보류 4개) 노립니다. 출옥이 없는 타임 리프 중 절반(전체의 2%)은 러키 트리거에 돌입합니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH 0 HYPER",
+        "title": "ST 150회·계속 약 93%",
+        "description": "LT에서는 150회로 늘어납니다. 대당첨은 약 1,000개 48%, 약 300개 48%이며, 타임 리프 4%는 호오인 쿄마 ZONE으로 이동합니다."
+      }
+    ]
+  }
+}
