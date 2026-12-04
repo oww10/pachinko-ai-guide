@@ -4,6 +4,7 @@
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "e-accelerator-saikyo", "file": "e-accelerator-saikyo.json", "releaseDate": "2026-07-06" },
     { "id": "e-ring-saikyo-ryoiki", "file": "e-ring-saikyo-ryoiki.json", "releaseDate": "2026-04-20" },
     { "id": "e-jigoku-shoujo-7500", "file": "e-jigoku-shoujo-7500.json", "releaseDate": "2025-12-08" },
     { "id": "e-megami-cafe-terrace", "file": "e-megami-cafe-terrace.json", "releaseDate": "2025-08-18" },
