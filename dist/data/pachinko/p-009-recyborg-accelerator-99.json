@@ -1,0 +1,338 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "p-009-recyborg-accelerator-99",
+  "officialNameJa": "P009 RE:CYBORG ACCELERATOR EDITION 99ver.",
+  "nameKo": "P 009 RE:CYBORG 액셀러레이터 에디션 99ver.",
+  "aliases": [
+    "009 RE:CYBORG 99",
+    "サイボーグ009 甘デジ",
+    "사이보그 009 99",
+    "009 아마데지",
+    "가속 RUSH 99"
+  ],
+  "modelCode": "P009 RE:CYBORG N3-K",
+  "machineType": "pachinko",
+  "format": "P",
+  "maker": "ニューギン",
+  "brand": "ニューギン",
+  "releaseDate": "2023-03-06",
+  "probabilities": {
+    "base": "1/99.90",
+    "symbolHit": null,
+    "charge": null,
+    "highState": "1/47.45",
+    "rushHit": null
+  },
+  "rush": {
+    "nameJa": "加速RUSH",
+    "type": "V-ST 70회",
+    "entryRatePercent": 53,
+    "totalEntryRatePercent": 53,
+    "continuationRatePercent": 78,
+    "spins": 70,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "初当りの0.5%(9図柄揃い・7R確変)は加速RUSHに直行",
+      "89.5%(3R通常)と10%(2R通常)は時短70回転へ",
+      "時短70回転中の大当りで加速RUSHに突入(直行と引き戻し込みの突入率約53%)",
+      "加速RUSHはST70回・高確率1/47.45・継続率約78%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "7R確変(約700個)",
+        "payoutBalls": 700,
+        "ratePercent": 0.5,
+        "destination": "加速RUSH直行",
+        "confidence": "official",
+        "notes": [
+          "9図柄揃い"
+        ]
+      },
+      {
+        "label": "3R通常(約300個)",
+        "payoutBalls": 300,
+        "ratePercent": 89.5,
+        "destination": "チャンスゾーン(時短70回)",
+        "confidence": "official",
+        "notes": [
+          "9以外の図柄揃い"
+        ]
+      },
+      {
+        "label": "2R通常(約200個)",
+        "payoutBalls": 200,
+        "ratePercent": 10,
+        "destination": "チャンスタイム(時短70回)",
+        "confidence": "official",
+        "notes": [
+          "特殊演出当たり"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "10R確変(約1000個)",
+        "payoutBalls": 1000,
+        "ratePercent": 25,
+        "destination": "加速RUSH(ST70回)",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "9R確変(約900個)",
+        "payoutBalls": 900,
+        "ratePercent": 3,
+        "destination": "加速RUSH(ST70回)",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "8R確変(約800個)",
+        "payoutBalls": 800,
+        "ratePercent": 3,
+        "destination": "加速RUSH(ST70回)",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "7R確変(約700個)",
+        "payoutBalls": 700,
+        "ratePercent": 5,
+        "destination": "加速RUSH(ST70回)",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "6R確変(約600個)",
+        "payoutBalls": 600,
+        "ratePercent": 4,
+        "destination": "加速RUSH(ST70回)",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "5R確変(約500個)",
+        "payoutBalls": 500,
+        "ratePercent": 5,
+        "destination": "加速RUSH(ST70回)",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "4R確変(約400個)",
+        "payoutBalls": 400,
+        "ratePercent": 5,
+        "destination": "加速RUSH(ST70回)",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "3R確変(約300個)",
+        "payoutBalls": 300,
+        "ratePercent": 50,
+        "destination": "加速RUSH(ST70回)",
+        "confidence": "official",
+        "notes": []
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 18.7,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4307",
+    "checkedAt": "2026-12-04"
+  },
+  "gameFlow": [
+    "通常時の大当り(1/99.90)は99.5%が通常大当りで時短70回転へ。0.5%は加速RUSHに直行",
+    "時短70回転中の大当り(引き戻し)で加速RUSHへ",
+    "加速RUSHはST70回(前半60回転・後半10回転で演出が変化)・1/47.45・継続率約78%",
+    "右打ち中の大当りは約300個50%・約1000個25%・約400～900個25%"
+  ],
+  "notes": [
+    "ニューギン 공식 페이지(newgin.co.jp/pub/machine/009acceleratoredition/specn3-k.html)의 99ver. 스펙 이미지(images/specn3-k/spec.png)를 직접 읽어 확인했다. 대당첨 내역은 p-town 이미지(hit_rate.jpg)와 일치하며 각 표의 합계는 100%다.",
+    "공식 게임 플로우 이미지(images/flow/flow.png)는 시단 100회를 표시하는 1/199 사양의 것이어서 이 기종에는 사용하지 않았다. 게임 진행은 공식 스펙과 p-town 본문·게임 플로우 이미지를 근거로 자체 도식으로 정리했다.",
+    "RUSH 돌입률 약 53%는 공식 표기(시단 되찾기 포함)다. 시단 70회전의 당첨 비율 약 50.6%는 p-town 값이다.",
+    "ATTACK ZONE·DEFENCE ZONE의 경계는 p-town 게임 플로우 이미지가 1~59회/60~70회, 본문이 전반 60회전·후반 10회전으로 설명해 1회 다르다. 공식 99ver. 자료에서는 확인하지 못했다.",
+    "보더 18.7회전/1,000엔(등가)은 p-town 산출값(전지원 중 출옥 증감 없음, 통상 2,000회전)이며, 초당첨 1회당 기대 출옥 1,340개는 p-town의 통상 10만 회전 산출값이다.",
+    "기기 이미지는 공식 페이지의 반면 이미지(images/specn3-k/kyotai.png)이며 바깥 테두리의 흔적만 투명 처리했다.",
+    "한국어명과 용어(가속 RUSH·찬스 존·찬스 타임)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "ニューギン 公式スペックページ(99ver.)",
+      "url": "https://www.newgin.co.jp/pub/machine/009acceleratoredition/specn3-k.html",
+      "type": "official",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "p-town 機種情報(ボーダー・大当り詳細・ゲームフロー)",
+      "url": "https://p-town.dmm.com/machines/4307",
+      "type": "secondary",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-04",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/009-recyborg-ae-99/machine.png",
+      "alt": "ニューギン P009 RE:CYBORG ACCELERATOR EDITION 99ver. 반면 이미지",
+      "caption": "반면(공식)",
+      "credit": "ニューギン 공식 제품 페이지",
+      "sourceUrl": "https://www.newgin.co.jp/pub/machine/009acceleratoredition/specn3-k.html"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 스펙",
+        "title": "99ver. 스펙표와 대당첨 내역",
+        "url": "./assets/images/official/009-recyborg-ae-99/spec-ko.png",
+        "alt": "ニューギン 공식 99ver. 스펙 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/99.9",
+        "label": "대당첨 확률"
+      },
+      {
+        "value": "53%",
+        "label": "RUSH 돌입(약)"
+      },
+      {
+        "value": "78%",
+        "label": "RUSH 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초당첨 배분 (특도1)",
+        "source": "initial",
+        "centerValue": "99.5%",
+        "centerLabel": "시단 70회"
+      },
+      {
+        "title": "우타 중 배분 (특도2)",
+        "source": "rush",
+        "centerValue": "50%",
+        "centerLabel": "300개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "P 009 RE:CYBORG 액셀러레이터 에디션 99ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/99.90"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "89.5%",
+          "title": "3R 약 300개",
+          "description": "9 이외 도안 당첨",
+          "route": "찬스 존",
+          "tone": "return"
+        },
+        {
+          "rate": "10%",
+          "title": "2R 약 200개",
+          "description": "특수 연출 당첨",
+          "route": "찬스 타임",
+          "tone": "reset"
+        },
+        {
+          "rate": "0.5%",
+          "title": "7R 약 700개",
+          "description": "9 도안 당첨",
+          "route": "가속 RUSH 직행",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "통상 대당첨 99.5%",
+      "rush": {
+        "eyebrow": "시단",
+        "title": "찬스 존 / 찬스 타임",
+        "detail": "시단 70회 · 당첨 약 50.6%"
+      },
+      "rushConnector": "시단 70회 결과",
+      "rushAriaLabel": "시단 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 50.6%",
+          "title": "대당첨",
+          "description": "V-ST 돌입",
+          "route": "가속 RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 49.4%",
+          "title": "당첨 없음",
+          "description": "시단 종료",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        }
+      ],
+      "secondaryConnector": "가속 RUSH 돌입(합계 약 53%)",
+      "secondaryRush": {
+        "eyebrow": "V-ST",
+        "title": "가속 RUSH",
+        "detail": "ST 70회 · 1/47.45 · 계속 약 78%"
+      },
+      "secondaryRushConnector": "RUSH 중 대당첨",
+      "secondaryAriaLabel": "RUSH 중 출옥 3구간",
+      "secondaryOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 300개",
+          "description": "3R",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "25%",
+          "title": "약 400~900개",
+          "description": "4R~9R",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "25%",
+          "title": "약 1,000개",
+          "description": "10R",
+          "route": "↻ RUSH",
+          "tone": "premium"
+        }
+      ],
+      "loopNote": "ST 70회 안에 당첨되지 않으면 통상 복귀. 전반 60회전과 후반 10회전은 연출이 변화"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 1/99.90",
+        "description": "초당첨의 99.5%는 통상 대당첨(3R 89.5%, 2R 10%)이고 0.5%는 7R 확변으로 가속 RUSH에 직행합니다."
+      },
+      {
+        "phase": "STEP 02 · 시단 70회",
+        "title": "되찾기 약 50.6%",
+        "description": "시단 70회에서 당첨되면 가속 RUSH에 돌입합니다. 직행과 되찾기를 합친 돌입률은 약 53%입니다."
+      },
+      {
+        "phase": "STEP 03 · 가속 RUSH",
+        "title": "ST 70회·계속 약 78%",
+        "description": "고확률 1/47.45를 70회 노립니다. 대당첨의 50%는 약 300개, 25%는 약 400~900개, 25%는 약 1,000개입니다."
+      }
+    ]
+  }
+}
