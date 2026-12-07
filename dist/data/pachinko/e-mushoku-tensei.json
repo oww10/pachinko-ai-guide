@@ -1,0 +1,265 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-mushoku-tensei",
+  "officialNameJa": "e 無職転生 ～異世界行ったら本気だす～",
+  "nameKo": "e 무직전생 ~이세계에 갔으면 최선을 다한다~",
+  "aliases": [
+    "無職転生",
+    "무직전생",
+    "루데우스",
+    "록시",
+    "에리스",
+    "실피",
+    "무직전생 RUSH",
+    "마력 챠지"
+  ],
+  "modelCode": "e無職転生〜異世界行ったら本気だす〜H2E",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "ニューギン",
+  "brand": "ニューギン",
+  "releaseDate": "2026-07-06",
+  "probabilities": {
+    "base": "1/348.6",
+    "symbolHit": "1/399.6",
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/90.4"
+  },
+  "rush": {
+    "nameJa": "無職転生RUSH",
+    "type": "라키트리거 3.0 플러스 · ST 130회",
+    "entryRatePercent": 54,
+    "totalEntryRatePercent": 54,
+    "continuationRatePercent": 76.5,
+    "spins": 130,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "通常時の図柄揃い(約1/399.6)の約54%がRUSH突入",
+      "RUSH突入でラッキートリガー発動(ST130回転)",
+      "ST130回転の継続率は約76.5%",
+      "魔力チャージ(約300個)は昇格すればRUSHへ"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約1200個＋無職転生RUSH",
+        "payoutBalls": 1200,
+        "ratePercent": 54,
+        "destination": "無職転生RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約1200個・時短なし",
+        "payoutBalls": 1200,
+        "ratePercent": 46,
+        "destination": "통상",
+        "confidence": "official",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約1500個",
+        "payoutBalls": 1500,
+        "ratePercent": 50,
+        "destination": "無職転生RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約3000個(1500個×2回)",
+        "payoutBalls": 3000,
+        "ratePercent": 26.5,
+        "destination": "無職転生RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約6000個(1500個×4回)",
+        "payoutBalls": 6000,
+        "ratePercent": 23.5,
+        "destination": "無職転生RUSH",
+        "confidence": "official",
+        "notes": []
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 17.0,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5046",
+    "checkedAt": "2026-12-07"
+  },
+  "gameFlow": [
+    "通常時の大当りは図柄揃い(異世界BONUS 約1200個)か魔力チャージ(約300個)",
+    "異世界BONUSの演出成功(約54%)で無職転生RUSHへ",
+    "RUSHはST130回転。大当りは約1500・3000・6000個",
+    "演出モードはバトル特化とヒロイン特化を選択可能"
+  ],
+  "notes": [
+    "공식 특설 사이트(e-mushokutensei.jp)의 스펙(spec_contents_pc.png)·게임 플로우(gameflow_image_pc.webp) 이미지를 직접 읽었다. 배분은 p-town 이미지(hit_rate.jpg)와 일치한다.",
+    "합산 확률 약 1/348.6은 마력 챠지를 포함한 값이다. 챠지 단독 확률과 RUSH 승격 비율은 공개 자료에서 확인하지 못했다. 型式名과 導入開始日 2026-07-06은 p-town 값이다.",
+    "보더 17.0회전/1,000엔과 초당첨 1회당 기대 출옥 5,134개는 p-town 산출값이다.",
+    "한국어명과 용어(이세계 BONUS·진심 저지·마석다두룡)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "公式特設サイト(スペック・ゲームフロー)",
+      "url": "https://www.e-mushokutensei.jp/",
+      "type": "official",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 機種情報(型式名・導入日・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5046",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10515",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-07",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/mushoku-tensei/machine.png",
+      "alt": "ニューギン e無職転生 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10515"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상 → 이세계 BONUS → 무직전생 RUSH",
+        "url": "./assets/images/official/mushoku-tensei/flow-ko.png",
+        "alt": "공식 특설 사이트 게임 플로우 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙",
+        "title": "확률·계속률과 배분",
+        "url": "./assets/images/official/mushoku-tensei/spec-ko.png",
+        "alt": "공식 특설 사이트 스펙 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/399.6",
+        "label": "당첨 확률(약)"
+      },
+      {
+        "value": "54%",
+        "label": "RUSH 돌입(약)"
+      },
+      {
+        "value": "76%",
+        "label": "ST 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "당첨 시 배분",
+        "source": "initial",
+        "centerValue": "54%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "RUSH 중 배분",
+        "source": "rush",
+        "centerValue": "50%",
+        "centerLabel": "3000개 이상"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 무직전생 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "당첨 약 1/399.6 · 마력 챠지(약 300개, 승격 시 RUSH)"
+      },
+      "initialConnector": "당첨",
+      "initialAriaLabel": "당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "46%",
+          "title": "약 1,200개",
+          "description": "시단 없음",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        },
+        {
+          "rate": "54%",
+          "title": "약 1,200개",
+          "description": "연출 성공",
+          "route": "→ 무직전생 RUSH",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "RUSH 돌입 약 54%",
+      "rush": {
+        "eyebrow": "LT",
+        "title": "무직전생 RUSH",
+        "detail": "ST 130회 · 약 1/90.4 · 계속 약 76.5%"
+      },
+      "rushConnector": "RUSH 중 대당첨",
+      "rushAriaLabel": "RUSH 중 대당첨 결과 3구간",
+      "rushOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 1,500개",
+          "description": "10R",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "26.5%",
+          "title": "약 3,000개",
+          "description": "1,500개×2",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "23.5%",
+          "title": "약 6,000개",
+          "description": "1,500개×4",
+          "route": "↻ RUSH",
+          "tone": "premium"
+        }
+      ],
+      "loopNote": "ST 130회에서 당첨되지 않으면 통상 복귀"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "당첨 약 1/399.6",
+        "description": "마력 챠지를 포함한 합산 확률은 약 1/348.6입니다."
+      },
+      {
+        "phase": "STEP 02 · 이세계 BONUS",
+        "title": "약 54%가 RUSH",
+        "description": "약 1,200개를 얻고, 연출에 성공하면 무직전생 RUSH에 들어갑니다."
+      },
+      {
+        "phase": "STEP 03 · 무직전생 RUSH",
+        "title": "ST 130회 · 계속 약 76.5%",
+        "description": "RUSH 중 대당첨은 약 1,500개 이상이며 최대 약 6,000개입니다."
+      }
+    ]
+  }
+}

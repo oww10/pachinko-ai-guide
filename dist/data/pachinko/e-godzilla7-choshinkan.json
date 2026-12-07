@@ -1,0 +1,319 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-godzilla7-choshinkan",
+  "officialNameJa": "デカスタeGODZILLA7 超震撼ver.",
+  "nameKo": "데카스타 e 고질라7 초진감 ver.",
+  "aliases": [
+    "ゴジラ",
+    "ゴジラ7",
+    "GODZILLA",
+    "고질라",
+    "초진감",
+    "UG-RUSH",
+    "얼티밋 챠지"
+  ],
+  "modelCode": "eGODZILLA7H",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "ニューギン",
+  "brand": "ニューギン",
+  "releaseDate": "2026-10-05",
+  "probabilities": {
+    "base": "1/229.95",
+    "symbolHit": null,
+    "charge": "1/275",
+    "highState": null,
+    "rushHit": "1/84.13"
+  },
+  "rush": {
+    "nameJa": "ULTIMATE G-RUSH(UG-RUSH)",
+    "type": "라키트리거 · ST 120회",
+    "entryRatePercent": 76.5,
+    "totalEntryRatePercent": 82.6,
+    "continuationRatePercent": 76.2,
+    "spins": 120,
+    "remainingHolds": null,
+    "timeShortSpins": 120,
+    "gates": [
+      "通常時は震撼ジャッジメント(1/58.99・成功率約42%)から図柄揃い(約1/9.9)",
+      "図柄揃いの76.5%がST直行、23.5%は時短120回転(引き戻し約26%)",
+      "図柄揃い後のLT突入率は引き戻し込みで約82.6%",
+      "UG-RUSHはST120回転・継続率約76.2%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約1500個＋USJ＋ST",
+        "payoutBalls": 1500,
+        "ratePercent": 70,
+        "destination": "アルティメットスーパージャッジメント",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約1500個＋ST",
+        "payoutBalls": 1500,
+        "ratePercent": 6.5,
+        "destination": "UG-RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約1500個＋時短120回",
+        "payoutBalls": 1500,
+        "ratePercent": 23.5,
+        "destination": "時短",
+        "confidence": "official",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約1500個＋ST",
+        "payoutBalls": 1500,
+        "ratePercent": 50,
+        "destination": "UG-RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "アルティメットチャージ(約1500～7500個)",
+        "payoutBalls": null,
+        "ratePercent": 50,
+        "destination": "UG-RUSH",
+        "confidence": "official",
+        "notes": []
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "얼티밋 챠지 출옥 배분",
+        "items": [
+          {
+            "label": "約4500個",
+            "payoutBalls": 4500,
+            "ratePercent": 37.5,
+            "destination": "UG-RUSH",
+            "confidence": "official",
+            "notes": []
+          },
+          {
+            "label": "約3000個",
+            "payoutBalls": 3000,
+            "ratePercent": 25,
+            "destination": "UG-RUSH",
+            "confidence": "official",
+            "notes": []
+          },
+          {
+            "label": "約6000個",
+            "payoutBalls": 6000,
+            "ratePercent": 25,
+            "destination": "UG-RUSH",
+            "confidence": "official",
+            "notes": []
+          },
+          {
+            "label": "約1500個",
+            "payoutBalls": 1500,
+            "ratePercent": 6.25,
+            "destination": "UG-RUSH",
+            "confidence": "official",
+            "notes": []
+          },
+          {
+            "label": "約7500個",
+            "payoutBalls": 7500,
+            "ratePercent": 6.25,
+            "destination": "UG-RUSH",
+            "confidence": "official",
+            "notes": []
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 26.3,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5092",
+    "checkedAt": "2026-12-07"
+  },
+  "gameFlow": [
+    "通常時は大きいヘソ。1/58.99で震撼ジャッジメント(役物チャレンジ)",
+    "成功(約42%)すると約1/9.9で図柄揃い。G-CHARGE(約1/275)は約300個",
+    "図柄揃い後はUSJ・ST・時短120回転のいずれか",
+    "UG-RUSH中の大当りは超震撼ジャッジメントで50%がアルティメットチャージ"
+  ],
+  "notes": [
+    "ニューギン 공식 특설 페이지의 스펙(spec/pc/01·02.png)·게임 플로우(flow/pc/01.png) 이미지를 직접 읽었다. 배분은 p-town 이미지(hit_rate.jpg)와 일치한다.",
+    "합산 확률 1/229.95는 공식 각주 값(저지먼트 경유 대당첨과 G-CHARGE 합산)이다. 型式名 eGODZILLA7H와 導入開始日 2026-10-05는 p-town 값이다.",
+    "USJ에서는 초진감 저지먼트가 반드시 발생해, 실패하면 약 1,500개, 성공하면 얼티밋 챠지(약 1,500~7,500개)를 추가로 얻고 ST에 들어간다. 첫 당첨 1,500개를 합쳐 약 3,000~9,000개다.",
+    "G-CHARGE에서 당첨으로 승격하는 비율은 확인하지 못했다.",
+    "큰 헤소 기종이라 보더 26.3회전/1,000엔(p-town 산출)은 일반 헤소 기종과 직접 비교할 수 없다. 초당첨 1회당 기대 출옥 2,190개도 p-town 산출값이다.",
+    "한국어명 `데카스타 e 고질라7 초진감 ver.`와 용어(진감 저지먼트·역물 챌린지)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "ニューギン 公式特設ページ(スペック・ゲームフロー)",
+      "url": "https://www.newgin.co.jp/pub/machine/egodzilla7_dekasuta/",
+      "type": "official",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 機種情報(型式名・導入日・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5092",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10562",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-07",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/godzilla7-dekasuta/machine.png",
+      "alt": "ニューギン デカスタeGODZILLA7 超震撼ver. 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10562"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "저지먼트 → 당첨 → UG-RUSH",
+        "url": "./assets/images/official/godzilla7-dekasuta/flow-ko.png",
+        "alt": "ニューギン 공식 게임 플로우 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙",
+        "title": "확률과 당첨 배분",
+        "url": "./assets/images/official/godzilla7-dekasuta/spec-ko.png",
+        "alt": "ニューギン 공식 스펙 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 RUSH 스펙",
+        "title": "UG-RUSH와 얼티밋 챠지 배분",
+        "url": "./assets/images/official/godzilla7-dekasuta/rush-ko.png",
+        "alt": "ニューギン 공식 RUSH 스펙 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/58.99",
+        "label": "저지먼트 발생"
+      },
+      {
+        "value": "82%",
+        "label": "LT 돌입(약)"
+      },
+      {
+        "value": "76%",
+        "label": "ST 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "당첨 시 배분",
+        "source": "initial",
+        "centerValue": "70%",
+        "centerLabel": "USJ"
+      },
+      {
+        "title": "RUSH 중 배분",
+        "source": "rush",
+        "centerValue": "50%",
+        "centerLabel": "UC 돌입"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "데카스타 e 고질라7 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "진감 저지먼트 1/58.99",
+        "detail": "성공 약 42% → 당첨 약 1/9.9 · G-CHARGE 1/275(약 300개)"
+      },
+      "initialConnector": "당첨",
+      "initialAriaLabel": "당첨 결과 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "23.5%",
+          "title": "약 1,500개",
+          "description": "시단 120회",
+          "route": "↩ 되찾기 약 26%",
+          "tone": "reset"
+        },
+        {
+          "rate": "6.5%",
+          "title": "약 1,500개",
+          "description": "ST 돌입",
+          "route": "→ UG-RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "70%",
+          "title": "약 3,000~9,000개",
+          "description": "USJ 경유",
+          "route": "→ UG-RUSH",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "LT 돌입 약 82.6%",
+      "rush": {
+        "eyebrow": "LT",
+        "title": "UG-RUSH",
+        "detail": "ST 120회 · 1/84.13 · 계속 약 76.2%"
+      },
+      "rushConnector": "RUSH 중 대당첨",
+      "rushAriaLabel": "RUSH 중 대당첨 결과",
+      "rushOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 1,500개",
+          "description": "저지먼트 실패",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "50%",
+          "title": "약 1,500~7,500개",
+          "description": "얼티밋 챠지",
+          "route": "↻ RUSH",
+          "tone": "premium"
+        }
+      ],
+      "loopNote": "ST 120회에서 당첨되지 않으면 통상 복귀"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "저지먼트 성공이 먼저",
+        "description": "1/58.99로 역물 챌린지가 발생하고, 약 42%로 성공하면 약 1/9.9로 당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 당첨",
+        "title": "70%는 USJ",
+        "description": "USJ는 초진감 저지먼트 결과와 관계없이 출옥과 ST를 얻습니다. 23.5%는 시단 120회입니다."
+      },
+      {
+        "phase": "STEP 03 · UG-RUSH",
+        "title": "ST 120회 · 계속 약 76.2%",
+        "description": "대당첨의 50%는 얼티밋 챠지로, 약 1,500~7,500개를 얻습니다."
+      }
+    ]
+  }
+}

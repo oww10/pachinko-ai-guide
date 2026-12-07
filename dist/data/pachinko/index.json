@@ -4,6 +4,8 @@
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "e-godzilla7-choshinkan", "file": "e-godzilla7-choshinkan.json", "releaseDate": "2026-10-05" },
+    { "id": "e-mushoku-tensei", "file": "e-mushoku-tensei.json", "releaseDate": "2026-07-06" },
     { "id": "e-takt-op-destiny", "file": "e-takt-op-destiny.json", "releaseDate": "2026-09-07" },
     { "id": "e-berserk-2-10rengeki", "file": "e-berserk-2-10rengeki.json", "releaseDate": "2026-07-21" },
     { "id": "e-accel-world", "file": "e-accel-world.json", "releaseDate": "2026-08-03" },
