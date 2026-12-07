@@ -1,0 +1,312 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-takt-op-destiny",
+  "officialNameJa": "eタクトオーパス デスティニー",
+  "nameKo": "e 탁트 오퍼스 데스티니",
+  "aliases": [
+    "タクトオーパス",
+    "takt op. Destiny",
+    "탁트 오퍼스",
+    "타쿠토 오퍼스",
+    "데스티니 러시",
+    "DESTINY RUSH",
+    "운명"
+  ],
+  "modelCode": "etakt op. DestinyH6",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "ニューギン",
+  "brand": "ニューギン",
+  "releaseDate": "2026-09-07",
+  "probabilities": {
+    "base": "1/348.59",
+    "symbolHit": "1/1394.38",
+    "charge": "1/464.79",
+    "highState": null,
+    "rushHit": "1/99.9"
+  },
+  "rush": {
+    "nameJa": "DESTINY CHALLENGE → DESTINY RUSH",
+    "type": "라키트리거 3.0 플러스 · ST 144회",
+    "entryRatePercent": 50,
+    "totalEntryRatePercent": 50,
+    "continuationRatePercent": 77,
+    "spins": 144,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "通常時の図柄揃い(1/1394.38)の50%がLT",
+      "RUSH前に必ずDESTINY CHALLENGE(約1500～7500個)",
+      "DESTINY RUSHはST144回転・継続率約77%",
+      "チャージ(1/464.79)は約300個。昇格すればDCへ"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "図柄揃い: 約1500個・時短なし",
+        "payoutBalls": 1500,
+        "ratePercent": 50,
+        "destination": "통상",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "図柄揃い: 約1500個＋次回DC＋LT",
+        "payoutBalls": 1500,
+        "ratePercent": 50,
+        "destination": "DESTINY CHALLENGE",
+        "confidence": "official",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約2700個＋LT",
+        "payoutBalls": 2700,
+        "ratePercent": 40.2,
+        "destination": "DESTINY RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約1500個＋LT",
+        "payoutBalls": 1500,
+        "ratePercent": 25.9,
+        "destination": "DESTINY RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約3900個＋LT",
+        "payoutBalls": 3900,
+        "ratePercent": 24.9,
+        "destination": "DESTINY RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約5100個＋LT",
+        "payoutBalls": 5100,
+        "ratePercent": 7.7,
+        "destination": "DESTINY RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約6300個＋LT",
+        "payoutBalls": 6300,
+        "ratePercent": 1.2,
+        "destination": "DESTINY RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "約7500個＋LT",
+        "payoutBalls": 7500,
+        "ratePercent": 0.1,
+        "destination": "DESTINY RUSH",
+        "confidence": "official",
+        "notes": []
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 41.4,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5080",
+    "checkedAt": "2026-12-07"
+  },
+  "gameFlow": [
+    "通常時の大当り(合算1/348.59)はチャージ(約300個)か図柄揃い(約1500個)",
+    "図柄揃いの50%と、昇格したチャージがDESTINY CHALLENGEへ",
+    "DCで約1500～7500個を獲得後、DESTINY RUSH(ST144回転)へ",
+    "RUSH中の大当りは約1500～7500個。ジャッジメント後にRUSHへ復帰"
+  ],
+  "notes": [
+    "ニューギン 공식 제품 페이지의 스펙(tact-spec.jpg)·게임 플로우(tact-K1.jpg)·RUSH 사양(tact-K2-RUSH.jpg) 이미지를 직접 읽었다. 배분은 p-town 이미지(hit_rate.jpg)와 일치한다. DC의 출옥 배분은 RUSH 중과 같다고 p-town이 설명한다.",
+    "型式名 `etakt op. DestinyH6`와 導入開始日 2026-09-07은 p-town 값이다.",
+    "LT 돌입률 50%는 통상시 1,500개 당첨 기준이다. 챠지에서 DC로 승격하는 비율은 공식·p-town에서 확인하지 못했다.",
+    "큰 헤소 기종이라 보더 41.4회전/1,000엔(p-town 산출)은 일반 헤소 기종의 보더와 직접 비교할 수 없다. 초당첨 1회당 기대 출옥 8,420개도 p-town 산출값이다.",
+    "한국어명 `e 탁트 오퍼스 데스티니`와 용어(환희의 노래·개연 보너스·저지먼트)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "ニューギン 公式製品ページ(スペック・ゲームフロー)",
+      "url": "https://www.newgin.co.jp/products/etaktopdestiny/",
+      "type": "official",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 機種情報(型式名・導入日・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5080",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10539",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-07",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/taktop-destiny/machine.png",
+      "alt": "ニューギン eタクトオーパス デスティニー 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10539"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "첫 당첨 → DESTINY CHALLENGE → DESTINY RUSH",
+        "url": "./assets/images/official/taktop-destiny/flow-ko.png",
+        "alt": "ニューギン 공식 게임 플로우 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙",
+        "title": "확률·계속률과 배분",
+        "url": "./assets/images/official/taktop-destiny/spec-ko.png",
+        "alt": "ニューギン 공식 스펙 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 RUSH 사양",
+        "title": "보류 5개로 최대 7,500개",
+        "url": "./assets/images/official/taktop-destiny/rush-ko.png",
+        "alt": "ニューギン 공식 RUSH 사양 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/1394",
+        "label": "당첨 확률(약)"
+      },
+      {
+        "value": "50%",
+        "label": "LT 돌입(당첨 시)"
+      },
+      {
+        "value": "77%",
+        "label": "LT 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "통상 시 당첨 배분",
+        "source": "initial",
+        "centerValue": "50%",
+        "centerLabel": "LT 돌입"
+      },
+      {
+        "title": "RUSH·DC 중 배분",
+        "source": "rush",
+        "centerValue": "40%",
+        "centerLabel": "2700개(약)"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 탁트 오퍼스 데스티니 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "당첨 1/1394.38 · 챠지 1/464.79(약 300개, 승격 시 DC)"
+      },
+      "initialConnector": "당첨",
+      "initialAriaLabel": "통상시 당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 1,500개",
+          "description": "시단 없음",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        },
+        {
+          "rate": "50%",
+          "title": "약 1,500개 + LT",
+          "description": "다음 당첨 DC",
+          "route": "→ DESTINY CHALLENGE",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "LT 돌입 50%",
+      "rush": {
+        "eyebrow": "CHALLENGE",
+        "title": "DESTINY CHALLENGE",
+        "detail": "RUSH 전에 반드시 거치는 구간"
+      },
+      "rushConnector": "DC 당첨",
+      "rushAriaLabel": "DESTINY CHALLENGE 결과",
+      "rushOutcomes": [
+        {
+          "rate": "확정",
+          "title": "약 1,500~7,500개",
+          "description": "RUSH와 같은 배분",
+          "route": "→ DESTINY RUSH",
+          "tone": "premium"
+        }
+      ],
+      "secondaryConnector": "RUSH 시작",
+      "secondaryRush": {
+        "eyebrow": "LT",
+        "title": "DESTINY RUSH",
+        "detail": "ST 144회 · 1/99.9 · 계속 약 77%"
+      },
+      "secondaryRushConnector": "RUSH 중 대당첨",
+      "secondaryAriaLabel": "RUSH 중 대당첨 결과 3구간",
+      "secondaryOutcomes": [
+        {
+          "rate": "25.9%",
+          "title": "약 1,500개",
+          "description": "운명 BONUS",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "40.2%",
+          "title": "약 2,700개",
+          "description": "교향곡 BONUS",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "33.9%",
+          "title": "약 3,900~7,500개",
+          "description": "교향곡 BONUS",
+          "route": "↻ RUSH",
+          "tone": "premium"
+        }
+      ],
+      "loopNote": "DESTINY RUSH 144회에서 당첨되지 않으면 통상 복귀"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "당첨 1/1394.38",
+        "description": "챠지를 합친 합산 확률은 1/348.59입니다. 당첨의 50%가 LT로 이어지고, 챠지는 약 300개이며 승격하면 DC로 갑니다."
+      },
+      {
+        "phase": "STEP 02 · DESTINY CHALLENGE",
+        "title": "약 1,500~7,500개",
+        "description": "RUSH 전에 반드시 거치며, 출옥 배분은 RUSH 중과 같습니다."
+      },
+      {
+        "phase": "STEP 03 · DESTINY RUSH",
+        "title": "ST 144회 · 계속 약 77%",
+        "description": "해당 변동과 보류 4개로 300개 또는 1,500개를 추첨해, 한 번에 약 1,500~7,500개를 얻습니다."
+      }
+    ]
+  }
+}
