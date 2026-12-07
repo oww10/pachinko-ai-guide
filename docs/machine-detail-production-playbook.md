@@ -1,6 +1,6 @@
 # 파치스펙 AI 상세페이지 제작 플레이북
 
-마지막 갱신: 2026-11-26
+마지막 갱신: 2026-12-07
 
 **새 파칭코 기종을 추가하거나 기존 기종을 보강할 때는 이 문서의 "표준 절차"와 "완료 기준"을 따른다.** 한 기종의 상세페이지는 항상 [리제로 오니가카리 2](../dist/data/pachinko/e-rezero-onigakari-2.json)와 같은 화면 구성(핵심 숫자 · 분기 다이어그램 · 원그래프 · STEP 설명 · 공식 이미지 번역)을 목표로 한다. `visualGuide.mainImage`만 넣는 간소 구조는 쓰지 않는다.
 
@@ -104,12 +104,15 @@
 ## 5. 검증
 
 ```sh
-jq empty dist/data/pachinko/<id>.json dist/data/pachinko/index.json
+node scripts/validate-machine-data.mjs
+node --test tests/machine-data.test.mjs
 node --check dist/assets/app.js
 python3 scripts/make-card-thumbs.py   # 기존 썸네일 변동 없는지 git status 확인
 ```
 
-- 배분 표의 `ratePercent` 합계가 각 표 100%인지 스크립트로 확인한다.
+- 데이터 검사는 파칭코·슬롯의 `index.json` 등록, 기종 ID·유형·도입일 일치, 로컬 이미지 참조, 원그래프의 배분 참조, 각 비어 있지 않은 배분 표의 `ratePercent` 합계 100%를 확인한다. 오류가 있으면 종료 코드 1이다. 근거가 없어 비워 둔 배분 배열은 허용한다.
+- `keyStats`·`steps` 3개는 새 기종 제작 기준이다. 기존 기종 3건은 2개 또는 4개여서 검사에서 권장사항으로 표시하며 배포를 막지 않는다. 새 기종은 완료 기준대로 3개를 직접 확인한다.
+- 이 검사는 수치의 출처, 번역 내용, 실제 화면 품질을 판정하지 않는다. 출처 대조와 데스크톱·모바일 확인을 별도로 수행한다. 반복 발견한 데이터 오류를 재발 방지 검사로 옮기는 절차는 [Lauren Tan 발표](https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine)의 원칙을 이 프로젝트에 맞게 적용한 것이다.
 - 화면은 `python3 -m http.server 4173 --directory dist` 후 `http://127.0.0.1:4173/?machine=<id>`.
 - **Chrome 확장이 로컬 주소를 못 열면** headless Chrome을 쓴다. 접이식 섹션이 닫혀 있으므로 스크래치패드에 `dist` 복사본을 만들어 `index.html`에 아래 스크립트를 넣고 캡처한다(저장소는 건드리지 않는다).
   `<script>new MutationObserver(()=>document.querySelectorAll('details').forEach(d=>d.open=true)).observe(document,{childList:true,subtree:true});</script>`
@@ -131,7 +134,7 @@ python3 scripts/make-card-thumbs.py   # 기존 썸네일 변동 없는지 git st
 - [ ] `keyStats` 3개, `flowDiagram`, `steps` 3개, 원그래프(근거가 있을 때)가 있다
 - [ ] 공식 이미지가 있으면 `spec-source`/`flow-source`와 번역본, 번역 스크립트가 저장소에 있다. 없으면 이유가 `notes`에 있다
 - [ ] 이미지별 실제 출처가 `credit`·`sourceUrl`·`sources`에 있다(공식이 아닌 이미지를 공식으로 표기하지 않는다)
-- [ ] `jq`·`node --check` 통과, 데스크톱·모바일 화면을 직접 확인했다
+- [ ] 기종 데이터 검사·테스트·`node --check` 통과, 데스크톱·모바일 화면을 직접 확인했다
 - [ ] 기존 썸네일이 바뀌지 않았고 `?v=` 번호를 올렸다
 - [ ] 배포 후 공개 URL을 확인했다
 
