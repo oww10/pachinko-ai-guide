@@ -1,0 +1,279 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-enen2-benimaru",
+  "officialNameJa": "eフィーバー炎炎ノ消防隊2 紅丸ver.",
+  "nameKo": "e 피버 불꽃 소방대 2 베니마루 ver.",
+  "aliases": [
+    "炎炎ノ消防隊2",
+    "紅丸",
+    "불꽃 소방대 2",
+    "베니마루",
+    "염염 소방대 2",
+    "炎上バトルモード"
+  ],
+  "modelCode": "eフィーバー炎炎ノ消防隊2MS",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "SANKYO",
+  "brand": "SANKYO",
+  "releaseDate": "2025-07-07",
+  "probabilities": {
+    "base": "1/399.9",
+    "symbolHit": "1/399.9",
+    "charge": "1/2186",
+    "highState": null,
+    "rushHit": "1/2.0"
+  },
+  "rush": {
+    "nameJa": "炎上バトルモード",
+    "type": "転落タイプ(ラッキートリガー)",
+    "entryRatePercent": 52,
+    "totalEntryRatePercent": 52,
+    "continuationRatePercent": 73,
+    "spins": null,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "초당첨 후 약 52%로 연짱 구간(염상 배틀 모드)에 돌입",
+      "챠지 당첨 일부는 생명의 호흡 챌린지(1회전, 되돌림 기대도 약 50%)로 이어진다",
+      "연짱 구간은 전락형(1/5.3), 계속률 약 73%. 내부 상태에 따라 출옥 비율이 변한다"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約3000個＋炎上バトルモード",
+        "payoutBalls": 3000,
+        "ratePercent": 50,
+        "destination": "炎上バトルモード",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約1500個＋通常",
+        "payoutBalls": 1500,
+        "ratePercent": 46,
+        "destination": "通常時(時短なし)",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約300個＋命の呼吸チャレンジ",
+        "payoutBalls": 300,
+        "ratePercent": 4,
+        "destination": "命の呼吸チャレンジ(1回転)",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約1500個",
+        "payoutBalls": 1500,
+        "ratePercent": 86,
+        "destination": "炎上バトルモード",
+        "confidence": "secondary",
+        "notes": [
+          "白ランプ時"
+        ]
+      },
+      {
+        "label": "約4500個+α",
+        "payoutBalls": 4500,
+        "ratePercent": 14,
+        "destination": "炎上バトルモード",
+        "confidence": "secondary",
+        "notes": [
+          "白ランプ時",
+          "3000個上乗せが約50%でループ"
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 16.7,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4811",
+    "checkedAt": "2026-12-07"
+  },
+  "gameFlow": [
+    "초당첨 후 약 52%로 연짱 구간(염상 배틀 모드)에 돌입",
+    "챠지 당첨 일부는 생명의 호흡 챌린지(1회전, 되돌림 기대도 약 50%)로 이어진다",
+    "연짱 구간은 전락형(1/5.3), 계속률 약 73%. 내부 상태에 따라 출옥 비율이 변한다"
+  ],
+  "notes": [
+    "제조사 SANKYO 공식 사이트(sankyo-fever.jp)는 자동 접근을 차단해 우회하지 않았다. 값은 p-town 기재값(출처 구분 secondary)이며 게임 플로우 이미지도 p-town 것을 번역했다. 제조사 공식 값·공식 이미지가 아니다.",
+    "p-town 기본 스펙: 1/399.9(당첨) · 1/2186(챠지) · 1/2.0(우타 중 실질) · 10R×10카운트 · 상품구 1&1&1&5&15 · 대당첨 출옥 약 300·1,500·3,000·4,500개+α(지불·실질 획득) · 유타임 비탑재. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 16.7회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 없음, 통상 2,000회전 기준이다.",
+    "p-town의 우타 중 출옥 비율은 백·녹·청 램프별 표이며 전체 평균값은 없다. 화면의 배분 차트는 백색 램프 값이다.",
+    "초당첨 1회당 기대 출옥은 p-town 기준 조사 중이다.",
+    "기기 사진은 P-WORLD 기종 DB(ID 10273)에서 가져왔다. 한국어명 `e 피버 불꽃 소방대 2 베니마루 ver.`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/4811",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4811/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4811/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10273",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-07",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/enen2-benimaru/machine.png",
+      "alt": "SANKYO eフィーバー炎炎ノ消防隊2 紅丸ver. 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10273"
+    },
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 RUSH까지",
+        "url": "./assets/images/media/enen2-benimaru/flow-ko.png",
+        "alt": "e 피버 불꽃 소방대 2 베니마루 ver. p-town 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/4811"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/399.9",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "52%",
+        "label": "RUSH 돌입(약)"
+      },
+      {
+        "value": "73%",
+        "label": "RUSH 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "우타 중 배분 (백색 램프)",
+        "source": "rush",
+        "centerValue": "86%",
+        "centerLabel": "1500개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 피버 불꽃 소방대 2 베니마루 ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "당첨 1/399.9 · 챠지 1/2186"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 50%",
+          "title": "약 3,000개",
+          "description": "BONUS 승격 · EXTRA",
+          "route": "→ 배틀 모드",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 46%",
+          "title": "약 1,500개",
+          "description": "BONUS · 시간단축 없음",
+          "route": "→ 통상시",
+          "tone": "return"
+        },
+        {
+          "rate": "약 4%",
+          "title": "약 300개",
+          "description": "염염 챠지\n생명의 호흡 챌린지",
+          "route": "→ 챌린지",
+          "tone": "rush"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "LT RUSH",
+        "title": "염상 배틀 모드",
+        "detail": "전락 1/5.3 · 실질 대당첨 1/2.0 · 계속률 약 73%"
+      },
+      "rushConnector": "우타 중 대당첨",
+      "rushAriaLabel": "우타 중 대당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 86%",
+          "title": "약 1,500개",
+          "description": "염상 FEVER · 백색 램프",
+          "route": "↻ 계속 / 전락",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 14%",
+          "title": "약 4,500개+α",
+          "description": "초염상 BURST · 백색 램프",
+          "route": "↻ 3,000개 추가 약 50%",
+          "tone": "premium"
+        }
+      ],
+      "loopNote": "백색 램프 86/14, 녹색 램프 67/33, 청색 램프 50/50(1,500개 / 4,500개+α). 램프 색은 내부 상태의 대략적인 시사이며 상태는 3개보다 많다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "당첨 1/399.9, 챠지 1/2186입니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "약 52%로 연짱 구간",
+        "description": "BONUS 승격 또는 챌린지 성공으로 염상 배틀 모드에 들어갑니다."
+      },
+      {
+        "phase": "STEP 03 · 배틀 모드",
+        "title": "전락 전에 대당첨",
+        "description": "전락(1/5.3)보다 먼저 대당첨(1/2.0)을 얻으면 계속됩니다."
+      }
+    ],
+    "rushScreen": {
+      "url": "./assets/images/media/enen2-benimaru/screen-rush.jpg",
+      "alt": "e 피버 불꽃 소방대 2 베니마루 ver. 염상 배틀 모드 화면",
+      "sourceUrl": "https://p-town.dmm.com/machines/4811"
+    },
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 한국어 번역본",
+      "linkLabel": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/4811",
+      "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
+    }
+  }
+}

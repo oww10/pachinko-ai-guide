@@ -1,0 +1,314 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "p-kanokari-lt-light",
+  "officialNameJa": "Pフィーバー彼女、お借りします LT-Light ver.",
+  "nameKo": "P 피버 여친, 빌리겠습니다 LT-Light ver.",
+  "aliases": [
+    "彼女、お借りします",
+    "かのかり",
+    "여친 빌리겠습니다",
+    "렌탈 여친",
+    "카노카리",
+    "DREAM RUSH"
+  ],
+  "modelCode": "Pフィーバー彼女、お借りしますLR",
+  "machineType": "pachinko",
+  "format": "P",
+  "maker": "SANKYO",
+  "brand": "SANKYO",
+  "releaseDate": "2026-01-05",
+  "probabilities": {
+    "base": "1/189.7",
+    "symbolHit": null,
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/72.5"
+  },
+  "rush": {
+    "nameJa": "DREAM RUSH",
+    "type": "ST50回転(DREAM RUSH)→ST70回転(極DREAM/ヒロインRUSH・LT)",
+    "entryRatePercent": 50,
+    "totalEntryRatePercent": 50,
+    "continuationRatePercent": 50,
+    "spins": 50,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "초당첨 후 약 50%로 DREAM RUSH(ST 50회전)에 돌입",
+      "DREAM RUSH 계속률 약 50%",
+      "RUSH 중 대당첨 2회 획득으로 LT(ST 70회전, 계속률 약 86%)"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約1000個＋DREAM RUSH",
+        "payoutBalls": 1000,
+        "ratePercent": 6,
+        "destination": "DREAM RUSH(ST50回転)",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約400個＋DREAM RUSH",
+        "payoutBalls": 400,
+        "ratePercent": 44,
+        "destination": "DREAM RUSH(ST50回転)",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約400個＋通常",
+        "payoutBalls": 400,
+        "ratePercent": 50,
+        "destination": "通常時(時短なし)",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約2000〜3200個",
+        "payoutBalls": 2000,
+        "ratePercent": 12,
+        "destination": "ST50or70回転",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約1400個",
+        "payoutBalls": 1400,
+        "ratePercent": 38,
+        "destination": "ST50or70回転",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約800個",
+        "payoutBalls": 800,
+        "ratePercent": 50,
+        "destination": "ST50or70回転",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 30.9,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4916",
+    "checkedAt": "2026-12-07"
+  },
+  "gameFlow": [
+    "초당첨 후 약 50%로 DREAM RUSH(ST 50회전)에 돌입",
+    "DREAM RUSH 계속률 약 50%",
+    "RUSH 중 대당첨 2회 획득으로 LT(ST 70회전, 계속률 약 86%)"
+  ],
+  "notes": [
+    "제조사 SANKYO 공식 사이트(sankyo-fever.jp)는 자동 접근을 차단해 우회하지 않았다. 값은 p-town 기재값(출처 구분 secondary)이며 게임 플로우 이미지도 p-town 것을 번역했다. 제조사 공식 값·공식 이미지가 아니다.",
+    "p-town 기본 스펙: 1/189.7(통상) · 1/72.5(RUSH 중 실질) · 1/36.7(LT 중 실질) · 2R/4R/8R/10R×10카운트 · 상품구 1&1&1&2&10 · 대당첨 출옥 약 400·1,000·800~3,200개 · 전동 서포트 50·70회전 · 유타임 비탑재. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 30.9회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 1,538개(p-town 산출, 컴플리트 기능 미고려).",
+    "보더 30.9회전/1,000엔은 통상시에 큰 헤소를 쓰는 구조라 다른 기종보다 높게 나온다(p-town 값 그대로).",
+    "기기 사진은 P-WORLD 기종 DB(ID 10380)에서 가져왔다. 한국어명 `P 피버 여친, 빌리겠습니다 LT-Light ver.`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/4916",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4916/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4916/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10380",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-07",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/kanokari-lt/machine.png",
+      "alt": "SANKYO Pフィーバー彼女、お借りします LT-Light ver. 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10380"
+    },
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 RUSH까지",
+        "url": "./assets/images/media/kanokari-lt/flow-ko.png",
+        "alt": "P 피버 여친, 빌리겠습니다 LT-Light ver. p-town 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/4916"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/189.7",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "50%",
+        "label": "RUSH 돌입(약)"
+      },
+      {
+        "value": "86%",
+        "label": "LT 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "우타 중 배분",
+        "source": "rush",
+        "centerValue": "50%",
+        "centerLabel": "800개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "P 피버 여친, 빌리겠습니다 LT-Light ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/189.7"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 6%",
+          "title": "약 1,000개 + RUSH",
+          "description": "카노카리 FEVER 직행",
+          "route": "→ DREAM RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 44%",
+          "title": "약 400개 + RUSH",
+          "description": "데이트 FEVER\n최종 관문 성공",
+          "route": "→ DREAM RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 50%",
+          "title": "약 400개",
+          "description": "시간단축 없음",
+          "route": "→ 통상시",
+          "tone": "return"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "ST",
+        "title": "DREAM RUSH",
+        "detail": "ST 50회전 · 실질 1/72.5 · 계속률 약 50% · 대당첨 2회로 LT"
+      },
+      "rushConnector": "우타 중 대당첨",
+      "rushAriaLabel": "우타 중 대당첨 결과 3가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 12%",
+          "title": "약 2,000~3,200개",
+          "description": "",
+          "route": "→ ST",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 38%",
+          "title": "약 1,400개",
+          "description": "",
+          "route": "→ ST",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 50%",
+          "title": "약 800개",
+          "description": "",
+          "route": "→ ST",
+          "tone": "return"
+        }
+      ],
+      "secondaryConnector": "극 DREAM / 히로인 RUSH 돌입",
+      "secondaryRush": {
+        "eyebrow": "LT",
+        "title": "극 DREAM / 히로인 RUSH",
+        "detail": "ST 70회전 · 실질 1/36.7 · 계속률 약 86%"
+      },
+      "secondaryRushConnector": "극 DREAM / 히로인 RUSH 중 대당첨",
+      "secondaryAriaLabel": "극 DREAM / 히로인 RUSH 중 대당첨 결과 3가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "약 12%",
+          "title": "약 2,000~3,200개",
+          "description": "",
+          "route": "↻ ST 70회전",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 38%",
+          "title": "약 1,400개",
+          "description": "",
+          "route": "↻ ST 70회전",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 50%",
+          "title": "약 800개",
+          "description": "",
+          "route": "↻ ST 70회전",
+          "tone": "return"
+        }
+      ],
+      "loopNote": "RUSH 중 첫 번째 대당첨만 ST 50회전, 두 번째부터는 모두 ST 70회전. 우타 중 출옥은 4회분(200 또는 800개)의 합계값이다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "1/189.7의 대당첨을 노립니다. 통상시에는 큰 헤소를 사용합니다."
+      },
+      {
+        "phase": "STEP 02 · DREAM RUSH",
+        "title": "ST 50회전",
+        "description": "두 번째 대당첨을 얻으면 LT가 발동합니다."
+      },
+      {
+        "phase": "STEP 03 · LT",
+        "title": "ST 70회전 연짱",
+        "description": "계속률 약 86%의 상위 RUSH입니다."
+      }
+    ],
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 한국어 번역본",
+      "linkLabel": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/4916",
+      "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
+    }
+  }
+}

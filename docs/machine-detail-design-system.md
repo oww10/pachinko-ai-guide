@@ -101,7 +101,7 @@ dist/
 }
 ```
 
-`translatedImages`는 공식 이미지의 한국어 번역 갤러리다. 첫 항목은 데스크톱에서 두 열 전체 폭으로 표시된다. 가장 포괄적인 기본 정보 또는 전체 플로우 이미지를 첫 번째에 둔다.
+`translatedImages`는 이미지 갤러리(한국어 번역본 또는 설명을 붙인 게임 화면)다. 출처가 전문 매체면 `visualGuide.gallery`로 제목과 문구를 지정한다. 첫 항목은 데스크톱에서 두 열 전체 폭으로 표시된다. 가장 포괄적인 기본 정보 또는 전체 플로우 이미지를 첫 번째에 둔다.
 
 `steps`는 번역 이미지가 없을 때 갤러리 대체 데이터로도 쓰이므로 유지한다. 단계는 통상시, 초당첨 판정, RUSH 순으로 3개를 권장한다.
 
@@ -135,7 +135,7 @@ dist/
 - 번역은 직역보다 짧고 명확한 한국어를 우선한다.
 - 작은 장식 문구나 게임 화면 속 UI까지 전부 교체하려 하지 않는다.
 - 공식 제작물임을 오해하지 않도록 상세 화면에 “한국어 번역본”과 원본 링크를 함께 표시한다.
-- `credit`, `sourceUrl`, `sources`에 제조사와 원본 페이지를 반드시 기록한다.
+- `credit`, `sourceUrl`, `sources`에 실제 게시자(제조사 또는 전문 매체)와 원본 페이지를 반드시 기록한다.
 
 현재 PhotoCraft CLI 재현 스크립트는 `scripts/render-korean-official-images.sh`이다. 리제로 전용 좌표와 문구가 들어 있으므로 새 기종에서는 복사본을 만들고 입력 파일, 패널 좌표, 번역 문구, 출력 경로를 바꾼다.
 
@@ -154,7 +154,7 @@ PHOTOCRAFT_CLI=/Users/oww/.local/bin/photocraft-cli \
 1. 공식 제품 페이지와 검증 가능한 보조 출처를 확보한다.
 2. 기존 JSON을 `<machine-id>.json`으로 복사하고 기본 스펙, 배분, 출처를 수정한다.
 3. `visualGuide`를 템플릿에 맞게 작성한다.
-4. 공식 이미지를 `dist/assets/images/official/<asset-folder>/`에 저장한다.
+4. 이미지를 [플레이북](machine-detail-production-playbook.md) 1장 6번 순서로 확보한다. 공식은 `dist/assets/images/official/<asset-folder>/`, 전문 매체는 `dist/assets/images/media/<asset-folder>/`에 저장한다.
 5. PhotoCraft로 한국어 핵심 번역 이미지를 별도 생성한다.
 6. 파칭코는 `dist/data/pachinko/index.json`, 슬롯은 `dist/data/slots/index.json`의 `machines` 배열에 새 파일을 추가한다.
 7. 아래 자동 검사와 수동 화면 검수를 수행한다.
