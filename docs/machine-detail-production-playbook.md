@@ -2,7 +2,7 @@
 
 마지막 갱신: 2026-12-07
 
-**새 파칭코 기종을 추가하거나 기존 기종을 보강할 때는 이 문서의 "표준 절차"와 "완료 기준"을 따른다.** 한 기종의 상세페이지는 항상 [리제로 오니가카리 2](../dist/data/pachinko/e-rezero-onigakari-2.json)와 같은 화면 구성(핵심 숫자 · 분기 다이어그램 · 원그래프 · STEP 설명 · 공식 이미지 번역)을 목표로 한다. `visualGuide.mainImage`만 넣는 간소 구조는 쓰지 않는다.
+**새 파칭코 기종을 추가하거나 기존 기종을 보강할 때는 이 문서의 "표준 절차"와 "완료 기준"을 따른다.** 한 기종의 상세페이지는 항상 [리제로 오니가카리 2](../dist/data/pachinko/e-rezero-onigakari-2.json)와 같은 화면 구성(핵심 숫자 · 분기 다이어그램 · 원그래프 · STEP 설명 · 게임 플로우/게임 화면 이미지)을 목표로 한다. `visualGuide.mainImage`만 넣는 간소 구조는 쓰지 않는다.
 
 ## 0. 문서 지도
 
@@ -35,7 +35,14 @@
 3. **대당첨 비율 이미지 판독**: `https://p-town.dmm.com/upload/machines/<ID>/hit_rate.jpg`를 받아 `scripts/split-tall-image.py`로 1,000px씩 잘라 조각마다 직접 읽는다. 표마다 비율 합계가 100%인지 확인한다. 이미지는 스크래치패드에만 둔다.
 4. **기기 사진**: P-WORLD 기종 DB ID를 찾아 `python3 scripts/fetch-pworld-machine-photo.py <ID> dist/assets/images/official/<폴더>/machine.png`. 폴더를 먼저 만든다. 사진이 해당 기종인지 직접 열어 확인한다.
 5. **JSON 작성**: 2장의 필수 항목을 모두 채운다. `dist/data/pachinko/<id>.json`을 만들고 `index.json`의 맨 위에 등록한다.
-6. **공식 이미지 번역(공식 이미지가 있을 때)**: 4장 방법으로 원본을 보존하고 PhotoCraft 한국어 번역본을 만든다. 공식 이미지를 구하지 못하면 번역본 없이 자체 도식만 두고 `notes`에 이유를 적는다.
+6. **이미지 확보와 번역**: 아래 순서로 찾고, 4장 방법으로 원본을 보존한 채 PhotoCraft 한국어 번역본을 만든다. **공식 이미지가 없다고 번역본 없이 끝내지 않는다.**
+   1. **제조사 공식**: 스펙표·게임 플로우. 제품 페이지의 하위 페이지와 **세로로 긴 상세 이미지 안의 구간**까지 확인한다(북두 무경성의 게임 플로우가 `shosai-pc.jpg` 중간에 있었다).
+   2. **전문 매체**(공식이 없거나 모자랄 때): p-town 게임 플로우 `https://cdn.p-town.dmm.com/machines/<ID>/flow.jpg`, パチマガスロマガFREE 기종 페이지와 관련 기사의 안내 도표·게임 화면(부록 A 방식).
+   3. 번역할 도표 없이 게임 화면만 있으면 원본 그대로 두고 한국어 설명(`title`)을 붙인다.
+   4. 둘 다 없을 때만 자체 도식만 두고, 어디를 찾았는지 `notes`에 적는다.
+   - **같은 사양의 이미지만 쓴다.** 같은 이름의 다른 사양(확률·회전수가 다른 본기·甘デジ·LT판)은 확률부터 대조해 제외한다.
+   - 매체 이미지는 `dist/assets/images/media/<폴더>/`에 두고, 갤러리 제목·링크·설명을 `visualGuide.gallery`(`heading`·`linkLabel`·`sourceUrl`·`note`)로 지정해 **공식 이미지로 표기되지 않게** 한다. 항목별 출처는 `translatedImages[].sourceUrl`에 적는다.
+   - RUSH 칸 이미지(`visualGuide.rushScreen`)는 그 칸의 상태와 같은 화면일 때만 넣는다.
 7. **썸네일·캐시**: `python3 scripts/make-card-thumbs.py` 실행 후 `git status`에서 기존 썸네일이 바뀌지 않았는지 확인한다. 바뀌었으면 되돌린다. `dist/index.html`의 `?v=` 번호를 올린다.
 8. **검증**: 5장 방법으로 확인한다.
 9. **배포(승인 후)**: 6장 순서를 따른다.
@@ -50,11 +57,11 @@
 | `steps` | 3개(통상시 / 초당첨 판정 / RUSH·ST) |
 | `distributionCharts` | `source`는 `payouts`에 실제로 있는 배열 키여야 한다. 표시용 키는 `initial`·`rush`·`climax`·`modeB`·`ultimateDrive`. 공통 JS를 고치지 않으면 `extraTables`는 표로만 표시되고 원그래프로 만들 수 없다(원그래프 2~3개까지) |
 | `payouts` | `initial` = 초기 당첨(헤소), `rush` = 전동 튤립·RUSH 중. 이동 조건별 표는 `extraTables`. 합계는 각 표 100% |
-| `translatedImages` | 공식 이미지가 있을 때만. 기본 정보 → 게임 플로우 순 |
+| `translatedImages` | 1장 6번 순서로 확보한다. 게임 플로우를 첫 장에 두고, 장면 화면은 1장 + 4장 구성이 깔끔하다 |
 | `sources` | 공식/보조를 `type`으로 구분. 이미지 출처도 별도 항목 |
 | `verification` | `status`, `checkedAt`, `needsReviewFields`. `nameKo`는 항상 검수 대상 |
 
-**공식 이미지가 없는 기종의 표시(2026-11-26 `app.js` 수정)**: `translatedImages`에 `url`이 있는 항목이 하나도 없으면 "공식 이미지 · 한국어 번역본" 갤러리와 PhotoCraft 번역 문구는 나오지 않고, `steps`가 "게임 진행 단계" 텍스트 카드(1열)로 표시된다. 따라서 이미지가 없는 기종은 `steps`의 `description`을 빠짐없이 채운다. 이미지가 있으면 기존 갤러리가 그대로 나온다.
+**이미지가 하나도 없는 기종의 표시(2026-11-26 `app.js` 수정)**: `translatedImages`에 `url`이 있는 항목이 하나도 없으면 "공식 이미지 · 한국어 번역본" 갤러리와 PhotoCraft 번역 문구는 나오지 않고, `steps`가 "게임 진행 단계" 텍스트 카드(1열)로 표시된다. 따라서 이미지가 없는 기종은 `steps`의 `description`을 빠짐없이 채운다. 이미지가 있으면 기존 갤러리가 그대로 나온다.
 
 **근거 없는 원그래프는 만들지 않는다.** 출옥 배분이 공식·p-town 어디에도 없으면 원그래프를 생략하고(`payouts`는 빈 배열 가능) `notes`에 이유를 적는다. 예: `e-toaru3`.
 
@@ -71,10 +78,10 @@
 |---|---|---|
 | 三洋物産 (SANYO) | 제품 목록 `https://www.sanyobussan.co.jp/products/pachinko.html`에서 제품 폴더를 찾는다(예: `pk_supersea_okinawa6/`). 폴더 안에 가이드북 PDF(`<폴더>_guidebook_PC.pdf`)가 있고 3쪽 基本情報, 4쪽 ゲームフロー가 스펙·플로우다. 型式名·導入日은 `information/pdf/sanyo_press_release_*.pdf` 첫 쪽. 추측한 `spec/` 하위 주소는 404 | 沖縄6, 沖縄6 Withえなこ, 大海5 |
 | サンスリー | 같은 사이트 `products/pk_granbelm/`. 제품 페이지에 가이드북 PDF 3종(`pk_granbelm_guidebook_319_PC.pdf` 등, 버전별)이 있고 이미지 PDF라 `scripts/render-pdf-pages.swift`로 렌더링해 읽는다. 3쪽 基本情報, 4쪽 ゲームフロー | e 그랑벨룸 319 (번역 완료) |
-| SANKYO | `sankyo-fever.jp`는 **Incapsula 봇 차단**(2026-11-26 확인)으로 헤드리스 Chrome도 빈 페이지만 받는다. 우회하지 않는다. 공식 이미지는 구하지 못하므로 자체 도식만 만들고 `notes`에 이유를 적는다. p-town 페이지의 "메이커 공식 사이트" 링크는 포털(`sankyo-fever.co.jp`)만 가리킨다 | 요괴워치 (자체 도식만) |
+| SANKYO | `sankyo-fever.jp`는 **Incapsula 봇 차단**(2026-11-26 확인)으로 헤드리스 Chrome도 빈 페이지만 받는다. 우회하지 않는다. 공식 이미지는 구하지 못하므로 1장 6번의 전문 매체 순서를 따르고 `notes`에 이유를 적는다. p-town 페이지의 "메이커 공식 사이트" 링크는 포털(`sankyo-fever.co.jp`)만 가리킨다 | 요괴워치 (매체 이미지) |
 | Sammy | 제품 페이지에 스펙 이미지가 직접 올라와 있다: `https://www.sammy.co.jp/japanese/product/pachinko/<폴더>/img/spec_1.jpg`(2000px, 基本情報). 페이지 HTML에서 `img/*.jpg` 경로를 찾는다. `tokusetu.png` 등 일부는 같은 경로에서 404 | e 수왕 (번역 완료) |
-| 藤商事 | `fujimarukun.co.jp/products/<id>/` 본문에 확률·突入率·継続率이 있다. 페이지의 `spec_image`는 **기기 사진(500×750)뿐**이고 스펙·플로우 이미지는 없다. 배분은 공식에 없는 경우가 있다 | e 금서목록 3 (자체 도식만) |
-| 京楽 | `kyoraku.co.jp`가 2026-11-26에 접속되지 않았다(타임아웃, IPv4 포함 3회). 접속이 되면 제품 페이지에서 스펙 이미지를 찾는다. 공식 스펙을 못 읽으면 p-town 판독값을 `secondary`로 쓰고 자체 도식만 만든다 | SAO 밤하늘 (자체 도식만) |
+| 藤商事 | `fujimarukun.co.jp/products/<id>/` 본문에 확률·突入率·継続率이 있다. 페이지의 `spec_image`는 **기기 사진(500×750)뿐**이고 스펙·플로우 이미지는 없다. 배분은 공식에 없는 경우가 있다. 이미지는 전문 매체에서 찾는다 | e 금서목록 3 (매체 이미지) |
+| 京楽 | `kyoraku.co.jp`가 2026-11-26에 접속되지 않았다(타임아웃, IPv4 포함 3회). 접속이 되면 제품 페이지에서 스펙 이미지를 찾는다. 공식 스펙을 못 읽으면 p-town 판독값을 `secondary`로 쓰고 이미지는 전문 매체에서 찾는다 | SAO 밤하늘 (매체 이미지) |
 | 대도기연 | 공식 제품 자료 이미지(리제로) | e 리제로 2 |
 | p-town | 스펙·보더·하마리 표는 본문, 배분은 `hit_rate.jpg` | 전 기종 |
 | P-WORLD | 기기 사진. ID는 검색 결과의 `machine/database/<ID>`로 찾는다. 신작은 인접 ID를 스캔 | 전 기종 |
@@ -132,7 +139,7 @@ python3 scripts/make-card-thumbs.py   # 기존 썸네일 변동 없는지 git st
 - [ ] 공식 자료로 기종명·型式名·導入日과 핵심 확률을 대조했다(못 한 항목은 `needsReviewFields`)
 - [ ] 대당첨 비율 이미지를 조각마다 읽었고 표마다 합계가 100%다
 - [ ] `keyStats` 3개, `flowDiagram`, `steps` 3개, 원그래프(근거가 있을 때)가 있다
-- [ ] 공식 이미지가 있으면 `spec-source`/`flow-source`와 번역본, 번역 스크립트가 저장소에 있다. 없으면 이유가 `notes`에 있다
+- [ ] 1장 6번 순서(공식 → 전문 매체)로 이미지를 찾았고, 번역본이 있으면 `*-source` 원본과 번역 스크립트가 저장소에 있다. 이미지를 못 구했으면 찾아본 곳이 `notes`에 있다
 - [ ] 이미지별 실제 출처가 `credit`·`sourceUrl`·`sources`에 있다(공식이 아닌 이미지를 공식으로 표기하지 않는다)
 - [ ] 기종 데이터 검사·테스트·`node --check` 통과, 데스크톱·모바일 화면을 직접 확인했다
 - [ ] 기존 썸네일이 바뀌지 않았고 `?v=` 번호를 올렸다
@@ -183,7 +190,7 @@ python3 scripts/make-card-thumbs.py   # 기존 썸네일 변동 없는지 git st
 
 데스크톱은 분기 카드를 가로로 비교하고 **640px 이하에서는 세로 한 열**로 읽는다. 긴 일본어 명칭, 비율, 이미지 캡션이 잘리지 않는지 두 폭에서 확인한다. 기기 이미지는 세로형, RUSH 이미지는 4:3 또는 16:9를 권장하며 CSS로 원본 비율을 깨지 않는다. 새 기종마다 별도 HTML·CSS를 만들지 않는다.
 
-현재 공통 UI의 갤러리 제목과 출처 문구는 **공식 이미지**를 전제로 한다. 전문 매체 이미지를 내부 검토에 쓰더라도 공식 이미지라고 표기하지 않는다.
+공통 UI의 갤러리 제목과 출처 문구는 기본값이 **공식 이미지**다. 전문 매체 이미지를 쓰는 기종은 `visualGuide.gallery`로 바꿔 지정하고, 공식 이미지라고 표기하지 않는다. 번역 스크립트 예: `scripts/render-ptown-flow-images.sh`(단색 배경 흐름도), `scripts/render-sammy-flow-images.sh`(장식 배경 공식 흐름도).
 
 ## 부록 B. 슬롯 기종 추가 요령
 
