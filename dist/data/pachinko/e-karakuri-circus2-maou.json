@@ -1,0 +1,316 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-karakuri-circus2-maou",
+  "officialNameJa": "eフィーバーからくりサーカス2 魔王ver.",
+  "nameKo": "e 피버 카라쿠리 서커스 2 마왕 ver.",
+  "aliases": [
+    "からくりサーカス2",
+    "からくりサーカス2 魔王",
+    "카라쿠리 서커스 2",
+    "꼭두각시 서커스",
+    "超悪魔RUSH",
+    "7500"
+  ],
+  "modelCode": "eフィーバーからくりサーカス2R",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "SANKYO",
+  "brand": "SANKYO",
+  "releaseDate": "2024-11-05",
+  "probabilities": {
+    "base": "1/399.9",
+    "symbolHit": "1/399.9",
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/78"
+  },
+  "rush": {
+    "nameJa": "超悪魔RUSH",
+    "type": "ST135回転(ラッキートリガー)",
+    "entryRatePercent": 52,
+    "totalEntryRatePercent": 52,
+    "continuationRatePercent": 80,
+    "spins": 135,
+    "remainingHolds": 4,
+    "timeShortSpins": null,
+    "gates": [
+      "초당첨 후 약 52%로 초악마 RUSH(ST 135회전) 돌입. 약 48%는 1,200개 후 시간단축 없음",
+      "RUSH 중에는 운명의 일극(약 1/78) 발생 시 대당첨 또는 ST 리셋을 추첨",
+      "리셋을 포함한 계속률 약 80%, 대당첨 출옥은 1,500~7,500개"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約1200個＋超悪魔RUSH",
+        "payoutBalls": 1200,
+        "ratePercent": 51,
+        "destination": "超悪魔RUSH(ST135回転)",
+        "confidence": "secondary",
+        "notes": [
+          "8R"
+        ]
+      },
+      {
+        "label": "約300個＋超悪魔RUSH",
+        "payoutBalls": 300,
+        "ratePercent": 1,
+        "destination": "超悪魔RUSH(ST135回転)",
+        "confidence": "secondary",
+        "notes": [
+          "2R"
+        ]
+      },
+      {
+        "label": "約1200個＋通常",
+        "payoutBalls": 1200,
+        "ratePercent": 48,
+        "destination": "通常時(時短なし)",
+        "confidence": "secondary",
+        "notes": [
+          "8R"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約4500〜7500個",
+        "payoutBalls": 4500,
+        "ratePercent": 17,
+        "destination": "超悪魔RUSH(ST135回転)",
+        "confidence": "secondary",
+        "notes": [
+          "10R×3〜5回"
+        ]
+      },
+      {
+        "label": "約3000個",
+        "payoutBalls": 3000,
+        "ratePercent": 33,
+        "destination": "超悪魔RUSH(ST135回転)",
+        "confidence": "secondary",
+        "notes": [
+          "10R×2回"
+        ]
+      },
+      {
+        "label": "約1500個",
+        "payoutBalls": 1500,
+        "ratePercent": 40,
+        "destination": "超悪魔RUSH(ST135回転)",
+        "confidence": "secondary",
+        "notes": [
+          "10R"
+        ]
+      },
+      {
+        "label": "STリセット",
+        "payoutBalls": 0,
+        "ratePercent": 10,
+        "destination": "超悪魔RUSH(ST135回転)",
+        "confidence": "secondary",
+        "notes": [
+          "出玉なし"
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 18.1,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4649",
+    "checkedAt": "2026-12-07"
+  },
+  "gameFlow": [
+    "초당첨 후 약 52%로 초악마 RUSH(ST 135회전) 돌입. 약 48%는 1,200개 후 시간단축 없음",
+    "RUSH 중에는 운명의 일극(약 1/78) 발생 시 대당첨 또는 ST 리셋을 추첨",
+    "리셋을 포함한 계속률 약 80%, 대당첨 출옥은 1,500~7,500개"
+  ],
+  "notes": [
+    "제조사 SANKYO 공식 사이트(sankyo-fever.jp)는 자동 접근을 차단해 우회하지 않았다. 값은 p-town 기재값(출처 구분 secondary)이며 게임 플로우 이미지도 p-town 것을 번역했다. 제조사 공식 값·공식 이미지가 아니다.",
+    "p-town 기본 스펙: 1/399.9(당첨) · 약 1/78(우타 중 운명의 일극) · 2R/8R/10R×10카운트 · 상품구 1&5&15 · 대당첨 출옥 약 300·1,200·1,500개 · 전동 서포트 135회전 · 유타임 비탑재. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 18.1회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 없음, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 5,552개(p-town 산출, 컴플리트 기능 미고려).",
+    "기기 사진은 P-WORLD 기종 DB(ID 10115)에서 가져왔다. 한국어명 `e 피버 카라쿠리 서커스 2 마왕 ver.`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/4649",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4649/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4649/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10115",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-07",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/karakuri2-maou/machine.png",
+      "alt": "SANKYO eフィーバーからくりサーカス2 魔王ver. 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10115"
+    },
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 RUSH까지",
+        "url": "./assets/images/media/karakuri2-maou/flow-ko.png",
+        "alt": "e 피버 카라쿠리 서커스 2 마왕 ver. p-town 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/4649"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/399.9",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "52%",
+        "label": "RUSH 돌입(약)"
+      },
+      {
+        "value": "80%",
+        "label": "RUSH 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "RUSH 중 배분",
+        "source": "rush",
+        "centerValue": "33%",
+        "centerLabel": "3000개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 피버 카라쿠리 서커스 2 마왕 ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/399.9"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 51%",
+          "title": "약 1,200개 + RUSH",
+          "description": "8R · 승격 성공 또는 직행",
+          "route": "→ ST 135회전",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 1%",
+          "title": "약 300개 + RUSH",
+          "description": "카라쿠리 챠지 2R",
+          "route": "→ ST 135회전",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 48%",
+          "title": "약 1,200개",
+          "description": "8R · 시간단축 없음",
+          "route": "→ 통상시",
+          "tone": "return"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "LT RUSH",
+        "title": "초악마 RUSH",
+        "detail": "ST 135회전 · 운명의 일극 약 1/78 · 계속률 약 80%"
+      },
+      "rushConnector": "우타 중 대당첨",
+      "rushAriaLabel": "우타 중 대당첨 결과 4가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 17%",
+          "title": "약 4,500~7,500개",
+          "description": "10R×3~5회",
+          "route": "↻ ST 135회전",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 33%",
+          "title": "약 3,000개",
+          "description": "10R×2회",
+          "route": "↻ ST 135회전",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 40%",
+          "title": "약 1,500개",
+          "description": "10R",
+          "route": "↻ ST 135회전",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 10%",
+          "title": "ST 리셋",
+          "description": "출옥 없음",
+          "route": "↻ ST 135회전",
+          "tone": "reset"
+        }
+      ],
+      "loopNote": "운명의 일극 성공 기대도 약 82%. 배분에는 출옥 없는 ST 리셋이 포함된다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "1/399.9의 당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "약 52%로 RUSH",
+        "description": "승격하면 초악마 RUSH에 들어가고, 실패하면 1,200개 후 통상시로 돌아갑니다."
+      },
+      {
+        "phase": "STEP 03 · 초악마 RUSH",
+        "title": "운명의 일극",
+        "description": "ST 135회전 안에 운명의 일극이 발생하면 대당첨 또는 ST 리셋을 추첨합니다."
+      }
+    ],
+    "rushScreen": {
+      "url": "./assets/images/media/karakuri2-maou/screen-rush.jpg",
+      "alt": "e 피버 카라쿠리 서커스 2 마왕 ver. 초악마 RUSH 화면",
+      "sourceUrl": "https://p-town.dmm.com/machines/4649"
+    },
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 한국어 번역본",
+      "linkLabel": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/4649",
+      "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
+    }
+  }
+}

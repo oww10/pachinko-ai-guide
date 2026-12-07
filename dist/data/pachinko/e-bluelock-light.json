@@ -1,0 +1,297 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-bluelock-light",
+  "officialNameJa": "eフィーバーブルーロック Light ver.",
+  "nameKo": "e 피버 블루 록 Light ver.",
+  "aliases": [
+    "ブルーロック Light",
+    "ブルーロック 甘デジ",
+    "블루 록 라이트",
+    "블루록",
+    "エゴイストBATTLE"
+  ],
+  "modelCode": "eフィーバーブルーロックY",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "SANKYO",
+  "brand": "SANKYO",
+  "releaseDate": "2026-07-06",
+  "probabilities": {
+    "base": "1/120.1",
+    "symbolHit": "1/120.1",
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/39.1"
+  },
+  "rush": {
+    "nameJa": "エゴイストBATTLE",
+    "type": "転落式(頂上決戦→エゴイストBATTLE)",
+    "entryRatePercent": 60,
+    "totalEntryRatePercent": 60,
+    "continuationRatePercent": 72,
+    "spins": null,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "당첨 후에는 반드시 우타(정상결전 약 94% · 에고이스트 BATTLE 약 6%)",
+      "정상결전 돌파율 약 57%",
+      "에고이스트 BATTLE 계속률 약 72%(전락 약 1/100)"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約700個＋エゴイストBATTLE",
+        "payoutBalls": 700,
+        "ratePercent": 1,
+        "destination": "エゴイストBATTLE",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約210個＋頂上決戦",
+        "payoutBalls": 210,
+        "ratePercent": 94,
+        "destination": "頂上決戦",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約140個＋エゴイストBATTLE",
+        "payoutBalls": 140,
+        "ratePercent": 5,
+        "destination": "エゴイストBATTLE",
+        "confidence": "secondary",
+        "notes": [
+          "記者会見成功"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約2800個以上",
+        "payoutBalls": 2800,
+        "ratePercent": 1,
+        "destination": "エゴイストBATTLE",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約1680個",
+        "payoutBalls": 1680,
+        "ratePercent": 12,
+        "destination": "エゴイストBATTLE",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約1120個",
+        "payoutBalls": 1120,
+        "ratePercent": 37,
+        "destination": "エゴイストBATTLE",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約560個",
+        "payoutBalls": 560,
+        "ratePercent": 50,
+        "destination": "エゴイストBATTLE",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 16.6,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5035",
+    "checkedAt": "2026-12-07"
+  },
+  "gameFlow": [
+    "당첨 후에는 반드시 우타(정상결전 약 94% · 에고이스트 BATTLE 약 6%)",
+    "정상결전 돌파율 약 57%",
+    "에고이스트 BATTLE 계속률 약 72%(전락 약 1/100)"
+  ],
+  "notes": [
+    "제조사 SANKYO 공식 사이트(sankyo-fever.jp)는 자동 접근을 차단해 우회하지 않았다. 값은 p-town 기재값(출처 구분 secondary)이며 게임 플로우 이미지도 p-town 것을 번역했다. 제조사 공식 값·공식 이미지가 아니다.",
+    "p-town 기본 스펙: 1/120.1(당첨) · 1/39.1(우타 중 실질) · 2R/3R/10R×10카운트 · 상품구 1&1&1&5&7 · 대당첨 출옥 약 140·210·700·560~2,800개 이상(지불·실질 획득) · 유타임 비탑재. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 16.6회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 1,813개(p-town 산출, 컴플리트 기능 미고려).",
+    "에고이스트 어택 성공률은 게임 플로우 이미지 기준 토털 약 79%이다(본기는 약 88%).",
+    "기기 사진은 P-WORLD 기종 DB(ID 10495)에서 가져왔다. 한국어명 `e 피버 블루 록 Light ver.`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5035",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5035/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5035/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10495",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-07",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/bluelock-light/machine.png",
+      "alt": "SANKYO eフィーバーブルーロック Light ver. 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10495"
+    },
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 RUSH까지",
+        "url": "./assets/images/media/bluelock-light/flow-ko.png",
+        "alt": "e 피버 블루 록 Light ver. p-town 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/5035"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/120.1",
+        "label": "통상시 당첨"
+      },
+      {
+        "value": "60%",
+        "label": "BATTLE 돌입(약)"
+      },
+      {
+        "value": "72%",
+        "label": "BATTLE 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "우타 중 배분",
+        "source": "rush",
+        "centerValue": "50%",
+        "centerLabel": "560개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 피버 블루 록 Light ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "당첨 1/120.1(기자회견 성공 포함) · 실패 포함 1/99.9"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 94%",
+          "title": "약 210개 + 정상결전",
+          "description": "FEVER · 돌파율 약 57%",
+          "route": "→ 정상결전",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 6%",
+          "title": "약 700·140개",
+          "description": "SPECIAL FEVER 1%\n기자회견 성공 5%",
+          "route": "→ 에고이스트 BATTLE",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "RUSH",
+        "title": "에고이스트 BATTLE",
+        "detail": "전락 약 1/100 · 실질 약 1/39.1 · 계속률 약 72%"
+      },
+      "rushConnector": "우타 중 대당첨",
+      "rushAriaLabel": "우타 중 대당첨 결과 4가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 1%",
+          "title": "약 2,800개 이상",
+          "description": "",
+          "route": "↻ BATTLE",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 12%",
+          "title": "약 1,680개",
+          "description": "",
+          "route": "↻ BATTLE",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 37%",
+          "title": "약 1,120개",
+          "description": "",
+          "route": "↻ BATTLE",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 50%",
+          "title": "약 560개",
+          "description": "",
+          "route": "↻ BATTLE",
+          "tone": "return"
+        }
+      ],
+      "loopNote": "에고이스트 어택 발생 약 1/31, 1회전당 대당첨 약 1/3.1. 2,800개 획득 시에만 +α 추첨이 있다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "당첨 1/120.1을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 정상결전",
+        "title": "돌파율 약 57%",
+        "description": "린에게 이기면 에고이스트 BATTLE에 들어갑니다."
+      },
+      {
+        "phase": "STEP 03 · BATTLE",
+        "title": "에고이스트 어택",
+        "description": "어택에 성공하면 대당첨, 실점하면 통상시로 돌아갑니다."
+      }
+    ],
+    "rushScreen": {
+      "url": "./assets/images/media/bluelock-light/screen-rush.jpg",
+      "alt": "e 피버 블루 록 Light ver. 에고이스트 BATTLE 화면",
+      "sourceUrl": "https://p-town.dmm.com/machines/5035"
+    },
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 한국어 번역본",
+      "linkLabel": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/5035",
+      "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
+    }
+  }
+}

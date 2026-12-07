@@ -1,0 +1,301 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "p-symphogear4-lt-light",
+  "officialNameJa": "Pフィーバー戦姫絶唱シンフォギア4 LT-Light ver.",
+  "nameKo": "P 피버 전희절창 심포기어 4 LT-Light ver.",
+  "aliases": [
+    "シンフォギア4",
+    "シンフォギア4 甘デジ",
+    "심포기어 4",
+    "전희절창 심포기어",
+    "絶唱RUSH",
+    "超絶唱RUSH"
+  ],
+  "modelCode": "PAフィーバー戦姫絶唱シンフォギア4YS",
+  "machineType": "pachinko",
+  "format": "P",
+  "maker": "SANKYO",
+  "brand": "SANKYO",
+  "releaseDate": "2025-08-04",
+  "probabilities": {
+    "base": "1/99.9",
+    "symbolHit": null,
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/38"
+  },
+  "rush": {
+    "nameJa": "絶唱RUSH",
+    "type": "ST45回転(絶唱RUSH)→ST70回転(超絶唱RUSH・LT)",
+    "entryRatePercent": 45,
+    "totalEntryRatePercent": 45,
+    "continuationRatePercent": 70,
+    "spins": 45,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "초당첨은 대부분 최종결전(시간단축 1회전, 돌파율 약 45%)으로 이어진다",
+      "최종결전에서 당첨되면 절창 RUSH(ST 45회전, 계속률 약 70%)",
+      "RUSH 중 또는 초당첨 일부로 LT 초절창 RUSH(ST 70회전, 계속률 약 85%)"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約300個＋最終決戦",
+        "payoutBalls": 300,
+        "ratePercent": 99.8,
+        "destination": "最終決戦(時短1回転)",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約1500個＋超絶唱RUSH",
+        "payoutBalls": 1500,
+        "ratePercent": 0.2,
+        "destination": "超絶唱RUSH(ST70回転)",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約1500個＋超絶唱RUSH",
+        "payoutBalls": 1500,
+        "ratePercent": 9,
+        "destination": "超絶唱RUSH(ST70回転)",
+        "confidence": "secondary",
+        "notes": [
+          "絶唱RUSH中"
+        ]
+      },
+      {
+        "label": "約500個＋絶唱RUSH",
+        "payoutBalls": 500,
+        "ratePercent": 91,
+        "destination": "絶唱RUSH(ST45回転)",
+        "confidence": "secondary",
+        "notes": [
+          "絶唱RUSH中"
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 17.7,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4827",
+    "checkedAt": "2026-12-07"
+  },
+  "gameFlow": [
+    "초당첨은 대부분 최종결전(시간단축 1회전, 돌파율 약 45%)으로 이어진다",
+    "최종결전에서 당첨되면 절창 RUSH(ST 45회전, 계속률 약 70%)",
+    "RUSH 중 또는 초당첨 일부로 LT 초절창 RUSH(ST 70회전, 계속률 약 85%)"
+  ],
+  "notes": [
+    "제조사 SANKYO 공식 사이트(sankyo-fever.jp)는 자동 접근을 차단해 우회하지 않았다. 값은 p-town 기재값(출처 구분 secondary)이며 게임 플로우 이미지도 p-town 것을 번역했다. 제조사 공식 값·공식 이미지가 아니다.",
+    "p-town 기본 스펙: 약 1/99.9(통상) · 약 1/2.2(최종결전 당첨) · 약 1/38(RUSH 중 당첨) · 상품구 1&1&1&5&10&15 · 대당첨 출옥 약 300·500·1,500·500~3,000개 · 전동 서포트 1·45·70회전 · 유타임 비탑재. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 17.7회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 1,418개(p-town 산출, 컴플리트 기능 미고려).",
+    "기기 사진은 P-WORLD 기종 DB(ID 10292)에서 가져왔다. 한국어명 `P 피버 전희절창 심포기어 4 LT-Light ver.`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/4827",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4827/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4827/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10292",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-07",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/symphogear4-lt/machine.png",
+      "alt": "SANKYO Pフィーバー戦姫絶唱シンフォギア4 LT-Light ver. 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10292"
+    },
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 RUSH까지",
+        "url": "./assets/images/media/symphogear4-lt/flow-ko.png",
+        "alt": "P 피버 전희절창 심포기어 4 LT-Light ver. p-town 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/4827"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/99.9",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "45%",
+        "label": "RUSH 돌입(약)"
+      },
+      {
+        "value": "85%",
+        "label": "LT 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "절창 RUSH 중 배분",
+        "source": "rush",
+        "centerValue": "91%",
+        "centerLabel": "500개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "P 피버 전희절창 심포기어 4 LT-Light ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 약 1/99.9"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 99.8%",
+          "title": "약 300개 + 최종결전",
+          "description": "시간단축 1회전\n돌파율 약 45%",
+          "route": "→ 최종결전",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 0.2%",
+          "title": "약 1,500개",
+          "description": "SPECIAL FEVER\nLT 직행",
+          "route": "→ 초절창 RUSH",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "ST",
+        "title": "절창 RUSH",
+        "detail": "최종결전 돌파(약 500개) 후 · ST 45회전 · 실질 약 1/38 · 계속률 약 70%"
+      },
+      "rushConnector": "우타 중 대당첨",
+      "rushAriaLabel": "우타 중 대당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 9%",
+          "title": "약 1,500개",
+          "description": "LT 발동",
+          "route": "→ 초절창 RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 91%",
+          "title": "약 500개",
+          "description": "FEVER",
+          "route": "↻ 절창 RUSH",
+          "tone": "rush"
+        }
+      ],
+      "secondaryConnector": "초절창 RUSH 돌입",
+      "secondaryRush": {
+        "eyebrow": "LT",
+        "title": "초절창 RUSH",
+        "detail": "ST 70회전 · 실질 약 1/38 · 계속률 약 85%"
+      },
+      "secondaryRushConnector": "초절창 RUSH 중 대당첨",
+      "secondaryAriaLabel": "초절창 RUSH 중 대당첨 결과 5가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "약 20%",
+          "title": "약 3,000개",
+          "description": "SPECIAL FEVER 3000",
+          "route": "↻ ST 70회전",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 10%",
+          "title": "약 1,500개",
+          "description": "",
+          "route": "↻ ST 70회전",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 20%",
+          "title": "약 1,000개",
+          "description": "",
+          "route": "↻ ST 70회전",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 5%",
+          "title": "약 500개 + V-STOCK",
+          "description": "",
+          "route": "↻ ST 70회전",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 45%",
+          "title": "약 500개",
+          "description": "FEVER",
+          "route": "↻ ST 70회전",
+          "tone": "return"
+        }
+      ],
+      "loopNote": "최종결전(시간단축 1회전) 중 당첨은 약 500개 + 절창 RUSH 100%."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "약 1/99.9의 대당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 최종결전",
+        "title": "돌파율 약 45%",
+        "description": "시간단축 1회전에서 당첨되면 절창 RUSH에 들어갑니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "LT 발동 노리기",
+        "description": "절창 RUSH(약 70%)에서 LT가 발동하면 초절창 RUSH(약 85%)로 올라갑니다."
+      }
+    ],
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 한국어 번역본",
+      "linkLabel": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/4827",
+      "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
+    }
+  }
+}

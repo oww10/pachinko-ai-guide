@@ -1,0 +1,317 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-enen2-99",
+  "officialNameJa": "eフィーバー炎炎ノ消防隊2 99ver.",
+  "nameKo": "e 피버 불꽃 소방대 2 99ver.",
+  "aliases": [
+    "炎炎ノ消防隊2 99",
+    "炎炎ノ消防隊2 甘デジ",
+    "불꽃 소방대 2 99",
+    "염염 소방대 2",
+    "アドラバースト"
+  ],
+  "modelCode": "eAフィーバー炎炎ノ消防隊2Y",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "SANKYO",
+  "brand": "SANKYO",
+  "releaseDate": "2026-09-07",
+  "probabilities": {
+    "base": "1/99.9",
+    "symbolHit": null,
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/23.8"
+  },
+  "rush": {
+    "nameJa": "炎上RUSH",
+    "type": "ST30回転+残り保留4個(炎上RUSH)/ST64回転+残り保留4個(アドラバースト・LT)",
+    "entryRatePercent": 60,
+    "totalEntryRatePercent": 60,
+    "continuationRatePercent": 77,
+    "spins": 30,
+    "remainingHolds": 4,
+    "timeShortSpins": null,
+    "gates": [
+      "초당첨 후에는 반드시 우타(챌린지 약 49% · RUSH 약 50% · LT 약 1%)",
+      "챌린지(ST 1회전+잔여 보류 4개) 돌파율 약 19%, 토털 RUSH 돌입 약 60%",
+      "전 상태 공통으로 대당첨의 약 1%가 LT(계속률 약 95%)"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約900個＋LT",
+        "payoutBalls": 900,
+        "ratePercent": 1,
+        "destination": "アドラバースト(ST64回転)",
+        "confidence": "secondary",
+        "notes": [
+          "9R"
+        ]
+      },
+      {
+        "label": "約400個＋炎上RUSH",
+        "payoutBalls": 400,
+        "ratePercent": 50,
+        "destination": "炎上RUSH(ST30回転)",
+        "confidence": "secondary",
+        "notes": [
+          "4R"
+        ]
+      },
+      {
+        "label": "約400個＋チャレンジ",
+        "payoutBalls": 400,
+        "ratePercent": 49,
+        "destination": "命の呼吸チャレンジ(ST1回転)",
+        "confidence": "secondary",
+        "notes": [
+          "4R"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約900個＋LT",
+        "payoutBalls": 900,
+        "ratePercent": 1,
+        "destination": "アドラバースト(ST64回転)",
+        "confidence": "secondary",
+        "notes": [
+          "9R"
+        ]
+      },
+      {
+        "label": "約900個＋炎上RUSH",
+        "payoutBalls": 900,
+        "ratePercent": 19,
+        "destination": "炎上RUSH(ST30回転)",
+        "confidence": "secondary",
+        "notes": [
+          "9R"
+        ]
+      },
+      {
+        "label": "約400個＋炎上RUSH",
+        "payoutBalls": 400,
+        "ratePercent": 80,
+        "destination": "炎上RUSH(ST30回転)",
+        "confidence": "secondary",
+        "notes": [
+          "4R"
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 17.2,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5067",
+    "checkedAt": "2026-12-07"
+  },
+  "gameFlow": [
+    "초당첨 후에는 반드시 우타(챌린지 약 49% · RUSH 약 50% · LT 약 1%)",
+    "챌린지(ST 1회전+잔여 보류 4개) 돌파율 약 19%, 토털 RUSH 돌입 약 60%",
+    "전 상태 공통으로 대당첨의 약 1%가 LT(계속률 약 95%)"
+  ],
+  "notes": [
+    "제조사 SANKYO 공식 사이트(sankyo-fever.jp)는 자동 접근을 차단해 우회하지 않았다. 값은 p-town 기재값(출처 구분 secondary)이며 게임 플로우 이미지도 p-town 것을 번역했다. 제조사 공식 값·공식 이미지가 아니다.",
+    "p-town 기본 스펙: 1/99.9(통상) · 1/23.8(우타 중 실질) · 4R/9R×10카운트 · 상품구 1&1&1&5&10 · 대당첨 출옥 약 400·900개 · 전동 서포트 1·30·64회전 · 유타임 비탑재. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 17.2회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 1,455개(p-town 산출, 컴플리트 기능 미고려).",
+    "기기 사진은 P-WORLD 기종 DB(ID 10544)에서 가져왔다. 한국어명 `e 피버 불꽃 소방대 2 99ver.`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5067",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5067/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5067/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10544",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-07",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/enen2-99/machine.png",
+      "alt": "SANKYO eフィーバー炎炎ノ消防隊2 99ver. 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10544"
+    },
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 RUSH까지",
+        "url": "./assets/images/media/enen2-99/flow-ko.png",
+        "alt": "e 피버 불꽃 소방대 2 99ver. p-town 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/5067"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/99.9",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "60%",
+        "label": "RUSH 돌입(약)"
+      },
+      {
+        "value": "77%",
+        "label": "RUSH 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "염상 RUSH 중 배분",
+        "source": "rush",
+        "centerValue": "80%",
+        "centerLabel": "400개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 피버 불꽃 소방대 2 99ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/99.9"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 50%",
+          "title": "약 400개 + RUSH",
+          "description": "ST 30회전",
+          "route": "→ 염상 RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 49%",
+          "title": "약 400개 + 챌린지",
+          "description": "생명의 호흡 챌린지\n돌파 약 19%",
+          "route": "→ 챌린지",
+          "tone": "return"
+        },
+        {
+          "rate": "약 1%",
+          "title": "약 900개 + LT",
+          "description": "ST 64회전",
+          "route": "→ 아도라 버스트",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "ST",
+        "title": "염상 RUSH",
+        "detail": "ST 30회전+잔여 보류 4개 · 실질 1/23.8 · 계속률 약 77%"
+      },
+      "rushConnector": "우타 중 대당첨",
+      "rushAriaLabel": "우타 중 대당첨 결과 3가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 1%",
+          "title": "약 900개",
+          "description": "LT 발동",
+          "route": "→ 아도라 버스트",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 19%",
+          "title": "약 900개",
+          "description": "9R",
+          "route": "↻ 염상 RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 80%",
+          "title": "약 400개",
+          "description": "4R",
+          "route": "↻ 염상 RUSH",
+          "tone": "rush"
+        }
+      ],
+      "secondaryConnector": "아도라 버스트 돌입",
+      "secondaryRush": {
+        "eyebrow": "LT",
+        "title": "아도라 버스트",
+        "detail": "ST 64회전+잔여 보류 4개 · 계속률 약 95%"
+      },
+      "secondaryRushConnector": "아도라 버스트 중 대당첨",
+      "secondaryAriaLabel": "아도라 버스트 중 대당첨 결과 2가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "약 20%",
+          "title": "약 900개",
+          "description": "9R",
+          "route": "↻ ST 64회전",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 80%",
+          "title": "약 400개",
+          "description": "4R",
+          "route": "↻ ST 64회전",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "아도라 버스트의 잔여 보류 당첨 배분은 염상 RUSH와 같다. 챌린지 중 배분도 염상 RUSH와 같다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "1/99.9의 대당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 우타",
+        "title": "RUSH 진입",
+        "description": "약 50%는 바로 RUSH, 약 49%는 챌린지를 돌파해야 합니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH·LT",
+        "title": "연짱",
+        "description": "염상 RUSH 약 77%, LT 아도라 버스트 약 95%입니다."
+      }
+    ],
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 한국어 번역본",
+      "linkLabel": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/5067",
+      "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
+    }
+  }
+}
