@@ -94,7 +94,7 @@
     "右打ち中の大当りは約82%が超貞子BONUS(約1,000個)、約18%が貞子BONUS(約300個)"
   ],
   "notes": [
-    "이 기종은 제조사 공식 제품 페이지가 없어 p-town 기재값을 기준으로 작성했다(출처 구분 secondary). 藤商事 공식 사이트(fujimarukun.co.jp)의 'Pリング 呪いの7日間3'(/products/machine/p_ring3/sp/, 2023년 본기)는 통상 1/319·ALL 약 1,500개의 다른 기종이며, 공식 제품 목록(products.json)에는 甘デジver.·ラッキートリガーVer.가 별도로 올라와 있지 않다. 공식 스펙·번역 이미지는 구하지 못해 번역본 없이 자체 도식만 두었다.",
+    "이 기종은 제조사 공식 제품 페이지가 없어 p-town 기재값을 기준으로 작성했다(출처 구분 secondary). 藤商事 공식 사이트(fujimarukun.co.jp)의 'Pリング 呪いの7日間3'(/products/machine/p_ring3/sp/, 2023년 본기)는 통상 1/319·ALL 약 1,500개의 다른 기종이며, 공식 제품 목록(products.json)에는 甘デジver.·ラッキートリガーVer.가 별도로 올라와 있지 않다. 공식 스펙 이미지는 구하지 못했고, p-town의 게임 플로우 이미지를 번역해 넣었다(2026-12-07).",
     "p-town 기본 스펙: 통상 시 1/99.9(※특도 1 대당첨 1/100.0과 특도 1 소당첨의 V 입상 당첨 1/155930.4의 합산) · ST 중 1/99.9(※특도 2 대당첨 1/100.0과 소당첨 1/65536.0의 합산) · 상품구 1&3&4&10 · 대당첨 출옥 약 200·300·1,000개 · 컴플리트 기능 탑재 · 유타임 비탑재. p-town 대당첨 비율 이미지(hit_rate.jpg)는 헤소 200개 ST40회전 100%, 전동 튤립 300개 ST145회전 약 18% · 1,000개 ST145회전 약 82%이며 각 표의 합계는 100%다.",
     "'RUSH 돌입률 36%'는 초당첨 후 저주의 시작(ST40회전)에서 저주의 연쇄로 이어지는 성공률(p-town 기재 약 36% = ST40회전 되돌림률 약 33.1% + 잔여 보류 4개 약 3.9%)이다. 저주의 시작 돌입 자체는 100%다. 저주의 연쇄 계속률 약 78%는 145회전 되돌림률 약 76.7%와 잔여 보류 4개 약 3.9%의 합산이다(p-town).",
     "ST 중 대당첨의 약 82%가 출옥 1,000개다(p-town 개요). 전동 튤립 경유 대당첨은 V 입상이 조건이다. 보더 17.5회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 1,435개(p-town 산출, 컴플리트 기능 미고려). 제조사 공식 값이 아니다.",
@@ -118,6 +118,12 @@
       "url": "https://www.fujimarukun.co.jp/products/machine/p_ring3/sp/",
       "type": "official",
       "checkedAt": "2026-12-01"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4663/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
     }
   ],
   "verification": {
@@ -138,7 +144,15 @@
       "credit": "p-town 기종 페이지",
       "sourceUrl": "https://p-town.dmm.com/machines/4663"
     },
-    "translatedImages": [],
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 RUSH까지",
+        "url": "./assets/images/media/ring3-amadeji/flow-ko.png",
+        "alt": "P 링 저주의 7일간 3 아마데지 ver. p-town 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/4663"
+      }
+    ],
     "keyStats": [
       {
         "value": "1/99.9",
@@ -245,6 +259,17 @@
         "title": "ST 145회·계속률 약 78%",
         "description": "ST 145회전 동안 대당첨을 노리며, 대당첨은 약 1,000개 약 82%, 약 300개 약 18%입니다. 계속률은 잔여 보류 4개를 포함해 약 78%입니다."
       }
-    ]
+    ],
+    "rushScreen": {
+      "url": "./assets/images/media/ring3-amadeji/screen-rush.jpg",
+      "alt": "P 링 저주의 7일간 3 아마데지 ver. 저주의 시작 화면",
+      "sourceUrl": "https://p-town.dmm.com/machines/4663"
+    },
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 한국어 번역본",
+      "linkLabel": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/4663",
+      "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
+    }
   }
 }

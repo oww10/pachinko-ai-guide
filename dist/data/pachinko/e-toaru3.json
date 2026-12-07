@@ -3,17 +3,53 @@
   "id": "e-toaru3",
   "officialNameJa": "eとある魔術の禁書目録3",
   "nameKo": "e 어떤 마술의 금서목록 3",
-  "aliases": ["とある3", "禁書目録3", "금서목록3", "토아루3"],
+  "aliases": [
+    "とある3",
+    "禁書目録3",
+    "금서목록3",
+    "토아루3"
+  ],
   "modelCode": "eとある魔術の禁書目録3RHZ",
   "machineType": "pachinko",
   "format": "e",
   "maker": "藤商事",
   "brand": "Fuji Shoji",
   "releaseDate": "2026-11-02",
-  "probabilities": { "base": "1/348", "symbolHit": null, "charge": null, "highState": null, "rushHit": "1/99(前半)・1/128(後半)" },
-  "rush": { "nameJa": "LT（LIMIT BREAK CHANCE／ヒーローズラッシュ／LAST CHANCE）", "type": "LT・ST 131回転", "entryRatePercent": 50, "totalEntryRatePercent": 50, "continuationRatePercent": 75, "spins": 131, "remainingHolds": null, "timeShortSpins": null, "gates": ["大当り後50%でST突入", "ST前半30回→ST後半100回→最終回転1回の合計131回転", "TOTAL継続率約75%は前半約26%・後半約54%・最終回転約25%の合算値"] },
-  "payouts": { "basis": "払い出し", "initial": [], "rush": [] },
-  "border": { "spinsPer1000Yen": 17.3, "exchange": "4엔(등가)", "source": "p-town", "condition": "전지원 중 출옥 -5%, 통상 2,000회전(10시간) 기준", "sourceUrl": "https://p-town.dmm.com/machines/5102", "checkedAt": "2026-11-26" },
+  "probabilities": {
+    "base": "1/348",
+    "symbolHit": null,
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/99(前半)・1/128(後半)"
+  },
+  "rush": {
+    "nameJa": "LT（LIMIT BREAK CHANCE／ヒーローズラッシュ／LAST CHANCE）",
+    "type": "LT・ST 131回転",
+    "entryRatePercent": 50,
+    "totalEntryRatePercent": 50,
+    "continuationRatePercent": 75,
+    "spins": 131,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "大当り後50%でST突入",
+      "ST前半30回→ST後半100回→最終回転1回の合計131回転",
+      "TOTAL継続率約75%は前半約26%・後半約54%・最終回転約25%の合算値"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [],
+    "rush": []
+  },
+  "border": {
+    "spinsPer1000Yen": 17.3,
+    "exchange": "4엔(등가)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5102",
+    "checkedAt": "2026-11-26"
+  },
   "gameFlow": [
     "液晶に数字図柄が揃う当選確率は1/348",
     "大当り後の50%でST（LT）に突入",
@@ -21,14 +57,50 @@
     "TOTAL継続率は約75%",
     "大当り出玉は1,500個を基本に、特電作動口経由の大当り2回分3,000個・3回分4,500個・4回分6,000個・5回分以上7,500個以上（いずれもV入賞が条件）"
   ],
-  "notes": ["確率・ST突入率・継続率・賞球・出玉区分は藤商事公式製品ページで確認済み。", "ST前半1/99・後半1/128・最終回転1/4の確率とボーダーはp-town掲載値で、公式ページには記載がない。", "出玉の振分け比率は公式に記載がないため分配グラフは作成しない。", "藤商事公式製品ページの画像(spec_image)は機器写真のみで、スペック・ゲームフロー画像は掲載されていない(2026-11-26確認)。そのため公式画像の韓国語翻訳は未作成で、ゲーム進行は自作図式とSTEP説明のみ。"],
-  "sources": [
-    { "title": "藤商事 公式製品ページ(スペック)", "url": "https://www.fujimarukun.co.jp/products/e_toaru3/", "type": "official", "checkedAt": "2026-11-26" },
-    { "title": "p-town 機種情報(LT確率・ボーダー)", "url": "https://p-town.dmm.com/machines/5102", "type": "secondary", "checkedAt": "2026-11-26" }
+  "notes": [
+    "確率・ST突入率・継続率・賞球・出玉区分は藤商事公式製品ページで確認済み。",
+    "ST前半1/99・後半1/128・最終回転1/4の確率とボーダーはp-town掲載値で、公式ページには記載がない。",
+    "出玉の振分け比率は公式に記載がないため分配グラフは作成しない。",
+    "藤商事公式製品ページの画像(spec_image)は機器写真のみで、スペック・ゲームフロー画像は掲載されていない(2026-11-26確認)。そのため演出画面はパチマガスロマガFREEから取得した(韓国語の説明を付けただけで画像は未加工)。"
   ],
-  "verification": { "status": "needs-review", "checkedAt": "2026-11-26", "needsReviewFields": ["nameKo", "probabilities.base", "probabilities.rushHit", "payouts"] },
+  "sources": [
+    {
+      "title": "藤商事 公式製品ページ(スペック)",
+      "url": "https://www.fujimarukun.co.jp/products/e_toaru3/",
+      "type": "official",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "title": "p-town 機種情報(LT確率・ボーダー)",
+      "url": "https://p-town.dmm.com/machines/5102",
+      "type": "secondary",
+      "checkedAt": "2026-11-26"
+    },
+    {
+      "title": "パチマガスロマガFREE(演出画面 1)",
+      "url": "https://pachimaga.com/free/mach/maker-p/orange/e_toaru3.php",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-11-26",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities.base",
+      "probabilities.rushHit",
+      "payouts"
+    ]
+  },
   "visualGuide": {
-    "mainImage": { "url": "./assets/images/official/e-toaru3/machine.png", "alt": "藤商事 e 어떤 마술의 금서목록 3 파칭코 기기 외관", "caption": "기기 외관", "credit": "藤商事 공식 製品ページ", "sourceUrl": "https://www.fujimarukun.co.jp/products/e_toaru3/" },
+    "mainImage": {
+      "url": "./assets/images/official/e-toaru3/machine.png",
+      "alt": "藤商事 e 어떤 마술의 금서목록 3 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "藤商事 공식 製品ページ",
+      "sourceUrl": "https://www.fujimarukun.co.jp/products/e_toaru3/"
+    },
     "keyStats": [
       {
         "value": "1/348",
@@ -118,6 +190,54 @@
         "title": "3단계로 이어지는 연속률 약 75%",
         "description": "전반 30회전(1/99) → 후반 100회전(1/128) → 마지막 1회전(1/4)으로 이어지며, 구간별 연속률은 약 26%·54%·25%입니다. 출옥 배분 비율은 공식 자료에 없어 원그래프를 만들지 않았습니다."
       }
-    ]
+    ],
+    "rushScreen": {
+      "url": "./assets/images/media/toaru3/screen-rush.jpg",
+      "alt": "e 어떤 마술의 금서목록 3 대당첨 3000개 BONUS 화면",
+      "sourceUrl": "https://pachimaga.com/free/mach/maker-p/orange/e_toaru3.php"
+    },
+    "translatedImages": [
+      {
+        "phase": "초당첨 장면",
+        "title": "한계 돌파 BONUS · 1,500개 후 ST 직행",
+        "url": "./assets/images/media/toaru3/screen-limit-bonus.jpg",
+        "alt": "e 어떤 마술의 금서목록 3 한계 돌파 BONUS · 1,500개 후 ST 직행 화면",
+        "sourceUrl": "https://pachimaga.com/free/mach/maker-p/orange/e_toaru3.php"
+      },
+      {
+        "phase": "초당첨 장면",
+        "title": "최종결전 BONUS · 연출에 성공하면 ST",
+        "url": "./assets/images/media/toaru3/screen-final-bonus.jpg",
+        "alt": "e 어떤 마술의 금서목록 3 최종결전 BONUS · 연출에 성공하면 ST 화면",
+        "sourceUrl": "https://pachimaga.com/free/mach/maker-p/orange/e_toaru3.php"
+      },
+      {
+        "phase": "ST 전반",
+        "title": "LIMIT BREAK CHANCE · 30회전",
+        "url": "./assets/images/media/toaru3/screen-limit-chance.jpg",
+        "alt": "e 어떤 마술의 금서목록 3 LIMIT BREAK CHANCE · 30회전 화면",
+        "sourceUrl": "https://pachimaga.com/free/mach/maker-p/orange/e_toaru3.php"
+      },
+      {
+        "phase": "ST 후반",
+        "title": "히어로즈 러시 · 100회전, 4가지 모드 중 선택",
+        "url": "./assets/images/media/toaru3/screen-heroes.jpg",
+        "alt": "e 어떤 마술의 금서목록 3 히어로즈 러시 · 100회전, 4가지 모드 중 선택 화면",
+        "sourceUrl": "https://pachimaga.com/free/mach/maker-p/orange/e_toaru3.php"
+      },
+      {
+        "phase": "ST 마지막 1회전",
+        "title": "LAST CHANCE · 성공하면 전반부터 다시",
+        "url": "./assets/images/media/toaru3/screen-last-chance.jpg",
+        "alt": "e 어떤 마술의 금서목록 3 LAST CHANCE · 성공하면 전반부터 다시 화면",
+        "sourceUrl": "https://pachimaga.com/free/mach/maker-p/orange/e_toaru3.php"
+      }
+    ],
+    "gallery": {
+      "heading": "パチマガスロマガFREE 게임 화면",
+      "linkLabel": "매체 기사",
+      "sourceUrl": "https://pachimaga.com/free/mach/maker-p/orange/e_toaru3.php",
+      "note": "이미지는 パチマガスロマガFREE에서 가져왔습니다(©鎌池和馬／KADOKAWA／アスキー・メディアワークス／PROJECT-INDEX Ⅲ). 화면은 원본 그대로이고 한국어 설명만 붙였습니다."
+    }
   }
 }

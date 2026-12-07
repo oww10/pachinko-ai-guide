@@ -144,7 +144,7 @@
     "LT中のタイムリープは鳳凰院凶真ZONEで次回大当りまで継続"
   ],
   "notes": [
-    "제조사 공식 자료를 확보하지 못했다(2026-12-04). 뉴긴 공식 'Pシュタインズ・ゲート ゼロ' 페이지(steinsgate0)는 RUSH 전지원 140회·계속 약 80%의 다른 사양이어서 사용하지 않았고, 이 기종의 공식 페이지는 찾지 못했다. 따라서 공식 이미지 번역본은 없으며 수치는 p-town 값(secondary)이다.",
+    "제조사 공식 자료를 확보하지 못했다(2026-12-04). 뉴긴 공식 'Pシュタインズ・ゲート ゼロ' 페이지(steinsgate0)는 RUSH 전지원 140회·계속 약 80%의 다른 사양이어서 사용하지 않았고, 이 기종의 공식 페이지는 찾지 못했다. 수치는 p-town 값(secondary)이며, 공식 이미지 대신 p-town의 게임 플로우 이미지를 번역해 넣었다(2026-12-07).",
     "p-town 본문과 대당첨 비율 이미지(hit_rate.jpg)·게임 플로우 이미지(flow.jpg)를 읽어 대조했다. 각 배분 표의 합계는 100%다. 해당 이미지는 '수치 등은 독자 조사'라고 표기한다.",
     "계속률 약 60%·약 93%는 잔여 보류 4개를 포함한 값이며, 잔여 보류에서의 대당첨 배분은 RUSH 0과 같다.",
     "보더 29.5회전/1,000엔(등가)과 초당첨 1회당 기대 출옥 848개는 p-town 산출값(전지원 중 출옥 증감 -5%, 통상 2,000회전)이다.",
@@ -162,6 +162,12 @@
       "url": "https://www.p-world.co.jp/machine/database/10347",
       "type": "secondary",
       "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4886/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
     }
   ],
   "verification": {
@@ -182,7 +188,15 @@
       "credit": "P-WORLD 기종 데이터베이스",
       "sourceUrl": "https://www.p-world.co.jp/machine/database/10347"
     },
-    "translatedImages": [],
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 RUSH까지",
+        "url": "./assets/images/media/steinsgate0-mayushi/flow-ko.png",
+        "alt": "데카스타 P 슈타인즈 게이트 제로 마유시 ver. p-town 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/4886"
+      }
+    ],
     "keyStats": [
       {
         "value": "1/99.9",
@@ -329,6 +343,12 @@
         "title": "ST 150회·계속 약 93%",
         "description": "LT에서는 150회로 늘어납니다. 대당첨은 약 1,000개 48%, 약 300개 48%이며, 타임 리프 4%는 호오인 쿄마 ZONE으로 이동합니다."
       }
-    ]
+    ],
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 한국어 번역본",
+      "linkLabel": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/4886",
+      "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아니며, 원본은 수치를 독자 조사라고 밝힙니다."
+    }
   }
 }
