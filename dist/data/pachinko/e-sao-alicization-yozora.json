@@ -201,7 +201,7 @@
   "notes": [
     "p-town 掲載の大当り割合画像(払い出し出玉・独自調査値)を直接読んで確認。メーカー公式ページとは未対照。",
     "BONUSの出玉は1500個。",
-    "京楽公式サイト(kyoraku.co.jp)に2026-11-26時点で接続できず(タイムアウト3回)、公式のスペック画像は取得していない。公式画像の韓国語翻訳は未作成で、ゲーム進行は自作図式とSTEP説明のみ。"
+    "京楽公式サイト(kyoraku.co.jp)に2026-11-26時点で接続できず(タイムアウト3回)、公式のスペック画像は取得していない。演出画面はパチマガスロマガFREEから取得した(韓国語の説明を付けただけで画像は未加工)。"
   ],
   "sources": [
     {
@@ -215,6 +215,24 @@
       "url": "https://www.p-world.co.jp/machine/database/10492",
       "type": "secondary",
       "checkedAt": "2026-11-26"
+    },
+    {
+      "title": "パチマガスロマガFREE(演出画面 1)",
+      "url": "https://pachimaga.com/free/mach/maker-p/kyoraku/065258.php",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "パチマガスロマガFREE(演出画面 2)",
+      "url": "https://pachimaga.com/free/article/20260722/065824.php",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "パチマガスロマガFREE(演出画面 3)",
+      "url": "https://pachimaga.com/free/article/20260803/065726.php",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
     }
   ],
   "verification": {
@@ -375,6 +393,54 @@
         "title": "SWORD RUSH에서 ST70 승격",
         "description": "SWORD RUSH 연속률은 약 65%입니다. RUSH 중 대당첨의 11%+11%가 ST 70회전으로 승격하고, ST70은 연속률 약 75%에 SWORD DRIVE(40%)가 붙습니다."
       }
-    ]
+    ],
+    "rushScreen": {
+      "url": "./assets/images/media/sao-yozora/screen-rush.jpg",
+      "alt": "e 소드 아트 온라인 앨리시제이션 밤하늘 SWORD RUSH 화면",
+      "sourceUrl": "https://pachimaga.com/free/mach/maker-p/kyoraku/065258.php"
+    },
+    "translatedImages": [
+      {
+        "phase": "최대 출옥 장면",
+        "title": "SWORD DRIVE · War of Underworld 중 약 40%, 1,500~7,500개+α",
+        "url": "./assets/images/media/sao-yozora/screen-sword-drive.jpg",
+        "alt": "e 소드 아트 온라인 앨리시제이션 밤하늘 SWORD DRIVE · War of Underworld 중 약 40%, 1,500~7,500개+α 화면",
+        "sourceUrl": "https://pachimaga.com/free/article/20260722/065824.php"
+      },
+      {
+        "phase": "통상시",
+        "title": "FAIR START 시동구",
+        "url": "./assets/images/media/sao-yozora/screen-fair-start.jpg",
+        "alt": "e 소드 아트 온라인 앨리시제이션 밤하늘 FAIR START 시동구 화면",
+        "sourceUrl": "https://pachimaga.com/free/article/20260803/065726.php"
+      },
+      {
+        "phase": "대당첨 장면",
+        "title": "LAST FLOOR BONUS",
+        "url": "./assets/images/media/sao-yozora/screen-last-floor.jpg",
+        "alt": "e 소드 아트 온라인 앨리시제이션 밤하늘 LAST FLOOR BONUS 화면",
+        "sourceUrl": "https://pachimaga.com/free/mach/maker-p/kyoraku/065258.php"
+      },
+      {
+        "phase": "SWORD RUSH 장면",
+        "title": "결의의 칼날 · 성공하면 ST 70회전으로 승격",
+        "url": "./assets/images/media/sao-yozora/screen-ketsui.jpg",
+        "alt": "e 소드 아트 온라인 앨리시제이션 밤하늘 결의의 칼날 · 성공하면 ST 70회전으로 승격 화면",
+        "sourceUrl": "https://pachimaga.com/free/mach/maker-p/kyoraku/065258.php"
+      },
+      {
+        "phase": "상위 RUSH",
+        "title": "War of Underworld · ST 70회전, 계속률 약 75%",
+        "url": "./assets/images/media/sao-yozora/screen-war-of-underworld.jpg",
+        "alt": "e 소드 아트 온라인 앨리시제이션 밤하늘 War of Underworld · ST 70회전, 계속률 약 75% 화면",
+        "sourceUrl": "https://pachimaga.com/free/mach/maker-p/kyoraku/065258.php"
+      }
+    ],
+    "gallery": {
+      "heading": "パチマガスロマガFREE 게임 화면",
+      "linkLabel": "매체 기사",
+      "sourceUrl": "https://pachimaga.com/free/article/20260722/065824.php",
+      "note": "이미지는 パチマガスロマガFREE에서 가져왔습니다(©川原礫／KADOKAWA／SAO-A Project ©KYORAKU). 화면은 원본 그대로이고 한국어 설명만 붙였습니다."
+    }
   }
 }

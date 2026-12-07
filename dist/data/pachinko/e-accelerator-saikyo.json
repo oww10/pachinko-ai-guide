@@ -141,7 +141,8 @@
     "p-town 본문과 대당첨 비율 이미지(hit_rate.jpg)·게임 플로우 이미지(flow.jpg)를 읽어 대조했다. 각 배분 표의 합계는 100%다. 해당 이미지는 '수치 등은 독자 조사'라고 표기한다.",
     "확률은 p-town 표기 1/253(RUSH 중 1/13)을 사용했다. 웹 검색 결과 요약에는 1/253.9·1/13.1 표기도 있었으나 원문을 직접 확인하지 않아 반영하지 않았다.",
     "보더 26.0회전/1,000엔(등가)과 초당첨 1회당 기대 출옥 2,447개는 p-town 산출값(전지원 중 출옥 증감 없음, 통상 2,000회전, 컴플리트 기능 미고려)이다.",
-    "한국어명 `e 액셀러레이터 최광`과 용어(벡터 브레이크 챌린지·OVER RUSH·최광 저지먼트)는 임시 번역이며 검수가 필요하다."
+    "한국어명 `e 액셀러레이터 최광`과 용어(벡터 브레이크 챌린지·OVER RUSH·최광 저지먼트)는 임시 번역이며 검수가 필요하다.",
+    "演出画面はパチマガスロマガFREEから取得した(韓国語の説明を付けただけで画像は未加工)。"
   ],
   "sources": [
     {
@@ -155,6 +156,12 @@
       "url": "https://www.p-world.co.jp/machine/database/10505",
       "type": "secondary",
       "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "パチマガスロマガFREE(演出画面 1)",
+      "url": "https://pachimaga.com/free/pachinko/orange/accelerator_saikyo.php",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
     }
   ],
   "verification": {
@@ -175,7 +182,43 @@
       "credit": "P-WORLD 기종 데이터베이스",
       "sourceUrl": "https://www.p-world.co.jp/machine/database/10505"
     },
-    "translatedImages": [],
+    "translatedImages": [
+      {
+        "phase": "통상시",
+        "title": "큰 헤소 BIG 스타트",
+        "url": "./assets/images/media/accelerator-saikyo/screen-big-start.jpg",
+        "alt": "e 액셀러레이터 최광 큰 헤소 BIG 스타트 화면",
+        "sourceUrl": "https://pachimaga.com/free/pachinko/orange/accelerator_saikyo.php"
+      },
+      {
+        "phase": "돌입 연출",
+        "title": "벡터 브레이크 챌린지(배틀) · 성공하면 OVER RUSH",
+        "url": "./assets/images/media/accelerator-saikyo/screen-challenge.jpg",
+        "alt": "e 액셀러레이터 최광 벡터 브레이크 챌린지(배틀) · 성공하면 OVER RUSH 화면",
+        "sourceUrl": "https://pachimaga.com/free/pachinko/orange/accelerator_saikyo.php"
+      },
+      {
+        "phase": "RUSH 중 대당첨",
+        "title": "DRIVE BONUS · 약 1,500개(약 50%)",
+        "url": "./assets/images/media/accelerator-saikyo/screen-drive-1500.jpg",
+        "alt": "e 액셀러레이터 최광 DRIVE BONUS · 약 1,500개(약 50%) 화면",
+        "sourceUrl": "https://pachimaga.com/free/pachinko/orange/accelerator_saikyo.php"
+      },
+      {
+        "phase": "RUSH 중 대당첨",
+        "title": "OVER DRIVE BONUS · 약 3,000개(약 25%)",
+        "url": "./assets/images/media/accelerator-saikyo/screen-drive-3000.jpg",
+        "alt": "e 액셀러레이터 최광 OVER DRIVE BONUS · 약 3,000개(약 25%) 화면",
+        "sourceUrl": "https://pachimaga.com/free/pachinko/orange/accelerator_saikyo.php"
+      },
+      {
+        "phase": "추가 판정",
+        "title": "최광 저지먼트 · 약 1,500개 또는 7,500개 추가",
+        "url": "./assets/images/media/accelerator-saikyo/screen-judge.jpg",
+        "alt": "e 액셀러레이터 최광 최광 저지먼트 · 약 1,500개 또는 7,500개 추가 화면",
+        "sourceUrl": "https://pachimaga.com/free/pachinko/orange/accelerator_saikyo.php"
+      }
+    ],
     "keyStats": [
       {
         "value": "1/253",
@@ -308,6 +351,17 @@
         "title": "15회전·계속 약 70%",
         "description": "약 1/13을 노립니다. 대당첨은 약 1,500개 50%, 약 3,000개 25%, 약 3,000개와 최광 저지먼트 25%이며, 저지먼트에서는 약 1,500개(55%) 또는 약 7,500개(45%)가 추가됩니다."
       }
-    ]
+    ],
+    "rushScreen": {
+      "url": "./assets/images/media/accelerator-saikyo/screen-rush.jpg",
+      "alt": "e 액셀러레이터 최광 一方通行 OVER RUSH 돌입 화면",
+      "sourceUrl": "https://pachimaga.com/free/pachinko/orange/accelerator_saikyo.php"
+    },
+    "gallery": {
+      "heading": "パチマガスロマガFREE 게임 화면",
+      "linkLabel": "매체 기사",
+      "sourceUrl": "https://pachimaga.com/free/pachinko/orange/accelerator_saikyo.php",
+      "note": "이미지는 パチマガスロマガFREE에서 가져왔습니다(©鎌池和馬／KADOKAWA／アスキー・メディアワークス／PROJECT-INDEX Ⅲ). 화면은 원본 그대로이고 한국어 설명만 붙였습니다."
+    }
   }
 }
