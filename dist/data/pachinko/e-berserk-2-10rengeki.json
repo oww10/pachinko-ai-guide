@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-berserk-2-10rengeki",
+  "officialNameJa": "デカスタeベルセルク無双第2章 10連撃Ver.",
+  "nameKo": "데카스타 e 베르세르크 무쌍 제2장 10연격 Ver.",
+  "aliases": [
+    "ベルセルク無双",
+    "ベルセルク無双2 299",
+    "10連撃",
+    "베르세르크",
+    "베르세르크 무쌍",
+    "10연격",
+    "오버 킬",
+    "방마 RUSH"
+  ],
+  "modelCode": "eベルセルク無双2HM4",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "ニューギン",
+  "brand": "ニューギン",
+  "releaseDate": "2026-07-21",
+  "probabilities": {
+    "base": "1/299.25",
+    "symbolHit": null,
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/69.55"
+  },
+  "rush": {
+    "nameJa": "放魔RUSH(上位:OVER KILL)",
+    "type": "ST 100회 + 라키트리거(BONUS 9회)",
+    "entryRatePercent": 50,
+    "totalEntryRatePercent": 50,
+    "continuationRatePercent": 77,
+    "spins": 100,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "初当り(1/299.25)の50%が放魔RUSHに突入",
+      "放魔RUSHはST100回転・継続率約77%",
+      "RUSH中の10R(真転生BONUS)の一部でOVER KILL発動",
+      "OVER KILLはBONUS9回。終了後は放魔RUSHへ"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "2R(約300個)・時短なし",
+        "payoutBalls": 300,
+        "ratePercent": 50,
+        "destination": "통상",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "2R(約300個)＋RUSH",
+        "payoutBalls": 300,
+        "ratePercent": 49.9,
+        "destination": "放魔RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "10R(約1500個)＋RUSH",
+        "payoutBalls": 1500,
+        "ratePercent": 0.1,
+        "destination": "放魔RUSH",
+        "confidence": "official",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "3R(約410個)＋RUSH",
+        "payoutBalls": 410,
+        "ratePercent": 50,
+        "destination": "放魔RUSH",
+        "confidence": "official",
+        "notes": []
+      },
+      {
+        "label": "10R(約1500個)＋RUSH or OVER KILL",
+        "payoutBalls": 1500,
+        "ratePercent": 50,
+        "destination": "放魔RUSH / OVER KILL",
+        "confidence": "official",
+        "notes": []
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "OVER KILL 획득 출옥 분포 (돌입 10R 포함)",
+        "items": [
+          {
+            "label": "約9550個超",
+            "payoutBalls": 9550,
+            "ratePercent": 50,
+            "destination": "放魔RUSH",
+            "confidence": "official",
+            "notes": []
+          },
+          {
+            "label": "約9550個",
+            "payoutBalls": 9550,
+            "ratePercent": 24.6,
+            "destination": "放魔RUSH",
+            "confidence": "official",
+            "notes": []
+          },
+          {
+            "label": "約8460個",
+            "payoutBalls": 8460,
+            "ratePercent": 16.4,
+            "destination": "放魔RUSH",
+            "confidence": "official",
+            "notes": []
+          },
+          {
+            "label": "約7370個",
+            "payoutBalls": 7370,
+            "ratePercent": 7.0,
+            "destination": "放魔RUSH",
+            "confidence": "official",
+            "notes": []
+          },
+          {
+            "label": "約6280個",
+            "payoutBalls": 6280,
+            "ratePercent": 1.8,
+            "destination": "放魔RUSH",
+            "confidence": "official",
+            "notes": []
+          },
+          {
+            "label": "約5190個",
+            "payoutBalls": 5190,
+            "ratePercent": 0.2,
+            "destination": "放魔RUSH",
+            "confidence": "official",
+            "notes": []
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 27.3,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5052",
+    "checkedAt": "2026-12-07"
+  },
+  "gameFlow": [
+    "初当り(1/299.25)は因果律BONUS・覇王降臨BONUS(約300個)か天啓BONUS(約1500個)。合計50%が放魔RUSHへ",
+    "放魔RUSHはST100回転。大当りは3R約410個か10R約1500個",
+    "10Rの一部でOVER KILL発動。BONUS9回(3R or 10R)を消化後、放魔RUSHに戻る"
+  ],
+  "notes": [
+    "ニューギン 공식 페이지(newgin.co.jp/pub/machine/eberserk-musou2_dekasuta/, 제목 `eベルセルク無双 第2章 299ver.`)의 스펙·배분·게임 플로우 이미지를 직접 읽었다. 확률·ST 횟수·배분은 p-town `10連撃Ver.`(型式 eベルセルク無双2HM4) 자료와 일치한다.",
+    "큰 헤소(데카스타) 기종이라 보더 27.3회전/1,000엔(p-town 산출)은 일반 헤소 기종의 보더와 직접 비교할 수 없다. 초당첨 1회당 기대 출옥 2,748개도 p-town 산출값이다.",
+    "RUSH 중 10R에서 OVER KILL이 발동하는 비율은 공식·p-town에서 확인하지 못했다. OVER KILL 기대 출옥 약 10,095개와 분포는 돌입 시 10R 출옥을 포함한 값이다.",
+    "한국어명 `데카스타 e 베르세르크 무쌍 제2장 10연격 Ver.`와 용어(방마 RUSH·인과율·패왕강림·천계·진전생·철괴 BONUS)는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "ニューギン 公式製品ページ(スペック・ゲームフロー)",
+      "url": "https://www.newgin.co.jp/pub/machine/eberserk-musou2_dekasuta/",
+      "type": "official",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "p-town 機種情報(型式名・導入日・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5052",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "P-WORLD 機種データベース",
+      "url": "https://www.p-world.co.jp/machine/database/10520",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-07",
+    "needsReviewFields": [
+      "nameKo"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/berserk2-10rengeki/machine.png",
+      "alt": "ニューギン デカスタeベルセルク無双第2章 10連撃Ver. 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10520"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "첫 당첨 → 방마 RUSH → OVER KILL",
+        "url": "./assets/images/official/berserk2-10rengeki/flow-ko.png",
+        "alt": "ニューギン 공식 게임 플로우 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "공식 스펙",
+        "title": "확률·계속률과 배분",
+        "url": "./assets/images/official/berserk2-10rengeki/spec-ko.png",
+        "alt": "ニューギン 공식 스펙·배분 이미지의 한국어 번역본"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/299",
+        "label": "대당첨 확률(약)"
+      },
+      {
+        "value": "50%",
+        "label": "RUSH 돌입"
+      },
+      {
+        "value": "77%",
+        "label": "RUSH 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "통상 시 배분",
+        "source": "initial",
+        "centerValue": "50%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "방마 RUSH 중 배분",
+        "source": "rush",
+        "centerValue": "50%",
+        "centerLabel": "1500개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "데카스타 e 베르세르크 무쌍 제2장 10연격 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/299.25"
+      },
+      "initialConnector": "첫 당첨",
+      "initialAriaLabel": "첫 당첨 결과 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 300개",
+          "description": "인과율 BONUS",
+          "route": "↩ 통상 복귀",
+          "tone": "return"
+        },
+        {
+          "rate": "49.9%",
+          "title": "약 300개 + RUSH",
+          "description": "인과율 성공·패왕강림",
+          "route": "방마 RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "0.1%",
+          "title": "약 1,500개 + RUSH",
+          "description": "천계 BONUS",
+          "route": "방마 RUSH",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "RUSH 돌입 50%",
+      "rush": {
+        "eyebrow": "RUSH",
+        "title": "방마 RUSH",
+        "detail": "ST 100회 · 1/69.55 · 계속 약 77%"
+      },
+      "rushConnector": "RUSH 중 대당첨",
+      "rushAriaLabel": "RUSH 중 대당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 410개",
+          "description": "철괴 BONUS",
+          "route": "↻ 방마 RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "50%",
+          "title": "약 1,500개",
+          "description": "진전생 BONUS",
+          "route": "RUSH 또는 OVER KILL",
+          "tone": "premium"
+        }
+      ],
+      "secondaryConnector": "10R의 일부",
+      "secondaryRush": {
+        "eyebrow": "LT",
+        "title": "OVER KILL",
+        "detail": "BONUS 9회 · 평균 약 10,095개(돌입 10R 포함)"
+      },
+      "secondaryRushConnector": "획득 출옥",
+      "secondaryAriaLabel": "OVER KILL 획득 출옥 3구간",
+      "secondaryOutcomes": [
+        {
+          "rate": "50%",
+          "title": "9,550개 초과",
+          "description": "돌입 10R 포함",
+          "route": "→ 방마 RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "24.6%",
+          "title": "약 9,550개",
+          "description": "돌입 10R 포함",
+          "route": "→ 방마 RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "25.4%",
+          "title": "약 8,460개 이하",
+          "description": "약 5,190개부터",
+          "route": "→ 방마 RUSH",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "방마 RUSH 100회에서 당첨되지 않으면 통상 복귀"
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "첫 당첨 1/299.25",
+        "description": "큰 헤소로 진행합니다. 첫 당첨의 50%가 방마 RUSH로 이어집니다."
+      },
+      {
+        "phase": "STEP 02 · 방마 RUSH",
+        "title": "ST 100회 · 계속 약 77%",
+        "description": "대당첨(1/69.55)은 약 410개 50%, 약 1,500개 50%입니다."
+      },
+      {
+        "phase": "STEP 03 · OVER KILL",
+        "title": "BONUS 9회",
+        "description": "RUSH 중 10R의 일부에서 발동합니다. 3R 또는 10R을 9회 얻고 방마 RUSH로 돌아갑니다."
+      }
+    ]
+  }
+}
