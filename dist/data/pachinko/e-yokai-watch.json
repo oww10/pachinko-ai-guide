@@ -42,7 +42,7 @@
         "label": "3000個",
         "payoutBalls": 3000,
         "ratePercent": 0.5,
-        "destination": "이동 정보 미확인",
+        "destination": "ヨーデルSONIC怪闘",
         "confidence": "secondary",
         "notes": []
       },
@@ -68,7 +68,7 @@
         "label": "3000個＋α",
         "payoutBalls": 3000,
         "ratePercent": 5.7,
-        "destination": "이동 정보 미확인",
+        "destination": "ヨーデルSONIC怪闘",
         "confidence": "secondary",
         "notes": []
       },
@@ -76,7 +76,7 @@
         "label": "3000個(エンマインパクト)",
         "payoutBalls": 3000,
         "ratePercent": 3.5,
-        "destination": "이동 정보 미확인",
+        "destination": "ヨーデルSONIC怪闘",
         "confidence": "secondary",
         "notes": []
       },
@@ -84,7 +84,7 @@
         "label": "3000個(ピン刺しチャンス成功)",
         "payoutBalls": 3000,
         "ratePercent": 19.2,
-        "destination": "이동 정보 미확인",
+        "destination": "ヨーデルSONIC怪闘",
         "confidence": "secondary",
         "notes": []
       },
@@ -92,7 +92,7 @@
         "label": "1500個(ピン刺し失敗)",
         "payoutBalls": 1500,
         "ratePercent": 22.3,
-        "destination": "이동 정보 미확인",
+        "destination": "ヨーデルSONIC怪闘",
         "confidence": "secondary",
         "notes": []
       },
@@ -100,7 +100,7 @@
         "label": "1500個",
         "payoutBalls": 1500,
         "ratePercent": 49.3,
-        "destination": "이동 정보 미확인",
+        "destination": "ヨーデルSONIC怪闘",
         "confidence": "secondary",
         "notes": []
       }
@@ -123,9 +123,9 @@
   ],
   "notes": [
     "確率・突入率・継続率・時短回数はp-townとP-WORLDで一致するが、SANKYO公式ページは本文が取得できず未対照。",
-    "出玉の割合はP-WORLDの表。移行先の記載がない項目は「이동 정보 미확인」とした。",
+    "出玉の割合はP-WORLDの表。移行先(3000個とRUSH中の大当りはRUSHへ)はパチマガスロマガFREE機種ページの「ゲームの流れ」による。",
     "ウバウネ決戦の出玉割合: 3000個50%・4500個25%・6000個12.5%・7500個6.25%・9000個以上6.25%。",
-    "SANKYO公式サイト(sankyo-fever.jp)はボット対策(Incapsula)でアクセスできず、公式のスペック画像は取得していない(回避しない)。そのため公式画像の韓国語翻訳は未作成で、ゲーム進行は自作図式とSTEP説明のみ。"
+    "SANKYO公式サイト(sankyo-fever.jp)はボット対策(Incapsula)でアクセスできず回避しない。ゲームフロー画像と演出画面はパチマガスロマガFREEの記事から取得し、フロー画像のみ韓国語に翻訳した。"
   ],
   "sources": [
     {
@@ -139,6 +139,24 @@
       "url": "https://p-town.dmm.com/machines/5081",
       "type": "secondary",
       "checkedAt": "2026-11-26"
+    },
+    {
+      "title": "パチマガスロマガFREE 記事(ゲームフロー画像)",
+      "url": "https://pachimaga.com/free/article/20261102/067108.php",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "パチマガスロマガFREE 記事(演出画面)",
+      "url": "https://pachimaga.com/free/article/20261009/066967.php",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "title": "パチマガスロマガFREE 機種ページ(ゲームの流れの照合)",
+      "url": "https://pachimaga.com/free/mach/maker-p/sankyo/e_youkaiwatch.php",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
     }
   ],
   "verification": {
@@ -214,8 +232,8 @@
         {
           "rate": "0.5%",
           "title": "3000개 대당첨",
-          "description": "약 3000개\n이동 정보 미확인",
-          "route": "—",
+          "description": "약 3000개\n7 당첨 · RUSH 직행",
+          "route": "RUSH",
           "tone": "premium"
         }
       ],
@@ -250,7 +268,7 @@
           "tone": "rush"
         }
       ],
-      "loopNote": "코마 챌린지(시단 100회전) 중에도 RUSH로 引き戻し할 수 있어 총 돌입률은 약 61%. 우바우네 결전의 출옥은 3000개(약 50%)~9000개 이상(약 6.25%), 평균 약 4500개. 대당첨 후 이동 정보는 자료에 없어 \"이동 정보 미확인\"으로 표시"
+      "loopNote": "코마 챌린지(시단 100회전) 중에도 RUSH로 引き戻し할 수 있어 총 돌입률은 약 61%. 우바우네 결전의 출옥은 3000개(약 50%)~9000개 이상(약 6.25%), 평균 약 4500개."
     },
     "steps": [
       {
@@ -267,6 +285,53 @@
         "phase": "STEP 03 · RUSH",
         "title": "연속률 약 80%",
         "description": "RUSH 중 대당첨은 3000개급 28.4%·1500개 71.6%입니다. 우바우네 결전은 평균 약 4500개입니다."
+      }
+    ],
+    "gallery": {
+      "heading": "パチマガスロマガFREE 게임 안내 이미지",
+      "linkLabel": "매체 기사",
+      "sourceUrl": "https://pachimaga.com/free/article/20261102/067108.php",
+      "note": "이미지는 パチマガスロマガFREE 기사에서 가져왔습니다(©LEVEL-5／妖怪ウォッチプロジェクト・テレビ東京, ©SANKYO). 게임 플로우는 PhotoCraft로 한국어 번역했고, 장면 화면은 원본에 한국어 설명만 붙였습니다."
+    },
+    "rushScreen": {
+      "url": "./assets/images/media/yokai-watch/screen-rush.jpg",
+      "alt": "요괴워치 RUSH 요델 SONIC 괴투 돌입 화면",
+      "sourceUrl": "https://pachimaga.com/free/article/20261009/066967.php"
+    },
+    "translatedImages": [
+      {
+        "phase": "게임 플로우(번역)",
+        "title": "통상시 → RUSH → 코마 챌린지",
+        "url": "./assets/images/media/yokai-watch/flow-ko.png",
+        "alt": "요괴워치 초간단 게임 플로우 이미지의 한국어 번역본"
+      },
+      {
+        "phase": "초당첨 장면",
+        "title": "운명의 요괴 가챠 챌린지 · 성공하면 RUSH",
+        "url": "./assets/images/media/yokai-watch/screen-gacha.jpg",
+        "alt": "운명의 요괴 가챠 챌린지 화면",
+        "sourceUrl": "https://pachimaga.com/free/article/20261009/066967.php"
+      },
+      {
+        "phase": "RUSH 장면",
+        "title": "우바우네 결전 · 이기는 동안 1,500개씩 추가",
+        "url": "./assets/images/media/yokai-watch/screen-ubaune.jpg",
+        "alt": "우바우네 결전 화면",
+        "sourceUrl": "https://pachimaga.com/free/article/20261009/066967.php"
+      },
+      {
+        "phase": "RUSH 장면",
+        "title": "최종 결전 · 승률 약 25%, 지면 코마 챌린지",
+        "url": "./assets/images/media/yokai-watch/screen-final-battle.jpg",
+        "alt": "최종 결전 화면",
+        "sourceUrl": "https://pachimaga.com/free/article/20261009/066967.php"
+      },
+      {
+        "phase": "시단 장면",
+        "title": "코마 챌린지 · 시단 100회",
+        "url": "./assets/images/media/yokai-watch/screen-koma.jpg",
+        "alt": "코마 챌린지 100회 화면",
+        "sourceUrl": "https://pachimaga.com/free/article/20261009/066967.php"
       }
     ]
   }

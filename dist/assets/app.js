@@ -603,6 +603,13 @@ function visualGameFlow(machine) {
   const officialImages = Array.isArray(guide.translatedImages)
     ? guide.translatedImages
     : guide.steps.map((step) => ({ phase: step.phase, title: step.title, ...step.image }));
+  const gallery = {
+    heading: `${machine.maker} 공식 이미지 · 한국어 번역본`,
+    linkLabel: "공식 제품 페이지",
+    sourceUrl,
+    note: "원본 이미지의 수치와 구성은 유지하고 일본어 핵심 안내를 PhotoCraft로 한국어 덧입힘 처리한 번역본입니다.",
+    ...guide.gallery
+  };
   const isSlot = machine.machineType === "slot";
   const keyStats = Array.isArray(guide.keyStats) ? guide.keyStats : [
     { value: machine.probabilities.base, label: "통상시 대당첨" },
@@ -644,7 +651,7 @@ function visualGameFlow(machine) {
         </div>
         <div class="flow-merge" aria-hidden="true"><span>${escapeHtml(flow.mergeLabel)}</span></div>
         <article class="flow-stage flow-rush-stage">
-          ${rushImage ? `<a class="flow-rush-image" href="${escapeHtml(sourceUrl)}" target="_blank" rel="noreferrer noopener"><img src="${escapeHtml(rushImage.url)}" alt="${escapeHtml(rushImage.alt)}" loading="lazy" decoding="async"><span>이미지 출처 ↗</span></a>` : ""}
+          ${rushImage ? `<a class="flow-rush-image" href="${escapeHtml(rushImage.sourceUrl || sourceUrl)}" target="_blank" rel="noreferrer noopener"><img src="${escapeHtml(rushImage.url)}" alt="${escapeHtml(rushImage.alt)}" loading="lazy" decoding="async"><span>이미지 출처 ↗</span></a>` : ""}
           <div><small>${escapeHtml(flow.rush.eyebrow)}</small><h4>${escapeHtml(flow.rush.title)}</h4><p>${escapeHtml(flow.rush.detail)}</p></div>
         </article>
         <div class="flow-connector flow-connector-down" aria-hidden="true"><span>${escapeHtml(flow.rushConnector)}</span></div>
@@ -664,22 +671,22 @@ function visualGameFlow(machine) {
         <p class="flow-loop-note"><span aria-hidden="true">↖</span> ${escapeHtml(flow.loopNote)}</p>
       </section>
       ${officialImages.some((item) => item.url) ? `
-      <section class="official-flow-gallery" aria-label="${escapeHtml(machine.maker)} 공식 게임 안내 이미지">
+      <section class="official-flow-gallery" aria-label="${escapeHtml(gallery.heading)}">
         <div class="official-gallery-heading">
-          <div><h4>${escapeHtml(machine.maker)} 공식 이미지 · 한국어 번역본</h4></div>
-          <a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noreferrer noopener">공식 제품 페이지 ↗</a>
+          <div><h4>${escapeHtml(gallery.heading)}</h4></div>
+          <a href="${escapeHtml(gallery.sourceUrl)}" target="_blank" rel="noreferrer noopener">${escapeHtml(gallery.linkLabel)} ↗</a>
         </div>
         <div class="official-gallery-grid">
           ${officialImages.map((item) => `
             <figure>
-              <a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noreferrer noopener">
+              <a href="${escapeHtml(item.sourceUrl || gallery.sourceUrl)}" target="_blank" rel="noreferrer noopener">
                 <img src="${escapeHtml(item.url)}" alt="${escapeHtml(item.alt)}" loading="lazy" decoding="async">
               </a>
               <figcaption><small>${escapeHtml(item.phase)}</small><strong>${escapeHtml(item.title)}</strong></figcaption>
             </figure>
           `).join("")}
         </div>
-        <p class="official-translation-note">원본 이미지의 수치와 구성은 유지하고 일본어 핵심 안내를 PhotoCraft로 한국어 덧입힘 처리한 번역본입니다.</p>
+        <p class="official-translation-note">${escapeHtml(gallery.note)}</p>
       </section>` : `
       <section class="official-flow-gallery" aria-label="게임 진행 단계">
         <div class="official-gallery-heading">
