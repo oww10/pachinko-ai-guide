@@ -156,7 +156,7 @@
   ],
   "notes": [
     "ニューギン 공식 페이지(newgin.co.jp/pub/machine/009acceleratoredition/specn3-k.html)의 99ver. 스펙 이미지(images/specn3-k/spec.png)를 직접 읽어 확인했다. 대당첨 내역은 p-town 이미지(hit_rate.jpg)와 일치하며 각 표의 합계는 100%다.",
-    "공식 게임 플로우 이미지(images/flow/flow.png)는 시단 100회를 표시하는 1/199 사양의 것이어서 이 기종에는 사용하지 않았다. 게임 진행은 공식 스펙과 p-town 본문·게임 플로우 이미지를 근거로 자체 도식으로 정리했다.",
+    "공식 게임 플로우 이미지(images/flow/flow.png)는 시단 100회를 표시하는 1/199 사양의 것이어서 이 기종에는 사용하지 않았다. 게임 진행은 공식 스펙과 p-town 본문·게임 플로우 이미지를 근거로 정리했고, p-town 게임 플로우 이미지를 번역해 넣었다(2026-12-07).",
     "RUSH 돌입률 약 53%는 공식 표기(시단 되찾기 포함)다. 시단 70회전의 당첨 비율 약 50.6%는 p-town 값이다.",
     "ATTACK ZONE·DEFENCE ZONE의 경계는 p-town 게임 플로우 이미지가 1~59회/60~70회, 본문이 전반 60회전·후반 10회전으로 설명해 1회 다르다. 공식 99ver. 자료에서는 확인하지 못했다.",
     "보더 18.7회전/1,000엔(등가)은 p-town 산출값(전지원 중 출옥 증감 없음, 통상 2,000회전)이며, 초당첨 1회당 기대 출옥 1,340개는 p-town의 통상 10만 회전 산출값이다.",
@@ -175,6 +175,12 @@
       "url": "https://p-town.dmm.com/machines/4307",
       "type": "secondary",
       "checkedAt": "2026-12-04"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4307/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-07"
     }
   ],
   "verification": {
@@ -193,6 +199,13 @@
       "sourceUrl": "https://www.newgin.co.jp/pub/machine/009acceleratoredition/specn3-k.html"
     },
     "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 RUSH까지",
+        "url": "./assets/images/media/009-accelerator-99/flow-ko.png",
+        "alt": "P 009 RE:CYBORG 액셀러레이터 에디션 99ver. 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/4307"
+      },
       {
         "phase": "공식 스펙",
         "title": "99ver. 스펙표와 대당첨 내역",
@@ -333,6 +346,17 @@
         "title": "ST 70회·계속 약 78%",
         "description": "고확률 1/47.45를 70회 노립니다. 대당첨의 50%는 약 300개, 25%는 약 400~900개, 25%는 약 1,000개입니다."
       }
-    ]
+    ],
+    "rushScreen": {
+      "url": "./assets/images/media/009-accelerator-99/screen-rush.jpg",
+      "alt": "P 009 RE:CYBORG 액셀러레이터 에디션 99ver. 찬스 ZONE 화면",
+      "sourceUrl": "https://p-town.dmm.com/machines/4307"
+    },
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 공식 스펙표 번역본",
+      "linkLabel": "공식 제품 페이지",
+      "sourceUrl": "https://www.newgin.co.jp/pub/machine/009acceleratoredition/specn3-k.html",
+      "note": "게임 플로우는 p-town 이미지(제조사 공식 아님), 스펙표는 제조사 공식 이미지입니다. 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다."
+    }
   }
 }
