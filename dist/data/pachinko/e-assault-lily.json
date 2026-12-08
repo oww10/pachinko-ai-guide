@@ -1,0 +1,296 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-assault-lily",
+  "officialNameJa": "e アサルトリリィ",
+  "nameKo": "e 어설트 릴리",
+  "aliases": [
+    "アサルトリリィ",
+    "어설트 릴리",
+    "ASSAULT RUSH",
+    "閃撃ジャッジ"
+  ],
+  "modelCode": "eアサルトリリィZ",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "ビスティ",
+  "brand": "Bisty",
+  "releaseDate": "2026-09-07",
+  "probabilities": {
+    "base": "約1/164.4",
+    "symbolHit": "約1/164.4",
+    "charge": null,
+    "highState": null,
+    "rushHit": null
+  },
+  "rush": {
+    "nameJa": "ASSAULT RUSH",
+    "type": "ST(ラッキートリガー)",
+    "entryRatePercent": 25.3,
+    "totalEntryRatePercent": 25.3,
+    "continuationRatePercent": 80,
+    "spins": 100,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "초당첨의 약 25.3%로 ASSAULT RUSH 돌입(LT 발동)",
+      "RUSH는 ST 100회전, 계속률 약 80%(ST 리셋 포함)",
+      "RUSH 중 리치가 걸리면 섬격 저지, 성공 기대도 약 83%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約300個＋ST100",
+        "payoutBalls": 300,
+        "ratePercent": 25.3,
+        "destination": "ASSAULT RUSH",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      },
+      {
+        "label": "約300個＋通常",
+        "payoutBalls": 300,
+        "ratePercent": 74.7,
+        "destination": "通常時(時短なし)",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約4500個",
+        "payoutBalls": 4500,
+        "ratePercent": 9.4,
+        "destination": "ASSAULT RUSH",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      },
+      {
+        "label": "約3000個",
+        "payoutBalls": 3000,
+        "ratePercent": 35.7,
+        "destination": "ASSAULT RUSH",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      },
+      {
+        "label": "約1500個",
+        "payoutBalls": 1500,
+        "ratePercent": 45.0,
+        "destination": "ASSAULT RUSH",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      },
+      {
+        "label": "出玉なし(STリセット)",
+        "payoutBalls": 0,
+        "ratePercent": 9.9,
+        "destination": "ASSAULT RUSH",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 17.5,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5075",
+    "checkedAt": "2026-12-08"
+  },
+  "gameFlow": [
+    "초당첨의 약 25.3%로 ASSAULT RUSH 돌입(LT 발동)",
+    "RUSH는 ST 100회전, 계속률 약 80%(ST 리셋 포함)",
+    "RUSH 중 리치가 걸리면 섬격 저지, 성공 기대도 약 83%"
+  ],
+  "notes": [
+    "제조사 공식 사이트의 게임 플로우(ST 100회, 계속률 약 80%, 최대 4,500개)와 p-town 값이 일치했다. 게임 플로우 이미지는 제조사 공식 자료를 번역했다.",
+    "p-town 기본 스펙: 약 1/164.4(통상 숫자 정렬) · 우타 중 리치 약 1/65.5 · 상품구 1&1&5&1&15 · 대당첨 출옥 약 300·1,500·3,000·4,500개(지불·실질 획득) · 전동 서포트 0·100회. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 17.5회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준이다. 초당첨 1회당 기대 출옥은 2,358개(p-town 산출, 컴플리트 기능 미고려).",
+    "우타 중 약 1/65.5는 대당첨 확률이 아니라 리치 확률(스킬 신숙 미발동 시)이므로 확률 칸에는 넣지 않았다. 3,000개는 1,500개×2회, 4,500개는 1,500개×3회다.",
+    "기기 사진은 P-WORLD 기종 DB(ID 10554)에서 가져왔다. 한국어명 `e 어설트 릴리`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "ビスティ 공식 제품 페이지·자료",
+      "url": "https://www.e-assaultlily.jp/",
+      "type": "official",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5075",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5075/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10554",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-08",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/assaultlily/machine.png",
+      "alt": "ビスティ e アサルトリリィ 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10554"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상시부터 ASSAULT RUSH까지",
+        "url": "./assets/images/official/assaultlily/flow-ko.png",
+        "alt": "e 어설트 릴리 공식 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://www.e-assaultlily.jp/"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/164.4",
+        "label": "통상시 대당첨(약)"
+      },
+      {
+        "value": "25.3%",
+        "label": "RUSH 돌입(약)"
+      },
+      {
+        "value": "80%",
+        "label": "RUSH 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초기 당첨 배분",
+        "source": "initial",
+        "centerValue": "25.3%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "RUSH 중 배분",
+        "source": "rush",
+        "centerValue": "45%",
+        "centerLabel": "1500개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 어설트 릴리 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 약 1/164.4"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 25.3%",
+          "title": "약 300개 + RUSH",
+          "description": "3·7 정렬 또는 챌린지 성공",
+          "route": "→ ASSAULT RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 74.7%",
+          "title": "약 300개",
+          "description": "챌린지 실패",
+          "route": "→ 통상시",
+          "tone": "return"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "LT RUSH",
+        "title": "ASSAULT RUSH",
+        "detail": "ST 100회전 · 리치 약 1/65.5 · 계속률 약 80%"
+      },
+      "rushConnector": "RUSH 중 섬격 저지 성공",
+      "rushAriaLabel": "RUSH 중 결과 4가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 9.4%",
+          "title": "약 4,500개",
+          "description": "1,500개×3회",
+          "route": "↻ RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 35.7%",
+          "title": "약 3,000개",
+          "description": "1,500개×2회",
+          "route": "↻ RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 45%",
+          "title": "약 1,500개",
+          "description": "10R",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 9.9%",
+          "title": "지급 없음",
+          "description": "ST 리셋",
+          "route": "↻ RUSH",
+          "tone": "reset"
+        }
+      ],
+      "loopNote": "ST 100회전 안에 당첨·리셋이 없으면 통상시로 돌아간다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "약 1/164.4의 대당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "약 25.3%로 RUSH",
+        "description": "3·7이 아니면 릴리 챌린지의 성공을 노립니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "리치가 곧 기회",
+        "description": "리치가 걸리면 섬격 저지가 시작되고 성공 기대도는 약 83%입니다."
+      }
+    ],
+    "gallery": {
+      "sourceUrl": "https://www.e-assaultlily.jp/"
+    }
+  }
+}

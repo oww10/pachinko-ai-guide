@@ -1,0 +1,287 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-no-game-no-life-119",
+  "officialNameJa": "e ノーゲーム・ノーライフ 119Ver.",
+  "nameKo": "e 노 게임 노 라이프 119Ver.",
+  "aliases": [
+    "ノーゲーム・ノーライフ",
+    "ノゲノラ",
+    "노게노라",
+    "노게임 노라이프",
+    "ノゲノラッシュ"
+  ],
+  "modelCode": "eノーゲーム・ノーライフV2B",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "高尾",
+  "brand": "高尾",
+  "releaseDate": "2026-11-02",
+  "probabilities": {
+    "base": "1/119.8",
+    "symbolHit": "1/119.8",
+    "charge": null,
+    "highState": null,
+    "rushHit": "約1/23.1"
+  },
+  "rush": {
+    "nameJa": "ノゲノラッシュ",
+    "type": "ST",
+    "entryRatePercent": 50,
+    "totalEntryRatePercent": 50,
+    "continuationRatePercent": 51,
+    "spins": 12,
+    "remainingHolds": 4,
+    "timeShortSpins": null,
+    "gates": [
+      "초당첨의 50%로 노게노 러시 돌입",
+      "노게노 러시는 ST 12회전+잔여 보류 4개, 계속률 약 51%",
+      "러시 중 당첨은 모두 상위 노게노 러시 HYPER(ST 32회전+보류 4개), 계속률 약 80%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約1000個＋ST12",
+        "payoutBalls": 1000,
+        "ratePercent": 50,
+        "destination": "ノゲノラッシュ",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約1000個＋通常",
+        "payoutBalls": 1000,
+        "ratePercent": 50,
+        "destination": "通常時(時短なし)",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約1000個＋ST32",
+        "payoutBalls": 1000,
+        "ratePercent": 50,
+        "destination": "ノゲノラッシュHYPER",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約300個＋ST32",
+        "payoutBalls": 300,
+        "ratePercent": 50,
+        "destination": "ノゲノラッシュHYPER",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 18.1,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5078",
+    "checkedAt": "2026-12-08"
+  },
+  "gameFlow": [
+    "초당첨의 50%로 노게노 러시 돌입",
+    "노게노 러시는 ST 12회전+잔여 보류 4개, 계속률 약 51%",
+    "러시 중 당첨은 모두 상위 노게노 러시 HYPER(ST 32회전+보류 4개), 계속률 약 80%"
+  ],
+  "notes": [
+    "확률·돌입률·계속률·ST 회수는 제조사 高尾 공식 제품 페이지의 119Ver. 표와 일치했다. 공식 특설 페이지의 게임 플로우는 다른 사양이어서 쓰지 않고, p-town 게임 플로우를 번역했다.",
+    "p-town 기본 스펙: 1/119.8(통상) · 1/23.1(우타 중 실질) · 상품구 1&1&1&6&1&10 · 대당첨 출옥 약 300 또는 1,000개(지불) · 전동 서포트 0·12·32회. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 18.1회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준이다. 초당첨 1회당 기대 출옥은 1,657개(p-town 산출, 컴플리트 기능 미고려).",
+    "기기 사진은 P-WORLD 기종 DB(ID 10538)에서 가져왔다. 한국어명 `e 노 게임 노 라이프 119Ver.`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "高尾 공식 제품 페이지·자료",
+      "url": "https://www.takao.gr.jp/product/2025/no-game-no-life.html",
+      "type": "official",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5078",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5078/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5078/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10538",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-08",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/media/ngnl-119/machine.png",
+      "alt": "高尾 e ノーゲーム・ノーライフ 119Ver. 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10538"
+    },
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 상위 러시까지",
+        "url": "./assets/images/media/ngnl-119/flow-ko.png",
+        "alt": "e 노 게임 노 라이프 119Ver. p-town 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/5078"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/119.8",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "50%",
+        "label": "RUSH 돌입"
+      },
+      {
+        "value": "80%",
+        "label": "HYPER 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초기 당첨 배분",
+        "source": "initial",
+        "centerValue": "50%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "우타 중 배분",
+        "source": "rush",
+        "centerValue": "50%",
+        "centerLabel": "1000개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 노 게임 노 라이프 119Ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/119.8"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 1,000개 + ST",
+          "description": "ST 직행 또는 승격",
+          "route": "→ 노게노 러시",
+          "tone": "rush"
+        },
+        {
+          "rate": "50%",
+          "title": "약 1,000개",
+          "description": "시간단축 없음",
+          "route": "→ 통상시",
+          "tone": "return"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "RUSH",
+        "title": "노게노 러시",
+        "detail": "ST 12회전+보류 4개 · 실질 약 1/23.1 · 계속률 약 51%"
+      },
+      "rushConnector": "러시 중 대당첨",
+      "rushAriaLabel": "노게노 러시 중 대당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 1,000개",
+          "description": "상위 러시 돌입",
+          "route": "→ HYPER",
+          "tone": "premium"
+        },
+        {
+          "rate": "50%",
+          "title": "약 300개",
+          "description": "상위 러시 돌입",
+          "route": "→ HYPER",
+          "tone": "rush"
+        }
+      ],
+      "secondaryConnector": "상위 러시",
+      "secondaryRush": {
+        "eyebrow": "UPPER RUSH",
+        "title": "노게노 러시 HYPER",
+        "detail": "ST 32회전+보류 4개 · 계속률 약 80%"
+      },
+      "secondaryRushConnector": "HYPER 중 대당첨",
+      "secondaryAriaLabel": "HYPER 중 대당첨 결과 2가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "50%",
+          "title": "약 1,000개",
+          "description": "10R",
+          "route": "↻ HYPER",
+          "tone": "premium"
+        },
+        {
+          "rate": "50%",
+          "title": "약 300개",
+          "description": "3R",
+          "route": "↻ HYPER",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "ST와 잔여 보류에서 당첨이 없으면 통상시로 돌아간다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "1/119.8의 대당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "50%로 RUSH",
+        "description": "ST 12회전과 잔여 보류에서 한 번 더 당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "HYPER 연속",
+        "description": "러시에서 당첨되면 계속률 약 80%의 HYPER로 올라갑니다."
+      }
+    ],
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 한국어 번역본",
+      "linkLabel": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/5078",
+      "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
+    }
+  }
+}

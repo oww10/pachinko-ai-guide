@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-shin-ultraman-79",
+  "officialNameJa": "e シン・ウルトラマン 79ver.",
+  "nameKo": "e 신 울트라맨 79ver.",
+  "aliases": [
+    "シン・ウルトラマン",
+    "신 울트라맨",
+    "울트라맨",
+    "ゼットンATTACK"
+  ],
+  "modelCode": "eシン・ウルトラマン79ver.K3",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "OK!!",
+  "brand": "OK!!",
+  "releaseDate": "2026-09-07",
+  "probabilities": {
+    "base": "約1/79.9",
+    "symbolHit": "約1/79.9",
+    "charge": null,
+    "highState": "約1/3.1",
+    "rushHit": "約1/1.3"
+  },
+  "rush": {
+    "nameJa": "ゼットンATTACK",
+    "type": "時短(1回転)",
+    "entryRatePercent": 33,
+    "totalEntryRatePercent": 33,
+    "continuationRatePercent": 80,
+    "spins": 1,
+    "remainingHolds": null,
+    "timeShortSpins": 1,
+    "gates": [
+      "초당첨(500개) 후 반드시 울트라 배틀 모드",
+      "배틀 모드(1회전)의 돌파율은 약 33%",
+      "제튼 ATTACK은 1회전 승부, 계속률 약 80%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約500個＋バトルモード",
+        "payoutBalls": 500,
+        "ratePercent": 100,
+        "destination": "ウルトラバトルモード",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約1000個＋ゼットンATTACK",
+        "payoutBalls": 1000,
+        "ratePercent": 30,
+        "destination": "ゼットンATTACK",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      },
+      {
+        "label": "約300個＋ゼットンATTACK",
+        "payoutBalls": 300,
+        "ratePercent": 70,
+        "destination": "ゼットンATTACK",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 18.1,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5076",
+    "checkedAt": "2026-12-08"
+  },
+  "gameFlow": [
+    "초당첨(500개) 후 반드시 울트라 배틀 모드",
+    "배틀 모드(1회전)의 돌파율은 약 33%",
+    "제튼 ATTACK은 1회전 승부, 계속률 약 80%"
+  ],
+  "notes": [
+    "제조사 공식 제품 페이지를 확인하지 못했다. 값은 p-town 기재값(출처 구분 secondary)이며 게임 플로우 이미지도 p-town 것을 번역했다. 제조사 공식 값·공식 이미지가 아니다.",
+    "p-town 기본 스펙: 약 1/79.9(통상) · 약 1/3.1(배틀 모드) · 약 1/1.3(제튼 ATTACK) · 상품구 1&1&4&5&10 · 대당첨 출옥 약 300·500·1,000개(지불) · 전동 서포트 1회. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 18.1회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준이다. 초당첨 1회당 기대 출옥은 1,107개(p-town 산출, 컴플리트 기능 미고려).",
+    "기기 사진은 P-WORLD 기종 DB(ID 10556)에서 가져왔다. 한국어명 `e 신 울트라맨 79ver.`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5076",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5076/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5076/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10556",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-08",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/media/shin-ultraman-79/machine.png",
+      "alt": "OK!! e シン・ウルトラマン 79ver. 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10556"
+    },
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 제튼 ATTACK까지",
+        "url": "./assets/images/media/shin-ultraman-79/flow-ko.png",
+        "alt": "e 신 울트라맨 79ver. p-town 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/5076"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/79.9",
+        "label": "통상시 대당첨(약)"
+      },
+      {
+        "value": "33%",
+        "label": "배틀 돌파(약)"
+      },
+      {
+        "value": "80%",
+        "label": "ATTACK 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "우타 중 배분",
+        "source": "rush",
+        "centerValue": "30%",
+        "centerLabel": "1000개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 신 울트라맨 79ver. 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 약 1/79.9 · 초당첨 약 500개"
+      },
+      "initialConnector": "울트라 배틀 모드(1회전)",
+      "initialAriaLabel": "배틀 모드 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 33%",
+          "title": "배틀 승리",
+          "description": "",
+          "route": "→ 제튼 ATTACK",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 67%",
+          "title": "배틀 패배",
+          "description": "",
+          "route": "→ 통상시",
+          "tone": "return"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "RUSH",
+        "title": "제튼 ATTACK",
+        "detail": "1회전 승부 · 약 1/1.3 · 계속률 약 80%"
+      },
+      "rushConnector": "우타 중 대당첨",
+      "rushAriaLabel": "우타 중 대당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 30%",
+          "title": "약 1,000개",
+          "description": "10R",
+          "route": "↻ ATTACK",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 70%",
+          "title": "약 300개",
+          "description": "3R",
+          "route": "↻ ATTACK",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "1회전에서 당첨이 없으면 통상시로 돌아간다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "약 1/79.9의 대당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "배틀 1회전",
+        "description": "약 33%로 제튼 ATTACK에 돌입합니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "1회전 연속",
+        "description": "계속률 약 80%의 1회전 승부가 이어집니다."
+      }
+    ],
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 한국어 번역본",
+      "linkLabel": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/5076",
+      "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
+    }
+  }
+}

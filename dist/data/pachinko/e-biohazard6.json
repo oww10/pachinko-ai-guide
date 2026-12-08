@@ -1,0 +1,296 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-biohazard6",
+  "officialNameJa": "e バイオハザード6",
+  "nameKo": "e 바이오하자드 6",
+  "aliases": [
+    "バイオハザード6",
+    "バイオ6",
+    "바이오하자드",
+    "HAZARD RUSH",
+    "スペック変異"
+  ],
+  "modelCode": "eバイオハザード6APN",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "七匠",
+  "brand": "七匠",
+  "releaseDate": "2026-05-11",
+  "probabilities": {
+    "base": "約1/159",
+    "symbolHit": "約1/159",
+    "charge": null,
+    "highState": null,
+    "rushHit": "約1/97"
+  },
+  "rush": {
+    "nameJa": "HAZARD RUSH EXPLOSION",
+    "type": "ST(ラッキートリガー)",
+    "entryRatePercent": 27,
+    "totalEntryRatePercent": 27,
+    "continuationRatePercent": 80,
+    "spins": 140,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "통상시에 3가지 스펙 중 선택: 노멀(약 1/159, 돌입 약 27%) · 엘리트(약 1/299, 약 50%) · 프로페셔널(1/???, 약 99%)",
+      "RUSH는 ST 140회전(약 77%)과 V스톡(약 13%)을 합해 계속률 약 80%",
+      "RUSH 중 출옥은 약 300~7,500개"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約200個＋ST140",
+        "payoutBalls": 200,
+        "ratePercent": 27,
+        "destination": "HAZARD RUSH EXPLOSION",
+        "confidence": "secondary",
+        "notes": [
+          "ノーマルモード"
+        ]
+      },
+      {
+        "label": "約200個＋通常",
+        "payoutBalls": 200,
+        "ratePercent": 73,
+        "destination": "通常時(時短なし)",
+        "confidence": "secondary",
+        "notes": [
+          "ノーマルモード"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "平均約2400個(約300〜7500個)",
+        "payoutBalls": 2400,
+        "ratePercent": 100,
+        "destination": "HAZARD RUSH EXPLOSION",
+        "confidence": "secondary",
+        "notes": [
+          "当該変動と保留4個の合計の組み合わせ"
+        ]
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "엘리트 모드(약 1/299) 초당첨",
+        "items": [
+          {
+            "label": "約200個＋ST140",
+            "payoutBalls": 200,
+            "ratePercent": 50,
+            "destination": "HAZARD RUSH EXPLOSION",
+            "confidence": "secondary",
+            "notes": []
+          },
+          {
+            "label": "約200個＋通常",
+            "payoutBalls": 200,
+            "ratePercent": 50,
+            "destination": "通常時",
+            "confidence": "secondary",
+            "notes": []
+          }
+        ]
+      },
+      {
+        "title": "프로페셔널 모드(1/???) 초당첨",
+        "items": [
+          {
+            "label": "約200個＋ST140",
+            "payoutBalls": 200,
+            "ratePercent": 99,
+            "destination": "HAZARD RUSH EXPLOSION",
+            "confidence": "secondary",
+            "notes": [
+              "比率は約表記"
+            ]
+          },
+          {
+            "label": "約200個＋通常",
+            "payoutBalls": 200,
+            "ratePercent": 1,
+            "destination": "通常時",
+            "confidence": "secondary",
+            "notes": [
+              "RUSH突入約99%の残り"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 17.0,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5003",
+    "checkedAt": "2026-12-08"
+  },
+  "gameFlow": [
+    "통상시에 3가지 스펙 중 선택: 노멀(약 1/159, 돌입 약 27%) · 엘리트(약 1/299, 약 50%) · 프로페셔널(1/???, 약 99%)",
+    "RUSH는 ST 140회전(약 77%)과 V스톡(약 13%)을 합해 계속률 약 80%",
+    "RUSH 중 출옥은 약 300~7,500개"
+  ],
+  "notes": [
+    "제조사 공식 사이트의 게임 플로우(3스펙 전환, ST 140회, 계속률 약 80%, 최대 7,500개)와 p-town 값이 일치했다. 게임 플로우 이미지는 제조사 공식 자료를 번역했다.",
+    "p-town 기본 스펙: 통상 약 1/159·약 1/299·약 1/??? · 우타 중 실질 약 1/97 · 상품구 1&5&10&15 · 대당첨 출옥 약 200~7,500개(지불·실질 획득) · 전동 서포트 0·140회. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 17.0회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준이다. 초당첨 1회당 기대 출옥은 2,362개(p-town 산출, 컴플리트 기능 미고려).",
+    "카드의 확률·돌입률·초당첨 배분은 노멀 모드 기준이다. 램 클리어 직후에는 대당첨 후 1회전을 돌려야 스펙을 바꿀 수 있다.",
+    "엘리트·프로페셔널 모드에는 챠지(RECOVERY, 200개)가 있으나 p-town에 확률 기재가 없어 넣지 않았다.",
+    "기기 사진은 P-WORLD 기종 DB(ID 10475)에서 가져왔다. 한국어명 `e 바이오하자드 6`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "七匠 공식 제품 페이지·자료",
+      "url": "https://www.e-biohazard6.jp/",
+      "type": "official",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5003",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5003/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10475",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-08",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/bio6/machine.png",
+      "alt": "七匠 e バイオハザード6 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10475"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상시부터 HAZARD RUSH까지",
+        "url": "./assets/images/official/bio6/flow-ko.png",
+        "alt": "e 바이오하자드 6 공식 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://www.e-biohazard6.jp/"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/159~",
+        "label": "선택 스펙별 확률"
+      },
+      {
+        "value": "99%",
+        "label": "프로 모드 돌입(약)"
+      },
+      {
+        "value": "80%",
+        "label": "RUSH 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초기 당첨 배분(노멀)",
+        "source": "initial",
+        "centerValue": "27%",
+        "centerLabel": "RUSH 돌입"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 바이오하자드 6 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시(스펙 선택)",
+        "detail": "노멀 약 1/159 · 엘리트 약 1/299 · 프로페셔널 1/???"
+      },
+      "initialConnector": "초당첨 후 RUSH 돌입률",
+      "initialAriaLabel": "선택 스펙별 돌입률 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 27%",
+          "title": "노멀",
+          "description": "약 1/159",
+          "route": "→ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 50%",
+          "title": "엘리트",
+          "description": "약 1/299",
+          "route": "→ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 99%",
+          "title": "프로페셔널",
+          "description": "1/???",
+          "route": "→ RUSH",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "돌입하지 않으면 통상시로",
+      "rush": {
+        "eyebrow": "LT RUSH",
+        "title": "HAZARD RUSH EXPLOSION",
+        "detail": "ST 140회전 · 실질 약 1/97 · 계속률 약 80%"
+      },
+      "rushConnector": "RUSH 중 대당첨",
+      "rushAriaLabel": "RUSH 중 대당첨 결과 1가지",
+      "rushOutcomes": [
+        {
+          "rate": "100%",
+          "title": "평균 약 2,400개",
+          "description": "약 300~7,500개",
+          "route": "↻ RUSH",
+          "tone": "premium"
+        }
+      ],
+      "loopNote": "V스톡을 얻으면 ST가 끝나도 이어진다. 당첨·V스톡이 없으면 통상시로 돌아간다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "스펙 고르기",
+        "description": "우타 게이트 통과로 3가지 스펙 중 하나를 고릅니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "RUSH 판정",
+        "description": "약 200개를 받고 선택한 스펙의 비율로 RUSH에 들어갑니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "ST 140회",
+        "description": "당첨 출옥은 약 300~7,500개로 폭이 큽니다."
+      }
+    ],
+    "gallery": {
+      "sourceUrl": "https://www.e-biohazard6.jp/"
+    }
+  }
+}

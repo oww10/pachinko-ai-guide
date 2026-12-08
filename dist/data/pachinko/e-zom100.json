@@ -1,0 +1,388 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-zom100",
+  "officialNameJa": "e ゾン100～ゾンビになるまでにしたい100のこと～",
+  "nameKo": "e 좀100 ~좀비가 되기 전에 하고 싶은 100가지~",
+  "aliases": [
+    "ゾン100",
+    "좀100",
+    "좀비 100",
+    "ハンドレッドドリーム",
+    "ゾンデミックパーティー"
+  ],
+  "modelCode": "eゾン100MA",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "サンセイR&D",
+  "brand": "サンセイR&D",
+  "releaseDate": "2026-08-17",
+  "probabilities": {
+    "base": "約1/199.5",
+    "symbolHit": "約1/199.5",
+    "charge": null,
+    "highState": null,
+    "rushHit": "約1/146.6"
+  },
+  "rush": {
+    "nameJa": "ゾンデミックパーティー",
+    "type": "ST",
+    "entryRatePercent": 25,
+    "totalEntryRatePercent": 25,
+    "continuationRatePercent": 50,
+    "spins": 100,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "통상시 첫 당첨은 약 25%로 RUSH, 나머지는 해피니스 타임(30회) → 포춘 찬스(30회)로 이어지며 돌입률이 오른다",
+      "좀데믹 파티는 ST 100회전, 계속률 약 50%, 당첨의 약 70%로 LT",
+      "헌드레드 드림(LT)은 전락 방식, 계속률 약 75%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約300個＋RUSH",
+        "payoutBalls": 300,
+        "ratePercent": 25,
+        "destination": "ゾンデミックパーティー",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      },
+      {
+        "label": "約300個＋ハピネスタイム",
+        "payoutBalls": 300,
+        "ratePercent": 75,
+        "destination": "ハピネスタイム(30回)",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約3000個＋LT",
+        "payoutBalls": 3000,
+        "ratePercent": 70,
+        "destination": "ハンドレッドドリーム",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      },
+      {
+        "label": "約1500個＋RUSH",
+        "payoutBalls": 1500,
+        "ratePercent": 30,
+        "destination": "ゾンデミックパーティー",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "해피니스 타임 중 당첨",
+        "items": [
+          {
+            "label": "約300個＋RUSH",
+            "payoutBalls": 300,
+            "ratePercent": 50,
+            "destination": "ゾンデミックパーティー",
+            "confidence": "secondary",
+            "notes": []
+          },
+          {
+            "label": "約300個＋フォーチュンチャンス",
+            "payoutBalls": 300,
+            "ratePercent": 50,
+            "destination": "フォーチュンチャンス(30回)",
+            "confidence": "secondary",
+            "notes": []
+          }
+        ]
+      },
+      {
+        "title": "포춘 찬스 중 당첨",
+        "items": [
+          {
+            "label": "約1800個＋RUSH",
+            "payoutBalls": 1800,
+            "ratePercent": 50,
+            "destination": "ゾンデミックパーティー",
+            "confidence": "secondary",
+            "notes": []
+          },
+          {
+            "label": "約3300個＋LT",
+            "payoutBalls": 3300,
+            "ratePercent": 50,
+            "destination": "ハンドレッドドリーム",
+            "confidence": "secondary",
+            "notes": []
+          }
+        ]
+      },
+      {
+        "title": "헌드레드 드림 첫 당첨",
+        "items": [
+          {
+            "label": "約6000個",
+            "payoutBalls": 6000,
+            "ratePercent": 51,
+            "destination": "ハンドレッドドリーム",
+            "confidence": "secondary",
+            "notes": []
+          },
+          {
+            "label": "約3000個",
+            "payoutBalls": 3000,
+            "ratePercent": 49,
+            "destination": "ハンドレッドドリーム",
+            "confidence": "secondary",
+            "notes": []
+          }
+        ]
+      },
+      {
+        "title": "헌드레드 드림 전체 배분",
+        "items": [
+          {
+            "label": "約6000個",
+            "payoutBalls": 6000,
+            "ratePercent": 28.3,
+            "destination": "ハンドレッドドリーム",
+            "confidence": "secondary",
+            "notes": []
+          },
+          {
+            "label": "約3000個",
+            "payoutBalls": 3000,
+            "ratePercent": 27.2,
+            "destination": "ハンドレッドドリーム",
+            "confidence": "secondary",
+            "notes": []
+          },
+          {
+            "label": "約1500個",
+            "payoutBalls": 1500,
+            "ratePercent": 44.5,
+            "destination": "ハンドレッドドリーム",
+            "confidence": "secondary",
+            "notes": []
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 30.4,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5060",
+    "checkedAt": "2026-12-08"
+  },
+  "gameFlow": [
+    "통상시 첫 당첨은 약 25%로 RUSH, 나머지는 해피니스 타임(30회) → 포춘 찬스(30회)로 이어지며 돌입률이 오른다",
+    "좀데믹 파티는 ST 100회전, 계속률 약 50%, 당첨의 약 70%로 LT",
+    "헌드레드 드림(LT)은 전락 방식, 계속률 약 75%"
+  ],
+  "notes": [
+    "제조사 공식 자료(PDF)의 스펙표·배분과 p-town 값이 일치했다. 게임 플로우 이미지는 제조사 공식 자료를 번역했다.",
+    "p-town 기본 스펙: 약 1/199.5(통상) · 약 1/146.6(ST 중 실질) · 약 1/34(LT 중) · 전락 약 1/99 · 상품구 1&3&4&5&15 · 대당첨 출옥 약 300~6,000개(지불·실질 획득). p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 30.4회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준이다. 초당첨 1회당 기대 출옥은 1,643개(p-town 산출, 컴플리트 기능 미고려).",
+    "카드의 RUSH 돌입 25%는 통상 상태의 첫 당첨 기준이다. 해피니스 타임 약 50%, 포춘 찬스는 RUSH 또는 LT가 약 100%다.",
+    "기기 사진은 P-WORLD 기종 DB(ID 10522)에서 가져왔다. 한국어명 `e 좀100 ~좀비가 되기 전에 하고 싶은 100가지~`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "サンセイR&D 공식 제품 페이지·자료",
+      "url": "https://www.sansei-rd.com/products23/e_z100/index.html",
+      "type": "official",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5060",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5060/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10522",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-08",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/zom100/machine.png",
+      "alt": "サンセイR&D e ゾン100～ゾンビになるまでにしたい100のこと～ 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10522"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상시부터 헌드레드 드림까지",
+        "url": "./assets/images/official/zom100/flow-ko.png",
+        "alt": "e 좀100 ~좀비가 되기 전에 하고 싶은 100가지~ 공식 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://www.sansei-rd.com/products23/e_z100/index.html"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/199.5",
+        "label": "통상시 대당첨(약)"
+      },
+      {
+        "value": "25%",
+        "label": "첫 당첨 RUSH(약)"
+      },
+      {
+        "value": "75%",
+        "label": "LT 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초기 당첨 배분",
+        "source": "initial",
+        "centerValue": "25%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "RUSH 중 배분",
+        "source": "rush",
+        "centerValue": "70%",
+        "centerLabel": "LT 발동"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 좀100 ~좀비가 되기 전에 하고 싶은 100가지~ 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 약 1/199.5"
+      },
+      "initialConnector": "첫 당첨",
+      "initialAriaLabel": "첫 당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 25%",
+          "title": "약 300개 + RUSH",
+          "description": "",
+          "route": "→ 좀데믹 파티",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 75%",
+          "title": "약 300개",
+          "description": "해피니스 타임 30회 → 포춘 찬스 30회",
+          "route": "→ 당첨 시 승격",
+          "tone": "return"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "RUSH",
+        "title": "좀데믹 파티",
+        "detail": "ST 100회전 · 실질 약 1/146.6 · 계속률 약 50%"
+      },
+      "rushConnector": "RUSH 중 대당첨",
+      "rushAriaLabel": "좀데믹 파티 중 대당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 70%",
+          "title": "약 3,000개 + LT",
+          "description": "10R×2회",
+          "route": "→ 헌드레드 드림",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 30%",
+          "title": "약 1,500개",
+          "description": "RUSH 계속",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        }
+      ],
+      "secondaryConnector": "LT 발동",
+      "secondaryRush": {
+        "eyebrow": "LUCKY TRIGGER",
+        "title": "헌드레드 드림",
+        "detail": "전락 방식 · 당첨 약 1/34 / 전락 약 1/99 · 계속률 약 75%"
+      },
+      "secondaryRushConnector": "LT 중 대당첨(전체)",
+      "secondaryAriaLabel": "헌드레드 드림 중 대당첨 결과 3가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "약 28.3%",
+          "title": "약 6,000개",
+          "description": "10R×4회",
+          "route": "↻ LT",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 27.2%",
+          "title": "약 3,000개",
+          "description": "10R×2회",
+          "route": "↻ LT",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 44.5%",
+          "title": "약 1,500개",
+          "description": "10R",
+          "route": "↻ LT",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "30회전의 두 구간에서 당첨이 없으면 통상시로 돌아간다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "약 1/199.5의 대당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "구간 이동",
+        "description": "RUSH가 아니어도 30회전 안에 다시 당첨되면 돌입 비율이 올라갑니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "LT 노리기",
+        "description": "RUSH 당첨의 약 70%가 헌드레드 드림으로 이어집니다."
+      }
+    ],
+    "gallery": {
+      "sourceUrl": "https://www.sansei-rd.com/products23/e_z100/index.html"
+    }
+  }
+}
