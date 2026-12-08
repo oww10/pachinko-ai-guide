@@ -1,0 +1,318 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "p-daiku-gensan-idaten2-light",
+  "officialNameJa": "P大工の源さん超韋駄天2 極源LighT",
+  "nameKo": "P 대공의 겐 씨 초위타천2 극원 LighT",
+  "aliases": [
+    "大工の源さん",
+    "源さん 超韋駄天2",
+    "겐 씨",
+    "위타천",
+    "超源RUSH",
+    "極源RUSH"
+  ],
+  "modelCode": "P大工の源さん超韋駄天2HLB",
+  "machineType": "pachinko",
+  "format": "P",
+  "maker": "三洋物産",
+  "brand": "SANYO",
+  "releaseDate": "2024-04-08",
+  "probabilities": {
+    "base": "1/129.7",
+    "symbolHit": "1/129.7",
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/2.44"
+  },
+  "rush": {
+    "nameJa": "超源RUSH",
+    "type": "時短(ラッキートリガー)",
+    "entryRatePercent": 56,
+    "totalEntryRatePercent": 56,
+    "continuationRatePercent": 88,
+    "spins": 3,
+    "remainingHolds": 1,
+    "timeShortSpins": 3,
+    "gates": [
+      "초당첨의 56%로 초원 RUSH 돌입",
+      "초원 RUSH는 시간단축 3회+잔여 보류 1개(파이널 저지), 계속 기대치 약 88%",
+      "RUSH 중 9R의 일부로 극원 RUSH(시간단축 6회), 계속 기대치 약 96%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約240個＋超源RUSH",
+        "payoutBalls": 240,
+        "ratePercent": 56,
+        "destination": "超源RUSH",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約240個＋通常",
+        "payoutBalls": 240,
+        "ratePercent": 44,
+        "destination": "通常時(時短なし)",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約720個＋極源RUSH(時短127回)",
+        "payoutBalls": 720,
+        "ratePercent": 2,
+        "destination": "極源RUSH",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約720個＋超源RUSH",
+        "payoutBalls": 720,
+        "ratePercent": 18,
+        "destination": "超源RUSH",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約240個＋超源RUSH",
+        "payoutBalls": 240,
+        "ratePercent": 80,
+        "destination": "超源RUSH",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "극원 RUSH 중 배분",
+        "items": [
+          {
+            "label": "約720個＋時短6回",
+            "payoutBalls": 720,
+            "ratePercent": 20,
+            "destination": "極源RUSH",
+            "confidence": "secondary",
+            "notes": []
+          },
+          {
+            "label": "約240個＋時短6回",
+            "payoutBalls": 240,
+            "ratePercent": 80,
+            "destination": "極源RUSH",
+            "confidence": "secondary",
+            "notes": []
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 17.8,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4532",
+    "checkedAt": "2026-12-08"
+  },
+  "gameFlow": [
+    "초당첨의 56%로 초원 RUSH 돌입",
+    "초원 RUSH는 시간단축 3회+잔여 보류 1개(파이널 저지), 계속 기대치 약 88%",
+    "RUSH 중 9R의 일부로 극원 RUSH(시간단축 6회), 계속 기대치 약 96%"
+  ],
+  "notes": [
+    "제조사 공식 가이드북(PDF)의 확률·돌입률·계속 기대치·대당첨 배분과 p-town 값이 일치했다. 게임 플로우 이미지는 제조사 공식 자료를 번역했다.",
+    "p-town 기본 스펙: 1/129.7(통상) · 1/2.44(우타 중 실질) · 상품구 1&1&1&2&5&8 · 대당첨 출옥 약 240 또는 720개(지불) · 전동 서포트 0·3·6·127회. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 17.8회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준이다. 초당첨 1회당 기대 출옥은 1,823개(p-town 산출, 컴플리트 기능 미고려).",
+    "극원 RUSH 계속 기대치 약 96%는 잔여 보류를 포함하지 않는 값이다. 첫 극원 RUSH 돌입 때는 시간단축 127회다.",
+    "기기 사진은 P-WORLD 기종 DB(ID 9999)에서 가져왔다. 한국어명 `P 대공의 겐 씨 초위타천2 극원 LighT`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "三洋物産 공식 제품 페이지·자료",
+      "url": "https://www.sanyobussan.co.jp/products/pk_daikunogensan_idaten2_light/",
+      "type": "official",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/4532",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4532/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/9999",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-08",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/gensan-idaten2-light/machine.png",
+      "alt": "三洋物産 P大工の源さん超韋駄天2 極源LighT 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/9999"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상시부터 극원 RUSH까지",
+        "url": "./assets/images/official/gensan-idaten2-light/flow-ko.png",
+        "alt": "P 대공의 겐 씨 초위타천2 극원 LighT 공식 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://www.sanyobussan.co.jp/products/pk_daikunogensan_idaten2_light/"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/129.7",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "56%",
+        "label": "RUSH 돌입"
+      },
+      {
+        "value": "96%",
+        "label": "극원 RUSH(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초기 당첨 배분",
+        "source": "initial",
+        "centerValue": "56%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "초원 RUSH 중 배분",
+        "source": "rush",
+        "centerValue": "80%",
+        "centerLabel": "240개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "P 대공의 겐 씨 초위타천2 극원 LighT 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/129.7"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "56%",
+          "title": "약 240개 + 초원 RUSH",
+          "description": "7 정렬 또는 챌린지 성공",
+          "route": "→ 초원 RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "44%",
+          "title": "약 240개",
+          "description": "시간단축 없음",
+          "route": "→ 통상시",
+          "tone": "return"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "RUSH",
+        "title": "초원 RUSH",
+        "detail": "시간단축 3회+보류 1개 · 실질 1/2.44 · 계속 약 88%"
+      },
+      "rushConnector": "초원 RUSH 중 대당첨",
+      "rushAriaLabel": "초원 RUSH 중 대당첨 결과 3가지",
+      "rushOutcomes": [
+        {
+          "rate": "2%",
+          "title": "약 720개 + 극원",
+          "description": "첫 극원은 시간단축 127회",
+          "route": "→ 극원 RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "18%",
+          "title": "약 720개",
+          "description": "초원 RUSH 계속",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "80%",
+          "title": "약 240개",
+          "description": "초원 RUSH 계속",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        }
+      ],
+      "secondaryConnector": "럭키 트리거",
+      "secondaryRush": {
+        "eyebrow": "LUCKY TRIGGER",
+        "title": "극원 RUSH",
+        "detail": "시간단축 6회 · 계속 기대치 약 96%"
+      },
+      "secondaryRushConnector": "극원 RUSH 중 대당첨",
+      "secondaryAriaLabel": "극원 RUSH 중 대당첨 결과 2가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "20%",
+          "title": "약 720개",
+          "description": "9R",
+          "route": "↻ 극원",
+          "tone": "premium"
+        },
+        {
+          "rate": "80%",
+          "title": "약 240개",
+          "description": "3R",
+          "route": "↻ 극원",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "시간단축에서 당첨이 없으면 파이널 저지(잔여 보류 1개)로 되돌림을 노린다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "1/129.7의 대당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "56%로 RUSH",
+        "description": "당첨 후 초원 RUSH에 들어가면 시간단축 3회가 시작됩니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "극원 RUSH 노리기",
+        "description": "9R 당첨의 일부로 계속 기대치 약 96%의 극원 RUSH에 올라갑니다."
+      }
+    ],
+    "gallery": {
+      "sourceUrl": "https://www.sanyobussan.co.jp/products/pk_daikunogensan_idaten2_light/"
+    }
+  }
+}

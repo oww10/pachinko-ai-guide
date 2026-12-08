@@ -1,0 +1,315 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-nakamori-akina-for-fans",
+  "officialNameJa": "e 中森明菜・歌姫伝説～FORFANS～",
+  "nameKo": "e 나카모리 아키나 가희전설 ~FOR FANS~",
+  "aliases": [
+    "中森明菜",
+    "歌姫伝説",
+    "나카모리 아키나",
+    "가희전설"
+  ],
+  "modelCode": "e中森明菜・歌姫伝説～FORFANS～MHJN",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "D-light",
+  "brand": "D-light",
+  "releaseDate": "2026-10-05",
+  "probabilities": {
+    "base": "1/319.7",
+    "symbolHit": "1/319.7",
+    "charge": null,
+    "highState": "1/85.6",
+    "rushHit": "1/85.6"
+  },
+  "rush": {
+    "nameJa": "ST100回",
+    "type": "ST",
+    "entryRatePercent": 100,
+    "totalEntryRatePercent": 100,
+    "continuationRatePercent": 70,
+    "spins": 100,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "모든 대당첨 후 ST 100회전에 돌입",
+      "ST 계속률 약 70%(잔여 보류 4개 포함)",
+      "ST 중 4R·7R·10R을 모두 얻으면 ST 100회+시간단축 100회, 계속률 약 78%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約1500個＋ST100",
+        "payoutBalls": 1500,
+        "ratePercent": 24,
+        "destination": "ST",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約700個＋ST100",
+        "payoutBalls": 700,
+        "ratePercent": 26,
+        "destination": "ST",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約400個＋ST100",
+        "payoutBalls": 400,
+        "ratePercent": 50,
+        "destination": "ST",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約1500個",
+        "payoutBalls": 1500,
+        "ratePercent": 34,
+        "destination": "ST/時短",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約700個",
+        "payoutBalls": 700,
+        "ratePercent": 33,
+        "destination": "ST/時短",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約400個",
+        "payoutBalls": 400,
+        "ratePercent": 33,
+        "destination": "ST/時短",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 29.9,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5085",
+    "checkedAt": "2026-12-08"
+  },
+  "gameFlow": [
+    "모든 대당첨 후 ST 100회전에 돌입",
+    "ST 계속률 약 70%(잔여 보류 4개 포함)",
+    "ST 중 4R·7R·10R을 모두 얻으면 ST 100회+시간단축 100회, 계속률 약 78%"
+  ],
+  "notes": [
+    "제조사 공식 기종 설명 자료(PDF)의 스펙표·배분과 p-town 값이 일치했다. 게임 플로우 이미지는 제조사 공식 자료를 번역했다.",
+    "p-town 기본 스펙: 1/319.7(저확률) · 1/85.6(고확률) · 상품구 2&1&3&10&15 · 대당첨 출옥 약 400·700·1,500개(지불) · 전동 서포트 100회. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 29.9회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준이다. 초당첨 1회당 기대 출옥은 2,676개(p-town 산출, 컴플리트 기능 미고려).",
+    "ST 중 스탬프는 잔여 보류 소화까지 가면 초기화된다.",
+    "기기 사진은 P-WORLD 기종 DB(ID 10541)에서 가져왔다. 한국어명 `e 나카모리 아키나 가희전설 ~FOR FANS~`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "D-light 공식 제품 페이지·자료",
+      "url": "https://daiichi777.jp/product/detail/240/akina6",
+      "type": "official",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5085",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5085/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10541",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-08",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/akina-forfans/machine.png",
+      "alt": "D-light e 中森明菜・歌姫伝説～FORFANS～ 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10541"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상시부터 ST+시간단축까지",
+        "url": "./assets/images/official/akina-forfans/flow-ko.png",
+        "alt": "e 나카모리 아키나 가희전설 ~FOR FANS~ 공식 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://daiichi777.jp/product/detail/240/akina6"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/319.7",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "100%",
+        "label": "ST 돌입"
+      },
+      {
+        "value": "78%",
+        "label": "ST+시단 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초기 당첨 배분",
+        "source": "initial",
+        "centerValue": "24%",
+        "centerLabel": "1500개"
+      },
+      {
+        "title": "우타 중 배분",
+        "source": "rush",
+        "centerValue": "34%",
+        "centerLabel": "1500개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 나카모리 아키나 가희전설 ~FOR FANS~ 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/319.7 · 보류 8개"
+      },
+      "initialConnector": "초당첨(모두 ST)",
+      "initialAriaLabel": "초당첨 결과 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "24%",
+          "title": "약 1,500개",
+          "description": "10R",
+          "route": "→ ST",
+          "tone": "premium"
+        },
+        {
+          "rate": "26%",
+          "title": "약 700개",
+          "description": "7R",
+          "route": "→ ST",
+          "tone": "rush"
+        },
+        {
+          "rate": "50%",
+          "title": "약 400개",
+          "description": "4R",
+          "route": "→ ST",
+          "tone": "rush"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "ST",
+        "title": "ST 100회전",
+        "detail": "고확률 1/85.6 · 계속률 약 70%"
+      },
+      "rushConnector": "ST 중 대당첨",
+      "rushAriaLabel": "ST 중 대당첨 결과 3가지",
+      "rushOutcomes": [
+        {
+          "rate": "34%",
+          "title": "약 1,500개",
+          "description": "10R",
+          "route": "↻ ST",
+          "tone": "premium"
+        },
+        {
+          "rate": "33%",
+          "title": "약 700개",
+          "description": "7R",
+          "route": "↻ ST",
+          "tone": "rush"
+        },
+        {
+          "rate": "33%",
+          "title": "약 400개",
+          "description": "4R",
+          "route": "↻ ST",
+          "tone": "rush"
+        }
+      ],
+      "secondaryConnector": "전 라운드 종류 획득",
+      "secondaryRush": {
+        "eyebrow": "ENCORE",
+        "title": "ST 100회 + 시간단축 100회",
+        "detail": "계속률 약 78% · 당첨하면 반복"
+      },
+      "secondaryRushConnector": "ST+시간단축 중 대당첨",
+      "secondaryAriaLabel": "ST+시간단축 중 대당첨 결과 3가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "34%",
+          "title": "약 1,500개",
+          "description": "10R",
+          "route": "↻ 반복",
+          "tone": "premium"
+        },
+        {
+          "rate": "33%",
+          "title": "약 700개",
+          "description": "7R",
+          "route": "↻ 반복",
+          "tone": "rush"
+        },
+        {
+          "rate": "33%",
+          "title": "약 400개",
+          "description": "4R",
+          "route": "↻ 반복",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "당첨 없이 구간이 끝나면 통상시로 돌아간다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "1/319.7의 대당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "100% ST",
+        "description": "어떤 당첨이든 ST 100회전이 시작됩니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "스탬프 모으기",
+        "description": "세 종류의 라운드를 모두 얻으면 시간단축 100회가 더해집니다."
+      }
+    ],
+    "gallery": {
+      "sourceUrl": "https://daiichi777.jp/product/detail/240/akina6"
+    }
+  }
+}

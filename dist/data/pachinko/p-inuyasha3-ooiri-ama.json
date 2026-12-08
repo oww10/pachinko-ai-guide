@@ -1,0 +1,300 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "p-inuyasha3-ooiri-ama",
+  "officialNameJa": "P 犬夜叉3.0 大入り 甘SPEC",
+  "nameKo": "P 이누야샤 3.0 오오이리 아마 SPEC",
+  "aliases": [
+    "犬夜叉",
+    "犬夜叉3.0 甘",
+    "이누야샤",
+    "ブッた斬りRUSH",
+    "甘デジ"
+  ],
+  "modelCode": "P犬夜叉FH-NF",
+  "machineType": "pachinko",
+  "format": "P",
+  "maker": "D-light",
+  "brand": "D-light",
+  "releaseDate": "2026-05-25",
+  "probabilities": {
+    "base": "約1/129.8~1/119.8",
+    "symbolHit": "約1/129.8~1/119.8",
+    "charge": null,
+    "highState": null,
+    "rushHit": "約1/8.4"
+  },
+  "rush": {
+    "nameJa": "ブッた斬りRUSH",
+    "type": "時短(6回転)",
+    "entryRatePercent": 24,
+    "totalEntryRatePercent": 24,
+    "continuationRatePercent": 72,
+    "spins": 6,
+    "remainingHolds": 4,
+    "timeShortSpins": 6,
+    "gates": [
+      "5단계 설정(1·2·4·5·6), 설정에 따라 확률과 우타 돌입률이 다르다",
+      "초당첨의 50.5~53.0%가 우타(RUSH 직행 또는 배틀 챌린지), 챌린지 돌파 기대도 약 47%",
+      "붓타기리 RUSH는 시간단축 6회+잔여 보류 4개, 총 계속률 약 72%"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約1000個＋RUSH",
+        "payoutBalls": 1000,
+        "ratePercent": 1,
+        "destination": "ブッた斬りRUSH",
+        "confidence": "secondary",
+        "notes": [
+          "設定1"
+        ]
+      },
+      {
+        "label": "約200個＋バトルチャレンジ",
+        "payoutBalls": 200,
+        "ratePercent": 49.5,
+        "destination": "バトルチャレンジ(時短1回)",
+        "confidence": "secondary",
+        "notes": [
+          "設定1"
+        ]
+      },
+      {
+        "label": "約200個＋通常",
+        "payoutBalls": 200,
+        "ratePercent": 49.5,
+        "destination": "通常時(時短なし)",
+        "confidence": "secondary",
+        "notes": [
+          "設定1"
+        ]
+      }
+    ],
+    "rush": [
+      {
+        "label": "約2000個＋α",
+        "payoutBalls": 2000,
+        "ratePercent": 70,
+        "destination": "ブッた斬りRUSH",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約200個",
+        "payoutBalls": 200,
+        "ratePercent": 30,
+        "destination": "ブッた斬りRUSH",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "잔여 보류(라스트 배틀) 중 배분",
+        "items": [
+          {
+            "label": "約1000個＋α",
+            "payoutBalls": 1000,
+            "ratePercent": 70,
+            "destination": "ブッた斬りRUSH",
+            "confidence": "secondary",
+            "notes": []
+          },
+          {
+            "label": "約200個",
+            "payoutBalls": 200,
+            "ratePercent": 30,
+            "destination": "ブッた斬りRUSH",
+            "confidence": "secondary",
+            "notes": []
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 29.7,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준 · 설정1",
+    "sourceUrl": "https://p-town.dmm.com/machines/5014",
+    "checkedAt": "2026-12-08"
+  },
+  "gameFlow": [
+    "5단계 설정(1·2·4·5·6), 설정에 따라 확률과 우타 돌입률이 다르다",
+    "초당첨의 50.5~53.0%가 우타(RUSH 직행 또는 배틀 챌린지), 챌린지 돌파 기대도 약 47%",
+    "붓타기리 RUSH는 시간단축 6회+잔여 보류 4개, 총 계속률 약 72%"
+  ],
+  "notes": [
+    "제조사 공식 자료(PDF)의 설정별 확률·돌입률·계속률과 p-town 값이 일치했다. 게임 플로우 이미지는 제조사 공식 자료를 번역했다.",
+    "p-town 기본 스펙: 설정1 1/129.8 · 2 1/127.3 · 4 1/124.8 · 5 1/122.5 · 6 1/119.8, 우타 중 실질 약 1/8.4 · 대당첨 출옥 약 200·1,000·2,000개+α(지불). p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 29.7회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 없음, 통상 2,000회전(10시간) 기준이다.",
+    "초당첨 배분은 설정1 값이다. 보더도 설정1 29.7회전이며 설정6은 26.3회전이다.",
+    "카드의 RUSH 돌입 24%는 설정1의 직행 1%와 챌린지 49.5%×돌파 약 47%에서 계산한 값이다(기재값 아님).",
+    "기기 사진은 P-WORLD 기종 DB(ID 10482)에서 가져왔다. 한국어명 `P 이누야샤 3.0 오오이리 아마 SPEC`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "D-light 공식 제품 페이지·자료",
+      "url": "https://daiichi777.jp/product/detail/237/inuyasha3-ama",
+      "type": "official",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5014",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5014/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10482",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-08",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/inuyasha3-ama/machine.png",
+      "alt": "D-light P 犬夜叉3.0 大入り 甘SPEC 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10482"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상시부터 붓타기리 RUSH까지",
+        "url": "./assets/images/official/inuyasha3-ama/flow-ko.png",
+        "alt": "P 이누야샤 3.0 오오이리 아마 SPEC 공식 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://daiichi777.jp/product/detail/237/inuyasha3-ama"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/129.8",
+        "label": "설정1 대당첨(약)"
+      },
+      {
+        "value": "50.5%",
+        "label": "우타 돌입(설정1)"
+      },
+      {
+        "value": "72%",
+        "label": "RUSH 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초기 당첨 배분(설정1)",
+        "source": "initial",
+        "centerValue": "49.5%",
+        "centerLabel": "챌린지"
+      },
+      {
+        "title": "RUSH 중 배분",
+        "source": "rush",
+        "centerValue": "70%",
+        "centerLabel": "2000개+α"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "P 이누야샤 3.0 오오이리 아마 SPEC 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 약 1/129.8~1/119.8"
+      },
+      "initialConnector": "초당첨(설정1)",
+      "initialAriaLabel": "초당첨 결과 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "49.5%",
+          "title": "약 200개 + 챌린지",
+          "description": "시간단축 1회+보류 4개\n돌파 약 47%",
+          "route": "→ 배틀 챌린지",
+          "tone": "rush"
+        },
+        {
+          "rate": "1%",
+          "title": "약 1,000개",
+          "description": "RUSH 직격",
+          "route": "→ RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "49.5%",
+          "title": "약 200개",
+          "description": "시간단축 없음",
+          "route": "→ 통상시",
+          "tone": "return"
+        }
+      ],
+      "mergeLabel": "챌린지 돌파 시 우타 구간으로",
+      "rush": {
+        "eyebrow": "RUSH",
+        "title": "붓타기리 RUSH",
+        "detail": "시간단축 6회+보류 4개 · 실질 약 1/8.4 · 계속률 약 72%"
+      },
+      "rushConnector": "전반 6회 중 대당첨",
+      "rushAriaLabel": "붓타기리 RUSH 중 대당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "70%",
+          "title": "약 2,000개+α",
+          "description": "10R×2회",
+          "route": "↻ RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "30%",
+          "title": "약 200개",
+          "description": "2R",
+          "route": "↻ RUSH",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "잔여 보류 4개(라스트 배틀)의 당첨은 70%가 약 1,000개+α, 30%가 약 200개다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "설정에 따라 약 1/129.8~1/119.8의 대당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "배틀 챌린지",
+        "description": "짝수 당첨 후 챌린지에서 이기면 RUSH에 들어갑니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "2,000개+α",
+        "description": "RUSH 전반 당첨의 70%가 약 2,000개 이상입니다."
+      }
+    ],
+    "gallery": {
+      "sourceUrl": "https://daiichi777.jp/product/detail/237/inuyasha3-ama"
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-yuuki-yuna-7500",
+  "officialNameJa": "e 結城友奈は勇者である～極限7500～",
+  "nameKo": "e 유우키 유우나는 용사다 ~극한 7500~",
+  "aliases": [
+    "結城友奈は勇者である",
+    "ゆゆゆ",
+    "유유유",
+    "유우나",
+    "大満開RUSH",
+    "勇者RUSH"
+  ],
+  "modelCode": "e結城友奈は勇者であるMP",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "サンセイR&D",
+  "brand": "サンセイR&D",
+  "releaseDate": "2026-07-06",
+  "probabilities": {
+    "base": "約1/349",
+    "symbolHit": "約1/349",
+    "charge": null,
+    "highState": null,
+    "rushHit": "約1/96.3"
+  },
+  "rush": {
+    "nameJa": "真・勇者RUSH",
+    "type": "ST(ラッキートリガー)",
+    "entryRatePercent": 51.5,
+    "totalEntryRatePercent": 51.5,
+    "continuationRatePercent": 70,
+    "spins": 115,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "초당첨은 모두 1,500개, 51.5%로 진·용자 RUSH 돌입(LT 발동)",
+      "진·용자 RUSH는 ST 115회전, 계속률 약 70%",
+      "숫자 정렬 당첨은 BONUS 저지(1,500개 또는 7,500개) 후 대만개 RUSH(ST 135회전, 약 76%)"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約1500個＋ST115",
+        "payoutBalls": 1500,
+        "ratePercent": 51.5,
+        "destination": "真・勇者RUSH",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約1500個＋通常",
+        "payoutBalls": 1500,
+        "ratePercent": 48.5,
+        "destination": "通常時(時短なし)",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約7500個",
+        "payoutBalls": 7500,
+        "ratePercent": 25,
+        "destination": "大満開RUSH",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      },
+      {
+        "label": "約1500個",
+        "payoutBalls": 1500,
+        "ratePercent": 75,
+        "destination": "大満開RUSH",
+        "confidence": "secondary",
+        "notes": [
+          "比率は約表記"
+        ]
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "진·용자 RUSH 중 당첨",
+        "items": [
+          {
+            "label": "BONUSジャッジ＋ST135",
+            "payoutBalls": 0,
+            "ratePercent": 75,
+            "destination": "大満開RUSH",
+            "confidence": "secondary",
+            "notes": [
+              "出玉はBONUSジャッジの表"
+            ]
+          },
+          {
+            "label": "STリセット",
+            "payoutBalls": 0,
+            "ratePercent": 25,
+            "destination": "真・勇者RUSH",
+            "confidence": "secondary",
+            "notes": []
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 17.2,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/5040",
+    "checkedAt": "2026-12-08"
+  },
+  "gameFlow": [
+    "초당첨은 모두 1,500개, 51.5%로 진·용자 RUSH 돌입(LT 발동)",
+    "진·용자 RUSH는 ST 115회전, 계속률 약 70%",
+    "숫자 정렬 당첨은 BONUS 저지(1,500개 또는 7,500개) 후 대만개 RUSH(ST 135회전, 약 76%)"
+  ],
+  "notes": [
+    "제조사 공식 자료(PDF)의 스펙표·배분과 p-town 값이 일치했다. 게임 플로우 이미지는 제조사 공식 자료를 번역했다.",
+    "p-town 기본 스펙: 약 1/349(통상) · 1/96.3(RUSH 중 실질) · 상품구 1&1&1&5&1&15 · 대당첨 출옥 약 1,500 또는 7,500개(지불·실질 획득) · 전동 서포트 0·115·135회. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 17.2회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준이다. 초당첨 1회당 기대 출옥은 5,097개(p-town 산출, 컴플리트 기능 미고려).",
+    "7,500개는 10R×5회다. 대만개 RUSH 중 당첨은 모두 BONUS 저지를 거친다.",
+    "기기 사진은 P-WORLD 기종 DB(ID 10502)에서 가져왔다. 한국어명 `e 유우키 유우나는 용사다 ~극한 7500~`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "サンセイR&D 공식 제품 페이지·자료",
+      "url": "https://www.sansei-rd.com/products23/e_yyy/index.html",
+      "type": "official",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/5040",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/5040/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10502",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-08",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/yuyuyu-7500/machine.png",
+      "alt": "サンセイR&D e 結城友奈は勇者である～極限7500～ 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10502"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상시부터 대만개 RUSH까지",
+        "url": "./assets/images/official/yuyuyu-7500/flow-ko.png",
+        "alt": "e 유우키 유우나는 용사다 ~극한 7500~ 공식 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://www.sansei-rd.com/products23/e_yyy/index.html"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/349",
+        "label": "통상시 대당첨(약)"
+      },
+      {
+        "value": "51.5%",
+        "label": "RUSH 돌입"
+      },
+      {
+        "value": "76%",
+        "label": "대만개 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초기 당첨 배분",
+        "source": "initial",
+        "centerValue": "51.5%",
+        "centerLabel": "RUSH 돌입"
+      },
+      {
+        "title": "BONUS 저지 출옥",
+        "source": "rush",
+        "centerValue": "25%",
+        "centerLabel": "7500개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 유우키 유우나는 용사다 ~극한 7500~ 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 약 1/349"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 2가지",
+      "initialOutcomes": [
+        {
+          "rate": "51.5%",
+          "title": "약 1,500개 + RUSH",
+          "description": "용자 챌린지 성공",
+          "route": "→ 진·용자 RUSH",
+          "tone": "rush"
+        },
+        {
+          "rate": "48.5%",
+          "title": "약 1,500개",
+          "description": "챌린지 실패",
+          "route": "→ 통상시",
+          "tone": "return"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "LT RUSH",
+        "title": "진·용자 RUSH",
+        "detail": "ST 115회전 · 실질 약 1/96.3 · 계속률 약 70%"
+      },
+      "rushConnector": "RUSH 중 대당첨",
+      "rushAriaLabel": "진·용자 RUSH 중 대당첨 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 75%",
+          "title": "BONUS 저지",
+          "description": "1,500개 또는 7,500개",
+          "route": "→ 대만개 RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 25%",
+          "title": "ST 리셋",
+          "description": "115회전 다시",
+          "route": "↻ RUSH",
+          "tone": "reset"
+        }
+      ],
+      "secondaryConnector": "BONUS 저지 후",
+      "secondaryRush": {
+        "eyebrow": "UPPER RUSH",
+        "title": "대만개 RUSH",
+        "detail": "ST 135회전 · 계속률 약 76%"
+      },
+      "secondaryRushConnector": "대만개 중 BONUS 저지",
+      "secondaryAriaLabel": "대만개 RUSH 중 출옥 2가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "약 25%",
+          "title": "약 7,500개",
+          "description": "10R×5회",
+          "route": "↻ 대만개",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 75%",
+          "title": "약 1,500개",
+          "description": "10R",
+          "route": "↻ 대만개",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "ST 안에 당첨이 없으면 통상시로 돌아간다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "약 1/349의 대당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "51.5%로 RUSH",
+        "description": "초당첨 출옥은 모두 약 1,500개입니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "대만개 RUSH",
+        "description": "BONUS 저지의 약 25%가 약 7,500개입니다."
+      }
+    ],
+    "gallery": {
+      "sourceUrl": "https://www.sansei-rd.com/products23/e_yyy/index.html"
+    }
+  }
+}
