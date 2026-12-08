@@ -1,9 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "e-hissatsu-shigotonin-6", "file": "e-hissatsu-shigotonin-6.json", "releaseDate": "2026-07-06" },
+    { "id": "e-madoka-magica-3", "file": "e-madoka-magica-3.json", "releaseDate": "2026-03-02" },
+    { "id": "p-azurlane-ijigen-trigger-79", "file": "p-azurlane-ijigen-trigger-79.json", "releaseDate": "2025-09-08" },
+    { "id": "e-sao-senko-no-kiseki", "file": "e-sao-senko-no-kiseki.json", "releaseDate": "2024-12-16" },
     { "id": "e-enen2-99", "file": "e-enen2-99.json", "releaseDate": "2026-09-07" },
     { "id": "e-bluelock-light", "file": "e-bluelock-light.json", "releaseDate": "2026-07-06" },
     { "id": "e-dead-mount-death-play", "file": "e-dead-mount-death-play.json", "releaseDate": "2026-06-08" },
