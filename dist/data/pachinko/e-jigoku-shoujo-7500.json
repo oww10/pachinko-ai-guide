@@ -389,5 +389,85 @@
         "description": "4회전 동안 당첨(약 1/6)을 노립니다. 대당첨의 약 50%는 약 3,000개와 함께 극지옥 BONUS에 재돌입하고, 나머지 약 50%는 약 1,500개를 얻고 지옥 챌린지가 다시 시작됩니다."
       }
     ]
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시 · 극(極) 커스텀",
+        "items": [
+          {
+            "name": "키쿠리 챌린지 고지",
+            "nameJa": "きくりチャレンジ告知",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "S입구 입상 시 롤링",
+            "nameJa": "S入球時ローリング",
+            "effect": "OFF · 미치루 · 유즈키 · 아이"
+          },
+          {
+            "name": "미니 캐릭터 커스텀",
+            "nameJa": "ミニキャラカスタム",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "아이 램프 고지 증가",
+            "nameJa": "あいランプ告知アップ",
+            "effect": "OFF・ON"
+          }
+        ]
+      }
+    ],
+    "note": "RUSH 중 커스텀은 확인한 자료에 따로 나와 있지 않습니다.",
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-jigoku-shoujo-7500.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 510
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4920"
+    },
+    "stats": [
+      {
+        "caption": "S입구 입상 시 롤링",
+        "columns": [
+          "설정",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "키쿠리",
+            "SP 리치 발전 확정급"
+          ],
+          [
+            "미치루",
+            "약 33%"
+          ],
+          [
+            "유즈키",
+            "약 50%"
+          ],
+          [
+            "아이",
+            "약 99%"
+          ]
+        ]
+      }
+    ],
+    "statsSource": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4920"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/4920"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

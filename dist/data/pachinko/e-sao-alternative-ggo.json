@@ -388,5 +388,155 @@
         "description": "LT 중 대당첨은 3,600개 30%, 2,100개 20%, 1,500개 25%, 900개 10%, 600개 10%, 300개 5%입니다. SJ RUSH 기대값은 약 12,300개입니다."
       }
     ]
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시 · 모드",
+        "items": [
+          {
+            "name": "노멀",
+            "nameJa": "ノーマル",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "선알림",
+            "nameJa": "先バレ",
+            "effect": "입상 시 선알림이 나오면 대찬스"
+          },
+          {
+            "name": "프리미엄",
+            "nameJa": "プレミア",
+            "effect": "프리미엄 연출의 출현율 상승"
+          },
+          {
+            "name": "선읽기 찬스",
+            "nameJa": "先読みチャンス",
+            "effect": "선읽기 예고의 신뢰도 상승"
+          },
+          {
+            "name": "메리하리 (강약 조절)",
+            "nameJa": "メリハリ",
+            "effect": "연출 밸런스가 간결해짐"
+          }
+        ]
+      },
+      {
+        "state": "RUSH 중",
+        "items": [
+          {
+            "name": "낙하 진동",
+            "nameJa": "落ちブル",
+            "effect": "버튼 진동과 낙하 진동의 출현율 상승"
+          },
+          {
+            "name": "선알림",
+            "nameJa": "先バレ",
+            "effect": "입상 시 선알림이 나오면 당첨 확정급"
+          },
+          {
+            "name": "버튼 선알림",
+            "nameJa": "ボタン先バレ",
+            "effect": "버튼을 눌러 효과음+램프 발광이 나오면 보류 안에서 당첨 확정급"
+          },
+          {
+            "name": "머즐 플래시",
+            "nameJa": "マズルフラッシュ",
+            "effect": "액정 아래 머즐 플래시 램프로 신뢰도 암시"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-sao-alternative-ggo.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 555
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5021"
+    },
+    "stats": [
+      {
+        "caption": "[통상시] 선알림 커스텀 — 선알림 연출",
+        "columns": [
+          "패턴",
+          "출현율",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "발광 · 적",
+            "약 1/135",
+            "약 40%"
+          ]
+        ]
+      },
+      {
+        "caption": "[SJ RUSH] 선알림 커스텀 — 선알림 연출",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "발광 · 적",
+            "당첨 확정급"
+          ]
+        ]
+      },
+      {
+        "caption": "[SJ RUSH] 낙하 진동 커스텀",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "전체",
+            "3600 BONUS 확정급"
+          ]
+        ]
+      },
+      {
+        "caption": "[SJ RUSH] 머즐 플래시 커스텀",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "전체",
+            "51.8%"
+          ],
+          [
+            "플래시 · 백",
+            "44.8%"
+          ],
+          [
+            "플래시 · 적",
+            "84.9%"
+          ],
+          [
+            "플래시 · 무지개",
+            "당첨 확정급"
+          ]
+        ]
+      }
+    ],
+    "statsSource": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5021"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/5021"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

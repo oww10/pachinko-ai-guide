@@ -315,5 +315,138 @@
         "description": "전반 5회(약 1/8)에 당첨되면 약 3,000개 또는 6,000개가 각각 50%, 후반 70회(약 1/129)는 약 1,500개입니다. 당첨되면 ST 75회가 다시 시작됩니다."
       }
     ]
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시",
+        "items": [
+          {
+            "name": "어디서나 손 구조물 99%",
+            "nameJa": "どこでも手ギミック99%",
+            "effect": "손 구조물이 떨어지면 당첨 확정급 [OFF · ON · RUSH 확정급!?]"
+          },
+          {
+            "name": "선(先)롤링 모드",
+            "nameJa": "先ローリングモード",
+            "effect": "입상 시 버튼이 롤링하면 찬스 [OFF · 자색 · 적색]"
+          },
+          {
+            "name": "선읽기 연출 기대도 증가",
+            "nameJa": "先読み演出期待度アップ",
+            "effect": "선읽기 예고의 신뢰도 상승 [기본 · 찬스 · 없음]"
+          },
+          {
+            "name": "입상 시 손 구조물 커스텀",
+            "nameJa": "入賞時手ギミックカスタマイズ",
+            "effect": "입상 시 손 구조물 낙하의 출현율 상승 [OFF · ON · RUSH 확정급!?]"
+          },
+          {
+            "name": "입상 시 머리카락 와사",
+            "nameJa": "入賞時髪ワッサー",
+            "effect": "입상 시 머리카락 예고가 나오면 대찬스. 손 낙하 예고 출현율 상승 [OFF · ON] ※Legend mode 한정"
+          },
+          {
+            "name": "프리미엄 연출 출현 증가",
+            "nameJa": "プレミアム演出出現アップ",
+            "effect": "프리미엄 연출의 출현율 크게 상승 [OFF · ON]"
+          },
+          {
+            "name": "럭키 에어 출현 증가",
+            "nameJa": "ラッキーエアー出現アップ",
+            "effect": "럭키 에어의 출현율 크게 상승 [OFF · ON]"
+          },
+          {
+            "name": "연출 모드 선택",
+            "nameJa": "演出モード選択",
+            "effect": "모드를 선택. 노멀은 두 모드가 모두 출현 [노멀 · Legend · Quest]"
+          },
+          {
+            "name": "[Legend mode 전용] 사다코 엿보기",
+            "nameJa": "［Legend mode専用］貞チラ",
+            "effect": "사다코 눈 연출의 출현율 크게 상승. 나오면 당첨 확정급 [OFF · ON]"
+          },
+          {
+            "name": "[Legend mode 전용] 고양이 커스텀",
+            "nameJa": "［Legend mode専用］猫カスタマイズ",
+            "effect": "고양이가 움직이면 찬스. 장난감을 잡으면 손 낙하 예고 확정급 [OFF · ON]"
+          },
+          {
+            "name": "[Quest mode 전용] 선(先)숨결(에어) 커스텀",
+            "nameJa": "［Quest mode専用］先吐息（エアー）カスタマイズ",
+            "effect": "입상 시 럭키 에어 출현율 크게 상승 [OFF · ON]"
+          },
+          {
+            "name": "[Quest mode 전용] 신뢰도 공개 커스텀",
+            "nameJa": "［Quest mode専用］信頼度バレカスタマイズ",
+            "effect": "변동의 신뢰도를 S-워치에 표시 [OFF · ON]"
+          }
+        ]
+      },
+      {
+        "state": "최공영역(最恐領域) 중",
+        "items": [
+          {
+            "name": "하단 패널 소등 증가",
+            "nameJa": "下パネル消灯アップ",
+            "effect": "하단 패널이 꺼지면 당첨 확정급 [OFF · ON]"
+          },
+          {
+            "name": "선(先)롤링 모드",
+            "nameJa": "先ローリングモード",
+            "effect": "입상 시 버튼이 롤링하면 당첨 확정급 [OFF · ON]"
+          },
+          {
+            "name": "선읽기 연출 기대도 증가",
+            "nameJa": "先読み演出期待度アップ",
+            "effect": "선읽기 예고의 신뢰도 상승 [기본 · 찬스 · 없음]"
+          },
+          {
+            "name": "프리미엄 연출 출현 증가",
+            "nameJa": "プレミアム演出出現アップ",
+            "effect": "프리미엄 연출의 출현율 크게 상승 [OFF · ON]"
+          },
+          {
+            "name": "럭키 에어 출현 증가",
+            "nameJa": "ラッキーエアー出現アップ",
+            "effect": "럭키 에어의 출현율 크게 상승 [OFF · ON]"
+          },
+          {
+            "name": "돌발 고지 커스텀",
+            "nameJa": "突発告知カスタマイズ",
+            "effect": "돌발 고지의 출현율 크게 상승 [OFF · ON]"
+          },
+          {
+            "name": "[신(新) 미치즈레 전용] 신뢰도 공개 커스텀",
+            "nameJa": "［新みちづれ専用］信頼度バレカスタマイズ",
+            "effect": "변동의 신뢰도를 S-워치에 표시 [OFF · ON]"
+          },
+          {
+            "name": "[사다코 각성 BURST 전용] 6000 암전 출현 증가",
+            "nameJa": "［貞子覚醒BURST専用］6000ブラックアウト出現アップ",
+            "effect": "암전되면 6000 BONUS 확정급. 노이즈가 나오면 암전 찬스 [OFF · ON]"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-ring-saikyo-ryoiki.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 384
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4994"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/4994"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

@@ -314,5 +314,79 @@
     "gallery": {
       "sourceUrl": "https://www.sanyobussan.co.jp/products/pk_daikunogensan_idaten2_light/"
     }
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "게임 커스텀",
+        "items": [
+          {
+            "name": "노멀 모드",
+            "nameJa": "ノーマルモード",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "선읽기 찬스 모드",
+            "nameJa": "先読みチャンスモード",
+            "effect": "선읽기 예고가 나오면 찬스 & 스텔스 플래시의 당첨 점유율이 매우 높아짐"
+          },
+          {
+            "name": "최애 캐릭터 독점 모드",
+            "nameJa": "推しキャラ独占モード",
+            "effect": "고른 캐릭터의 스테이지에 거의 고정"
+          }
+        ]
+      }
+    ],
+    "how": "대기 중 버튼으로 메뉴를 엽니다. 변동 중에도 십자 버튼 가운데로 바꿀 수 있습니다.",
+    "note": "확인한 자료는 통상시와 RUSH 중을 나누지 않고 안내합니다.",
+    "images": [
+      {
+        "url": "./assets/images/media/custom/p-daiku-gensan-idaten2-light.webp",
+        "caption": "게임 커스텀 설정 화면",
+        "width": 640,
+        "height": 515
+      },
+      {
+        "url": "./assets/images/media/custom/p-daiku-gensan-idaten2-light-2.webp",
+        "caption": "최애 캐릭터 스테이지 선택 화면",
+        "width": 640,
+        "height": 515
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4532"
+    },
+    "stats": [
+      {
+        "caption": "스텔스 플래시",
+        "columns": [
+          "패턴",
+          "출현율",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "입상 시",
+            "약 1/80",
+            "약 60%",
+            "약 95%"
+          ]
+        ]
+      }
+    ],
+    "statsSource": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4532"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/4532"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

@@ -106,6 +106,31 @@ export function validateMachineData(root) {
         }
       }
       walkAssets(machine.visualGuide, `${label}.visualGuide`);
+      const custom = machine.customization;
+      walkAssets(custom?.images, `${label}.customization.images`);
+      if (custom?.stats !== undefined) {
+        const tables = Array.isArray(custom.stats) && custom.stats.every((table) => table?.caption
+          && Array.isArray(table.columns) && Array.isArray(table.rows) && table.rows.length > 0
+          && table.rows.every((row) => Array.isArray(row) && row.length === table.columns.length));
+        if (!tables || !(custom.statsSource?.title && custom.statsSource?.url)) {
+          errors.push(`${label}.customization.stats: caption·columns·rows(열 수 일치)와 statsSource 필요`);
+        }
+      }
+      if (custom?.images?.length && !(custom.imageCredit?.title && custom.imageCredit?.url)) {
+        errors.push(`${label}.customization: images를 쓰면 imageCredit(title·url) 필요`);
+      }
+      if (custom !== undefined) {
+        const filled = (value) => typeof value === 'string' && value.trim() !== '';
+        const valid = Array.isArray(custom.groups) && custom.groups.length > 0
+          && custom.groups.every((group) => filled(group?.state) && Array.isArray(group.items) && group.items.length > 0
+            && group.items.every((item) => filled(item?.name)))
+          && Array.isArray(custom.sources) && custom.sources.length > 0
+          && custom.sources.every((source) => filled(source?.title) && filled(source?.url))
+          && filled(custom.checkedAt);
+        if (!valid) errors.push(`${label}.customization: groups(state·items·name)·sources·checkedAt 필요`);
+      } else if (machineType === 'pachinko') {
+        warnings.push(`${label}: 연출 커스텀(customization) 없음`);
+      }
       for (const field of ['keyStats', 'steps']) {
         const length = machine.visualGuide?.[field]?.length;
         if (length !== undefined && length !== 3) warnings.push(`${label}: ${field} ${length}개 (권장 3개)`);

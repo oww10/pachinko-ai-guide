@@ -311,5 +311,174 @@
     "gallery": {
       "sourceUrl": "https://daiichi777.jp/product/detail/240/akina6"
     }
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시",
+        "items": [
+          {
+            "name": "노멀",
+            "nameJa": "ノーマル",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "선읽기 찬스",
+            "nameJa": "先読みチャンス",
+            "effect": "선읽기 예고의 신뢰도 상승 [없음 · 기대도 중 · 기대도 고]"
+          },
+          {
+            "name": "노래 선알림",
+            "nameJa": "歌バレ",
+            "effect": "입상 시 노래 선알림이 나오면 찬스 [기대도 저 · 중 · 고]"
+          },
+          {
+            "name": "심플",
+            "nameJa": "シンプル",
+            "effect": "예고 출현율은 낮아지고 신뢰도는 상승"
+          }
+        ]
+      },
+      {
+        "state": "통상시 · 특정 예고",
+        "items": [
+          {
+            "name": "링 진동 예고 출현율 UP",
+            "nameJa": "リンブル予告 出現率UP",
+            "effect": "링 진동의 출현율·신뢰도 상승"
+          },
+          {
+            "name": "프리미엄 예고 출현율 UP",
+            "nameJa": "プレミア予告 出現率UP",
+            "effect": "프리미엄 연출의 출현율 상승"
+          },
+          {
+            "name": "추천 예고 출현율 UP",
+            "nameJa": "おすすめ予告 出現率UP",
+            "effect": "고른 추천 예고의 출현율 상승 [입상 시 치비나 떼 · D-플래시 · 둘 다]"
+          },
+          {
+            "name": "서프라이즈 무음 예고 켜기",
+            "nameJa": "サプライズミュート予告 出現",
+            "effect": "무음 예고가 발생하게 됨"
+          }
+        ]
+      },
+      {
+        "state": "우타 중 (RUSH 등)",
+        "items": [
+          {
+            "name": "노멀",
+            "nameJa": "ノーマル",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "선읽기 찬스",
+            "nameJa": "先読みチャンス",
+            "effect": "선읽기 예고의 신뢰도 상승 [없음 · 기대도 찬스]"
+          },
+          {
+            "name": "노래 선알림",
+            "nameJa": "歌バレ",
+            "effect": "입상 시 노래 선알림이 나오면 찬스"
+          },
+          {
+            "name": "심플",
+            "nameJa": "シンプル",
+            "effect": "예고 출현율은 낮아지고 신뢰도는 상승"
+          }
+        ]
+      },
+      {
+        "state": "우타 중 (RUSH 등) · 특정 예고",
+        "items": [
+          {
+            "name": "프리미엄 예고 출현율 UP",
+            "nameJa": "プレミア予告 出現率UP",
+            "effect": "프리미엄 연출의 출현율 상승"
+          },
+          {
+            "name": "서프라이즈 무음 예고 켜기",
+            "nameJa": "サプライズミュート予告 出現",
+            "effect": "무음 예고가 발생하게 됨"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-nakamori-akina-for-fans.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 458
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5085"
+    },
+    "stats": [
+      {
+        "caption": "[통상시] 노래 선알림",
+        "columns": [
+          "패턴",
+          "출현율",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "기대도 낮음",
+            "높음",
+            "20.5%"
+          ],
+          [
+            "기대도 중",
+            "중",
+            "46.4%"
+          ],
+          [
+            "기대도 높음",
+            "낮음",
+            "99.0%"
+          ]
+        ]
+      },
+      {
+        "caption": "[통상시] 버튼 진동",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "［노멀 모드］ 커스텀 · OFF",
+            "87.4%"
+          ],
+          [
+            "［노멀 모드］ 커스텀 · ON",
+            "98.3%"
+          ],
+          [
+            "［심플 모드］ 커스텀 · OFF",
+            "97.4%"
+          ],
+          [
+            "［심플 모드］ 커스텀 · ON",
+            "99.4%"
+          ]
+        ]
+      }
+    ],
+    "statsSource": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5085"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/5085"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

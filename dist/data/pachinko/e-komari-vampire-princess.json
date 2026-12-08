@@ -345,5 +345,98 @@
         "description": "약 1/99를 노립니다. 대당첨의 절반은 약 1,500개, 절반은 평균 약 4,300개의 고홍의 휼 BONUS입니다."
       }
     ]
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시",
+        "items": [
+          {
+            "name": "CZ 선(先)고지 모드",
+            "nameJa": "CZ先告知モード",
+            "effect": "입상 시 고지가 나오면 찬스. 캐릭터에 따라 기대도·특징이 다름"
+          },
+          {
+            "name": "CZ 돌입 빌 몰래 고지 모드",
+            "nameJa": "CZ突入ひそヴィル告知モード",
+            "effect": "빌 구조물이 움직이면 CZ 돌입 확정급"
+          },
+          {
+            "name": "카운트다운 모드",
+            "nameJa": "カウントダウンモード",
+            "effect": "타이머 작동 시 특정 연출이 나오면 CZ 돌입 기대도 크게 상승"
+          },
+          {
+            "name": "SP 중 찬스업 기대도 UP 모드",
+            "nameJa": "SP中チャンスアップ期待度UPモード",
+            "effect": "SP 리치 중 찬스업이 나오면 CZ 돌입 기대도 크게 상승"
+          },
+          {
+            "name": "CZ 돌입 무비 고지",
+            "nameJa": "CZ突入時ムービー告知カスタマイズ",
+            "effect": "CZ 돌입 시 당첨 확정급 무비의 출현율 크게 상승"
+          }
+        ]
+      },
+      {
+        "state": "열핵해방 CZ 중",
+        "items": [
+          {
+            "name": "CZ 중 모드 선택",
+            "nameJa": "烈核解放CZ中モード選択",
+            "effect": "모드에 따라 CZ 중 연출이 바뀜"
+          },
+          {
+            "name": "선(先)롤링 모드",
+            "nameJa": "先ローリングモード",
+            "effect": "입상 시 버튼이 롤링하면 찬스. 캐릭터에 따라 신뢰도·특징이 다름"
+          },
+          {
+            "name": "선읽기 연출 기대도 증가",
+            "nameJa": "先読み演出期待度アップ",
+            "effect": "선읽기 예고의 신뢰도 상승"
+          },
+          {
+            "name": "카운트다운 모드 [기본]",
+            "nameJa": "カウントダウンモード［デフォルトモード］",
+            "effect": "타이머 작동 시 음소거+소등이 나오면 신뢰도 크게 상승"
+          }
+        ]
+      },
+      {
+        "state": "超孤紅の恤 RUSH·BONUS 중",
+        "items": [
+          {
+            "name": "선읽기 계열 선택",
+            "nameJa": "先読み系カスタマイズ",
+            "effect": "선읽기 연출 선택 시 선읽기 예고 신뢰도 상승. 그 외를 고르면 해당 연출이 추가"
+          },
+          {
+            "name": "超孤紅の恤 BONUS 중 선택",
+            "nameJa": "超孤紅の恤BONUS",
+            "effect": "빌 고지 또는 럭키 에어를 고르면 출현율 상승. 보류 암시는 화면 오른쪽 보류로 출옥을 암시"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-komari-vampire-princess.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 512
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5006"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/5006"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

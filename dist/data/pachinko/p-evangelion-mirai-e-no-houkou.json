@@ -252,5 +252,51 @@
         "description": "고확률 시 대당첨 약 1/99.4, 특도 2는 ALL 1500개(10R 확변)입니다. ST 계속률은 약 81%이며 유타임은 탑재되어 있지 않습니다."
       }
     ]
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시 · 모드",
+        "items": [
+          {
+            "name": "노멀 모드",
+            "nameJa": "ノーマルモード",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "심플 모드",
+            "nameJa": "シンプルモード",
+            "effect": "전조 연출이 거의 나오지 않고 다른 예고의 출현율도 낮아짐"
+          }
+        ]
+      },
+      {
+        "state": "연출 커스텀",
+        "items": [
+          {
+            "name": "복음 에어",
+            "nameJa": "福音エアー",
+            "effect": "출현율 상승"
+          },
+          {
+            "name": "임팩트 플래시",
+            "nameJa": "インパクトフラッシュ",
+            "effect": "출현율 상승"
+          }
+        ]
+      }
+    ],
+    "note": "확인된 항목만 실었습니다. 우타(ST) 중 커스텀은 확인하지 못했습니다.",
+    "sources": [
+      {
+        "title": "ナナプレス 解析情報",
+        "url": "https://nana-press.com/kaiseki/machine/252/"
+      },
+      {
+        "title": "ナナプレス 福音エアー/インパクトフラッシュ",
+        "url": "https://nana-press.com/kaiseki/machine/252/7206/"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

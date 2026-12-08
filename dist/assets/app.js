@@ -521,6 +521,52 @@ function analysisSections(machine) {
   `;
 }
 
+function customizationSection(machine) {
+  const custom = machine.customization;
+  if (!custom?.groups?.length) return "";
+  const body = `
+    ${custom.how ? `<p class="analysis-intro">${escapeHtml(custom.how)}</p>` : ""}
+    ${custom.images?.length ? `
+      <div class="custom-photos">
+        ${custom.images.map((image) => `
+          <figure>
+            <a href="${escapeHtml(image.url)}" target="_blank" rel="noreferrer noopener">
+              <img src="${escapeHtml(image.url)}" alt="${escapeHtml(`${machine.nameKo} ${image.caption}`)}" width="${Number(image.width)}" height="${Number(image.height)}" loading="lazy" decoding="async">
+            </a>
+            <figcaption>${escapeHtml(image.caption)}</figcaption>
+          </figure>
+        `).join("")}
+      </div>
+      <p class="analysis-sources">사진 출처: <a href="${escapeHtml(custom.imageCredit.url)}" target="_blank" rel="noreferrer noopener">${escapeHtml(custom.imageCredit.title)} ↗</a></p>
+    ` : ""}
+    ${custom.groups.map((group) => `
+      <div class="analysis-table-block">
+        <h4>${escapeHtml(group.state)}</h4>
+        <table class="custom-table">
+          <thead><tr><th>커스텀</th><th>효과·선택지</th></tr></thead>
+          <tbody>${group.items.map((item) => `
+            <tr>
+              <td><b>${escapeHtml(item.name)}</b>${item.nameJa ? `<small lang="ja">${escapeHtml(item.nameJa)}</small>` : ""}</td>
+              <td>${analysisCell(item.effect)}</td>
+            </tr>
+          `).join("")}</tbody>
+        </table>
+      </div>
+    `).join("")}
+    ${custom.stats?.length ? `
+      <div class="custom-stats">
+        <h4>커스텀 연출이 나왔을 때의 수치</h4>
+        <p class="analysis-note">신뢰도: 그 연출이 나왔을 때 당첨될 확률 · 당첨 점유율: 전체 당첨 중 그 연출이 함께 나오는 비율 · 출현율: 연출이 나오는 빈도</p>
+        ${custom.stats.map(analysisTable).join("")}
+        <p class="analysis-sources">수치 출처: <a href="${escapeHtml(custom.statsSource.url)}" target="_blank" rel="noreferrer noopener">${escapeHtml(custom.statsSource.title)} ↗</a> (비공식 매체 수치)</p>
+      </div>
+    ` : ""}
+    ${custom.note ? `<p class="analysis-note">${escapeHtml(custom.note)}</p>` : ""}
+    <p class="analysis-sources">출처: ${custom.sources.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noreferrer noopener">${escapeHtml(source.title)} ↗</a>`).join(" · ")} · ${escapeHtml(custom.checkedAt)} 확인</p>
+  `;
+  return foldSection("연출 커스텀", body, { className: "fold-custom" });
+}
+
 function payoutRows(items) {
   return items.map((item) => `
     <tr>
@@ -742,6 +788,7 @@ function renderDetail(machine) {
       ${slotSettingsTable(machine)}
       ${foldSection("게임 플로우 한눈에 보기", visualGameFlow(machine), { className: "fold-visual" })}
       ${foldSection("플레이 흐름", `<ol class="flow-list">${machine.gameFlow.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ol>`)}
+      ${customizationSection(machine)}
       ${hamariSection(machine)}
       ${analysisSections(machine)}
       ${isSlot ? "" : payoutTable("초기 당첨 배분", machine.payouts.initial)}

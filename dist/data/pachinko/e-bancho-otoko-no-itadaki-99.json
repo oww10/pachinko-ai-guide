@@ -281,5 +281,145 @@
       "sourceUrl": "https://www.daitogiken.com/contents/product/pachinko/bancho-oi/newspec.html",
       "note": "게임 플로우는 p-town 이미지(제조사 공식 아님), 스펙표는 제조사 공식 이미지입니다. 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다."
     }
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시 · 모드",
+        "items": [
+          {
+            "name": "노멀",
+            "nameJa": "ノーマル",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "선알림",
+            "nameJa": "先バレ",
+            "effect": "보류 입상 시 버튼 램프로 신뢰도 암시"
+          },
+          {
+            "name": "프리미엄",
+            "nameJa": "プレミア",
+            "effect": "프리미엄 연출의 출현율 상승"
+          },
+          {
+            "name": "선읽기 찬스",
+            "nameJa": "先読みチャンス",
+            "effect": "선읽기 예고의 신뢰도 상승"
+          },
+          {
+            "name": "메리하리 (강약 조절)",
+            "nameJa": "メリハリ",
+            "effect": "연출 출현율이 낮아짐 (심플)"
+          }
+        ]
+      },
+      {
+        "state": "頂RUSH 중 · 모드",
+        "items": [
+          {
+            "name": "노멀",
+            "nameJa": "ノーマル",
+            "effect": "대결이 발생하면 당첨"
+          },
+          {
+            "name": "도안 고지",
+            "nameJa": "図柄告知",
+            "effect": "도안이 맞춰지면 당첨"
+          },
+          {
+            "name": "카오루 고지",
+            "nameJa": "薫告知",
+            "effect": "캐릭터가 빛나면 당첨"
+          },
+          {
+            "name": "선알림",
+            "nameJa": "先バレ",
+            "effect": "선알림이 발생하면 당첨"
+          },
+          {
+            "name": "디바이스",
+            "nameJa": "デバイス",
+            "effect": "디바이스가 작동하면 당첨. 낙하 진동 출현율 상승"
+          },
+          {
+            "name": "차회 예고",
+            "nameJa": "次回予告",
+            "effect": "차회 예고 출현율 상승"
+          }
+        ]
+      },
+      {
+        "state": "頂RUSH 중 · 漢気 커스텀 설정 시",
+        "items": [
+          {
+            "name": "노멀",
+            "nameJa": "ノーマル",
+            "effect": "2100개 당첨 획득 시 프리미엄 연출 출현율 상승"
+          },
+          {
+            "name": "도안 고지",
+            "nameJa": "図柄告知",
+            "effect": "예고가 발생한 도안 당첨은 2100개 획득"
+          },
+          {
+            "name": "카오루 고지",
+            "nameJa": "薫告知",
+            "effect": "캐릭터 램프가 조작되며 캐릭터가 빛나면 2100개 당첨 획득"
+          },
+          {
+            "name": "선알림",
+            "nameJa": "先バレ",
+            "effect": "선알림은 무지개색만 발생. 선알림이 나오면 2100개 당첨 획득"
+          },
+          {
+            "name": "디바이스",
+            "nameJa": "デバイス",
+            "effect": "디바이스 작동은 낙하 진동만 발생. 작동하면 2100개 당첨 획득"
+          }
+        ]
+      }
+    ],
+    "how": "통상시와 RUSH 중 모드는 따로 설정합니다. RUSH 중에는 각 모드에 漢気 커스텀을 겹칠 수 있습니다.",
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-bancho-otoko-no-itadaki-99.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 508
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5062"
+    },
+    "stats": [
+      {
+        "caption": "선알림 모드 — 선알림 예고",
+        "columns": [
+          "패턴",
+          "출현율",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "통상시 · 전체",
+            "약 1/73",
+            "약 66%"
+          ]
+        ]
+      }
+    ],
+    "statsSource": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5062"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/5062"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

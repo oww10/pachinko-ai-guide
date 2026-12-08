@@ -58,6 +58,7 @@
 | `distributionCharts` | `source`는 `payouts`에 실제로 있는 배열 키여야 한다. 표시용 키는 `initial`·`rush`·`climax`·`modeB`·`ultimateDrive`. 공통 JS를 고치지 않으면 `extraTables`는 표로만 표시되고 원그래프로 만들 수 없다(원그래프 2~3개까지) |
 | `payouts` | `initial` = 초기 당첨(헤소), `rush` = 전동 튤립·RUSH 중. 이동 조건별 표는 `extraTables`. 합계는 각 표 100% |
 | `translatedImages` | 1장 6번 순서로 확보한다. 게임 플로우를 첫 장에 두고, 장면 화면은 1장 + 4장 구성이 깔끔하다 |
+| `customization` | **파칭코 필수.** 통상시·RUSH 중 연출 커스텀. 공식 가이드북 → p-town `演出カスタム` 순으로 확인한다. 형식은 [디자인 시스템](machine-detail-design-system.md)의 `customization` |
 | `sources` | 공식/보조를 `type`으로 구분. 이미지 출처도 별도 항목 |
 | `verification` | `status`, `checkedAt`, `needsReviewFields`. `nameKo`는 항상 검수 대상 |
 
@@ -140,6 +141,7 @@ python3 scripts/make-card-thumbs.py   # 기존 썸네일 변동 없는지 git st
 - [ ] 대당첨 비율 이미지를 조각마다 읽었고 표마다 합계가 100%다
 - [ ] `keyStats` 3개, `flowDiagram`, `steps` 3개, 원그래프(근거가 있을 때)가 있다
 - [ ] 1장 6번 순서(공식 → 전문 매체)로 이미지를 찾았고, 번역본이 있으면 `*-source` 원본과 번역 스크립트가 저장소에 있다. 이미지를 못 구했으면 찾아본 곳이 `notes`에 있다
+- [ ] 파칭코는 `customization`에 통상시·RUSH 커스텀이 있다(확인 못 한 범위는 `note`)
 - [ ] 이미지별 실제 출처가 `credit`·`sourceUrl`·`sources`에 있다(공식이 아닌 이미지를 공식으로 표기하지 않는다)
 - [ ] 기종 데이터 검사·테스트·`node --check` 통과, 데스크톱·모바일 화면을 직접 확인했다
 - [ ] 기존 썸네일이 바뀌지 않았고 `?v=` 번호를 올렸다

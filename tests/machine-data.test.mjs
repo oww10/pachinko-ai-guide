@@ -27,6 +27,11 @@ function fixture(run) {
       keyStats: [{}, {}, {}],
       steps: [{}, {}, {}],
     },
+    customization: {
+      groups: [{ state: '통상시', items: [{ name: '선읽기 찬스' }] }],
+      sources: [{ title: 'source', url: 'https://example.com' }],
+      checkedAt: '2026-01-01',
+    },
   };
   const save = () => {
     writeFileSync(join(dataDir, 'index.json'), JSON.stringify(index));
@@ -70,5 +75,18 @@ test('three-card convention is advisory for existing machines', () => {
     const result = validateMachineData(root);
     assert.deepEqual(result.errors, []);
     assert.match(result.warnings.join('\n'), /steps 2개/);
+  });
+});
+
+test('missing pachinko customization is advisory, a malformed one is an error', () => {
+  fixture(({ root, machine, save }) => {
+    machine.customization.groups[0].items = [];
+    save();
+    assert.match(validateMachineData(root).errors.join('\n'), /customization/);
+    delete machine.customization;
+    save();
+    const result = validateMachineData(root);
+    assert.deepEqual(result.errors, []);
+    assert.match(result.warnings.join('\n'), /연출 커스텀/);
   });
 });

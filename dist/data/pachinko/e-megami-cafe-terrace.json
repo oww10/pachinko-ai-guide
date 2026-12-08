@@ -294,5 +294,54 @@
         "description": "ST 100회전 동안 당첨 1/73을 노립니다. 대당첨은 약 1,500개 25%, 약 3,000개 50%, 약 4,500개+α 25%이며, 4,500개를 얻으면 숨결 CHANCE로 출옥이 더 늘어날 수 있습니다."
       }
     ]
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시",
+        "items": [
+          {
+            "name": "선(先)여신 모드",
+            "nameJa": "先女神モード",
+            "effect": "입상 시 연출이 나오면 찬스. 플래시 연출은 6종류"
+          },
+          {
+            "name": "선여신 모드의 당첨 점유율 설정",
+            "nameJa": "先女神モード大当り占有割合",
+            "effect": "선여신 모드의 당첨 점유율을 낮춰, 입상 시 연출이 없어도 기대할 수 있게 함"
+          },
+          {
+            "name": "선읽기 커스텀",
+            "nameJa": "先読みカスタム",
+            "effect": "선읽기 예고의 신뢰도 변화"
+          },
+          {
+            "name": "프리미엄 UP 커스텀",
+            "nameJa": "プレミアUPカスタム",
+            "effect": "럭키 에어 또는 프리미엄 연출의 출현율 상승"
+          }
+        ]
+      }
+    ],
+    "note": "RUSH 중 커스텀은 확인한 자료에 따로 나와 있지 않습니다.",
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-megami-cafe-terrace.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 512
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4848"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/4848"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }
