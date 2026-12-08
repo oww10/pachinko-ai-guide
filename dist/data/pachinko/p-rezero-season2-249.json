@@ -299,5 +299,107 @@
       "sourceUrl": "https://www.daitogiken.com/contents/product/pachinko/rezero2/newspec.html",
       "note": "게임 플로우는 p-town 이미지(제조사 공식 아님), 스펙표는 제조사 공식 이미지입니다. 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다."
     }
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시 · 모드",
+        "items": [
+          {
+            "name": "노멀 모드",
+            "nameJa": "ノーマルモード",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "선알림 모드",
+            "nameJa": "先バレモード",
+            "effect": "입상 시 선알림 예고가 나오면 찬스"
+          },
+          {
+            "name": "선읽기 찬스 모드",
+            "nameJa": "先読みチャンスモード",
+            "effect": "선읽기 예고가 나오면 대찬스"
+          },
+          {
+            "name": "메리하리(강약 조절) 모드",
+            "nameJa": "メリハリモード",
+            "effect": "각 연출의 찬스 패턴이 나오면 신뢰도 크게 상승"
+          },
+          {
+            "name": "프리미엄 모드",
+            "nameJa": "プレミアモード",
+            "effect": "프리미엄 연출 출현율 크게 상승"
+          }
+        ]
+      },
+      {
+        "state": "우타 중 (RUSH 등)",
+        "items": [
+          {
+            "name": "선알림",
+            "nameJa": "先バレ",
+            "effect": "입상 시 선알림 예고가 나오면 당첨 확정급"
+          },
+          {
+            "name": "신뢰도 선알림",
+            "nameJa": "信頼度先バレ",
+            "effect": "보류의 신뢰도를 수치로 암시"
+          },
+          {
+            "name": "낙하 진동 증가",
+            "nameJa": "落ちブルアップ",
+            "effect": "버튼 낙하 연출이 나오면 2400 보너스!?"
+          },
+          {
+            "name": "도나 부르르 증가",
+            "nameJa": "ドナぷるアップ",
+            "effect": "도나 부르르 예고 출현율 상승"
+          }
+        ]
+      }
+    ],
+    "how": "대기 중 PUSH 버튼으로 메뉴를 열어 바꿉니다. 변동 중에도 십자 키 위·아래로 바꿀 수 있습니다.",
+    "images": [
+      {
+        "url": "./assets/images/media/custom/p-rezero-season2-249.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 559
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4972"
+    },
+    "stats": [
+      {
+        "caption": "선알림 모드 — 선알림 예고",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "적색 발광",
+            "약 44%"
+          ],
+          [
+            "캐릭터 보이스 버전",
+            "당첨 확정급"
+          ]
+        ]
+      }
+    ],
+    "statsSource": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4972"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/4972"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

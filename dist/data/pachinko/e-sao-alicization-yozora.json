@@ -442,5 +442,209 @@
       "sourceUrl": "https://pachimaga.com/free/article/20260722/065824.php",
       "note": "이미지는 パチマガスロマガFREE에서 가져왔습니다(©川原礫／KADOKAWA／SAO-A Project ©KYORAKU). 화면은 원본 그대로이고 한국어 설명만 붙였습니다."
     }
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시",
+        "items": [
+          {
+            "name": "노멀",
+            "nameJa": "ノーマル",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "얼음 결정",
+            "nameJa": "氷の結晶",
+            "effect": "결정 보류의 출현율 크게 상승"
+          },
+          {
+            "name": "청장미",
+            "nameJa": "青薔薇",
+            "effect": "입상 시 장미 램프 예고가 나오면 찬스"
+          },
+          {
+            "name": "밤하늘",
+            "nameJa": "夜空",
+            "effect": "버튼을 누를 때마다 밤하늘 연출로 신뢰도 암시"
+          },
+          {
+            "name": "금목서",
+            "nameJa": "金木犀",
+            "effect": "변동 시작 시 앨리스의 이름 밝히기 예고가 나오면 초강력 찬스"
+          },
+          {
+            "name": "신(神) 진동",
+            "nameJa": "神ブル",
+            "effect": "선읽기 예고 신뢰도 상승 & 신 진동 출현율 크게 상승"
+          }
+        ]
+      },
+      {
+        "state": "SWORD RUSH 중",
+        "items": [
+          {
+            "name": "기본",
+            "nameJa": "デフォルト",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "선읽기",
+            "nameJa": "先読み",
+            "effect": "선읽기 예고의 신뢰도 상승"
+          },
+          {
+            "name": "공참(空斬) 고지",
+            "nameJa": "空斬告知",
+            "effect": "공참 고지가 나오면 찬스"
+          },
+          {
+            "name": "이참(裏斬) 고지",
+            "nameJa": "裏斬告知",
+            "effect": "같은 연출이 2번 연속되면 대찬스"
+          },
+          {
+            "name": "신뢰도 해석",
+            "nameJa": "信頼度解析",
+            "effect": "버튼을 누를 때마다 신뢰도 암시 수치 표시"
+          },
+          {
+            "name": "청장미 고지",
+            "nameJa": "青薔薇告知",
+            "effect": "장미 램프가 빛나면 대찬스"
+          }
+        ]
+      },
+      {
+        "state": "WoU♯α 중",
+        "items": [
+          {
+            "name": "기본",
+            "nameJa": "デフォルト",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "선읽기",
+            "nameJa": "先読み",
+            "effect": "선읽기 예고의 신뢰도 상승"
+          },
+          {
+            "name": "공참(空斬) 고지",
+            "nameJa": "空斬告知",
+            "effect": "공참 고지가 나오면 찬스"
+          },
+          {
+            "name": "청장미 고지",
+            "nameJa": "青薔薇告知",
+            "effect": "장미 램프가 빛나면 대찬스"
+          },
+          {
+            "name": "신뢰도 해석",
+            "nameJa": "信頼度解析",
+            "effect": "버튼을 누를 때마다 신뢰도 암시 수치 표시"
+          }
+        ]
+      },
+      {
+        "state": "WoU♯β 중",
+        "items": [
+          {
+            "name": "기본",
+            "nameJa": "デフォルト",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "선읽기",
+            "nameJa": "先読み",
+            "effect": "선읽기 예고의 신뢰도 상승"
+          },
+          {
+            "name": "공참(空斬) 고지",
+            "nameJa": "空斬告知",
+            "effect": "공참 고지가 나오면 찬스"
+          },
+          {
+            "name": "완전 고지",
+            "nameJa": "完全告知",
+            "effect": "삼신의 능력이 발동(고지 발생)하면 대찬스"
+          },
+          {
+            "name": "신뢰도 해석",
+            "nameJa": "信頼度解析",
+            "effect": "버튼을 누를 때마다 신뢰도 암시 수치 표시"
+          }
+        ]
+      },
+      {
+        "state": "WoU♯γ 중",
+        "items": [
+          {
+            "name": "기본",
+            "nameJa": "デフォルト",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "밤하늘 고지",
+            "nameJa": "夜空告知",
+            "effect": "버튼을 누를 때마다 밤하늘 고지로 신뢰도 암시"
+          },
+          {
+            "name": "보류 개화",
+            "nameJa": "保留開花",
+            "effect": "보류에 신뢰도 암시 수치 표시"
+          },
+          {
+            "name": "선읽기",
+            "nameJa": "先読み",
+            "effect": "선읽기 예고의 신뢰도 상승"
+          }
+        ]
+      },
+      {
+        "state": "공통 · 특정 예고",
+        "items": [
+          {
+            "name": "디바이스 진동",
+            "nameJa": "デバイスバイブ",
+            "effect": "진동 연출의 출현율·신뢰도 상승"
+          },
+          {
+            "name": "Air-Vib",
+            "effect": "Air-Vib 출현율 상승"
+          },
+          {
+            "name": "원발 고지",
+            "nameJa": "一発告知",
+            "effect": "원발 고지 출현율 상승"
+          }
+        ]
+      }
+    ],
+    "how": "통상시는 메뉴 화면이나 조이스틱으로 바꾸고, 우타 중은 돌입할 때 타입(Type)을 고릅니다.",
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-sao-alicization-yozora.webp",
+        "caption": "통상시 커스텀 설정 화면",
+        "width": 640,
+        "height": 771
+      },
+      {
+        "url": "./assets/images/media/custom/e-sao-alicization-yozora-2.webp",
+        "caption": "RUSH 중 타입 선택 화면",
+        "width": 640,
+        "height": 318
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5034"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/5034"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

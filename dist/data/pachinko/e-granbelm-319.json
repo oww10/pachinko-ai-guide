@@ -347,5 +347,63 @@
         "description": "RUSH 중 대당첨은 1500개 40%·3000개급 30%·4500개급 10%이고 20%는 ST 리셋입니다. 우타 중 실질 대당첨 확률은 약 1/62입니다."
       }
     ]
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시",
+        "items": [
+          {
+            "name": "버튼 진동 증가",
+            "nameJa": "ボタンバイブアップ",
+            "effect": "버튼 진동 연출의 출현율 크게 상승"
+          },
+          {
+            "name": "원발 고지 증가",
+            "nameJa": "一発告知アップ",
+            "effect": "원발 고지 연출의 출현율 크게 상승"
+          }
+        ]
+      },
+      {
+        "state": "RUSH 중",
+        "items": [
+          {
+            "name": "보류 찬스",
+            "nameJa": "保留チャンス",
+            "effect": "보류 변화의 신뢰도 크게 상승"
+          },
+          {
+            "name": "선(先)아드레날린 증가",
+            "nameJa": "先アドレナリンアップ",
+            "effect": "저지 중 입상 시 아드레날린 연출 발생률 크게 상승"
+          },
+          {
+            "name": "선(先)돈카츠맨 3000 증가",
+            "nameJa": "先トンカツマン3000アップ",
+            "effect": "저지 중 입상 시 돈카츠맨 3000 연출 발생률 크게 상승"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-granbelm-319.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 511
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5082"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/5082"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

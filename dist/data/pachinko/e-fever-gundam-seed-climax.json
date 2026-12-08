@@ -121,5 +121,404 @@
     { "title": "P-WORLD 기종 데이터베이스", "url": "https://www.p-world.co.jp/machine/database/10506", "type": "secondary", "checkedAt": "2026-11-03" },
     { "title": "パチマガスロマガFREE 기종 정보", "url": "https://pachimaga.com/free/mach/maker-p/sankyo/gundam_seed_climax.php", "type": "secondary", "checkedAt": "2026-11-03" }
   ],
-  "verification": { "status": "needs-review", "checkedAt": "2026-11-03", "needsReviewFields": ["nameKo", "modelCode"] }
+  "verification": { "status": "needs-review", "checkedAt": "2026-11-03", "needsReviewFields": ["nameKo", "modelCode"] },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시",
+        "items": [
+          {
+            "name": "선(先)SEED 플래시 커스텀",
+            "nameJa": "先SEEDフラッシュカスタム",
+            "effect": "없음 · 백 · 적 · EX"
+          },
+          {
+            "name": "클라이맥스 어택 커스텀",
+            "nameJa": "クライマックスアタックカスタム",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "선읽기 커스텀",
+            "nameJa": "先読みカスタム",
+            "effect": "없음 · 추천 · 찬스 · 열(熱)"
+          },
+          {
+            "name": "레버 진동 증가",
+            "nameJa": "レバブルアップ",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "V-플래시 증가",
+            "nameJa": "V-フラッシュアップ",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "프리덤 에어 증가",
+            "nameJa": "フリーダムエアーアップ",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "숨은 램프 출현 증가",
+            "nameJa": "隠しランプ発生率アップ",
+            "effect": "OFF・ON"
+          }
+        ]
+      },
+      {
+        "state": "RUSH 중",
+        "items": [
+          {
+            "name": "레버 진동 증가",
+            "nameJa": "レバブルアップ",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "V-플래시 증가",
+            "nameJa": "V-フラッシュアップ",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "프리덤 에어 증가",
+            "nameJa": "フリーダムエアーアップ",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "숨은 램프 출현 증가",
+            "nameJa": "隠しランプ発生率アップ",
+            "effect": "OFF・ON"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-fever-gundam-seed-climax.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 512
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5045"
+    },
+    "stats": [
+      {
+        "caption": "[통상시] 선SEED 플래시 커스텀",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "백",
+            "20.0%",
+            "약 95%"
+          ],
+          [
+            "적",
+            "40.0%",
+            "약 88%"
+          ],
+          [
+            "EX",
+            "RUSH 돌입 당첨 확정급",
+            "약 44%"
+          ]
+        ]
+      },
+      {
+        "caption": "[통상시] 클라이맥스 어택 커스텀 — 레버 돌출",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "ON",
+            "당첨 확정급",
+            "약 50%"
+          ]
+        ]
+      },
+      {
+        "caption": "[통상시] 선읽기 커스텀 — 선읽기 예고",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "추천",
+            "3.9%",
+            "약 90%"
+          ],
+          [
+            "찬스",
+            "47.6%",
+            "약 79%"
+          ],
+          [
+            "열",
+            "95.0%",
+            "약 81%"
+          ]
+        ]
+      },
+      {
+        "caption": "[통상시] 레버 진동 증가 — 레버 진동 예고",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF (백색 발광)",
+            "80.0%",
+            "약 15%"
+          ],
+          [
+            "ON (백색 발광)",
+            "95.0%",
+            "약 70%"
+          ]
+        ]
+      },
+      {
+        "caption": "[FULLBURST RUSH (기본 타입)] 레버 진동 증가 — 레버 진동 예고",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF（전체）",
+            "당첨 확정급",
+            "약 5%"
+          ],
+          [
+            "ON（전체）",
+            "당첨 확정급",
+            "약 70%"
+          ]
+        ]
+      },
+      {
+        "caption": "[FULLBURST RUSH CLIMAX (기본 타입)] 레버 진동 증가 — 레버 진동 예고",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF（전체）",
+            "당첨 확정급",
+            "약 5%"
+          ],
+          [
+            "ON（전체）",
+            "당첨 확정급",
+            "약 71%"
+          ]
+        ]
+      },
+      {
+        "caption": "[통상시] V-플래시 증가 — V-플래시·프리덤 플래시 (RUSH 중)",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF",
+            "RUSH 돌입 당첨 확정급",
+            "약 1%"
+          ],
+          [
+            "ON",
+            "RUSH 돌입 당첨 확정급",
+            "약 38%"
+          ]
+        ]
+      },
+      {
+        "caption": "[FULLBURST RUSH (기본 타입)] V-플래시 증가 — V-플래시·프리덤 플래시 (RUSH 중)",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF",
+            "당첨 확정급",
+            "약 2%"
+          ],
+          [
+            "ON",
+            "당첨 확정급",
+            "약 23%"
+          ]
+        ]
+      },
+      {
+        "caption": "[FULLBURST RUSH CLIMAX (기본 타입)] V-플래시 증가 — V-플래시·프리덤 플래시 (RUSH 중)",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF",
+            "4500 BONUS 확정급",
+            "약 2%"
+          ],
+          [
+            "ON",
+            "4500 BONUS 확정급",
+            "약 36%"
+          ]
+        ]
+      },
+      {
+        "caption": "[통상시] 프리덤 에어 증가",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF",
+            "당첨 확정급",
+            "약 5%"
+          ],
+          [
+            "ON",
+            "당첨 확정급",
+            "약 72%"
+          ]
+        ]
+      },
+      {
+        "caption": "[FULLBURST RUSH (기본 타입)] 프리덤 에어 증가",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF",
+            "당첨 확정급",
+            "약 2%"
+          ],
+          [
+            "ON",
+            "당첨 확정급",
+            "약 69%"
+          ]
+        ]
+      },
+      {
+        "caption": "[FULLBURST RUSH CLIMAX (기본 타입)] 프리덤 에어 증가",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF",
+            "당첨 확정급",
+            "약 2%"
+          ],
+          [
+            "ON",
+            "당첨 확정급",
+            "약 63%"
+          ]
+        ]
+      },
+      {
+        "caption": "[통상시] 숨은 램프 증가",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF",
+            "당첨 확정급",
+            "약 6%"
+          ],
+          [
+            "ON",
+            "당첨 확정급",
+            "약 75%"
+          ]
+        ]
+      },
+      {
+        "caption": "[FULLBURST RUSH (기본 타입)] 숨은 램프 증가",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF",
+            "당첨 확정급",
+            "약 4%"
+          ],
+          [
+            "ON",
+            "당첨 확정급",
+            "약 59%"
+          ]
+        ]
+      },
+      {
+        "caption": "[FULLBURST RUSH CLIMAX (기본 타입)] 숨은 램프 증가",
+        "columns": [
+          "패턴",
+          "신뢰도",
+          "당첨 점유율"
+        ],
+        "rows": [
+          [
+            "OFF",
+            "당첨 확정급",
+            "약 4%"
+          ],
+          [
+            "ON",
+            "당첨 확정급",
+            "약 62%"
+          ]
+        ]
+      }
+    ],
+    "statsSource": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5045"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/5045"
+      }
+    ],
+    "checkedAt": "2026-12-08"
+  }
 }

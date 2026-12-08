@@ -128,5 +128,108 @@
     { "title": "大都技研 公式製品情報", "url": "https://www.daitogiken.com/contents/product/pachinko/onirezero2/info.html", "type": "official", "checkedAt": "2026-11-03" },
     { "title": "パチマガスロマガ機種情報", "url": "https://pachimaga.com/free/mach/maker-p/daitogiken/e_rezero_onigakari2.php", "type": "secondary", "checkedAt": "2026-11-03" }
   ],
-  "verification": { "status": "needs-review", "checkedAt": "2026-11-03", "needsReviewFields": ["nameKo", "modelCode", "payouts.initial", "payouts.rush"] }
+  "verification": { "status": "needs-review", "checkedAt": "2026-11-03", "needsReviewFields": ["nameKo", "modelCode", "payouts.initial", "payouts.rush"] },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시",
+        "items": [
+          {
+            "name": "[모드] 노멀",
+            "nameJa": "［モード］ノーマル",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "[모드] 선알림",
+            "nameJa": "［モード］先バレ",
+            "effect": "입상 시 선알림 예고가 나오면 찬스"
+          },
+          {
+            "name": "[모드] 선읽기 찬스",
+            "nameJa": "［モード］先読みチャンス",
+            "effect": "선읽기 예고의 신뢰도 상승"
+          },
+          {
+            "name": "[모드] 선읽기 없음",
+            "nameJa": "［モード］先読み無し",
+            "effect": "선읽기 예고가 발생하지 않게 됨"
+          },
+          {
+            "name": "프리미엄 증가 커스텀",
+            "nameJa": "プレミアアップカスタム",
+            "effect": "프리미엄 연출의 출현율 상승"
+          },
+          {
+            "name": "메리하리(강약 조절) 커스텀",
+            "nameJa": "メリハリカスタム",
+            "effect": "연출 발생 빈도가 간결해짐"
+          },
+          {
+            "name": "낙하 진동 증가 커스텀",
+            "nameJa": "落ちブルアップカスタム",
+            "effect": "낙하 진동 예고의 출현율 상승"
+          }
+        ]
+      },
+      {
+        "state": "RUSH 중",
+        "items": [
+          {
+            "name": "선알림 커스텀",
+            "nameJa": "先バレカスタム",
+            "effect": "입상 시 선알림 예고가 나오면 초강력 찬스"
+          },
+          {
+            "name": "버튼 선알림 커스텀",
+            "nameJa": "ボタン先バレカスタム",
+            "effect": "버튼을 눌러 선알림 예고가 나오면 초강력 찬스"
+          },
+          {
+            "name": "버튼 참격 커스텀",
+            "nameJa": "ボタン切り裂きカスタム",
+            "effect": "버튼을 눌러 참격이 나오면 모든 연출 스킵 & 6000 BONUS 확정급"
+          },
+          {
+            "name": "신뢰도 선알림 커스텀",
+            "nameJa": "信頼度先バレカスタム",
+            "effect": "보류에 신뢰도 암시 수치를 표시"
+          },
+          {
+            "name": "위화감 증가 커스텀",
+            "nameJa": "違和感アップカスタム",
+            "effect": "위화감 연출의 출현율 상승"
+          },
+          {
+            "name": "낙하 진동 증가 커스텀",
+            "nameJa": "落ちブルアップカスタム",
+            "effect": "낙하 진동 예고의 출현율 상승"
+          },
+          {
+            "name": "예고 없음 커스텀",
+            "nameJa": "予告無しカスタム",
+            "effect": "기본적으로 당첨 시 예고가 없고, 예고가 나오면 6000 BONUS 확정급"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-rezero-onigakari-2.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 612
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5094"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/5094"
+      }
+    ],
+    "checkedAt": "2026-12-08"
+  }
 }

@@ -271,5 +271,94 @@
       "sourceUrl": "https://p-town.dmm.com/machines/4663",
       "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
     }
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "연출 커스텀",
+        "items": [
+          {
+            "name": "선(先)롤링 모드",
+            "nameJa": "先ローリングモード",
+            "effect": "입상 시 버튼이 롤링 & 적색 발광하면 신뢰도 약 65% 이상"
+          },
+          {
+            "name": "선읽기 연출 기대도 증가",
+            "nameJa": "先読み演出期待度アップ",
+            "effect": "선읽기 예고의 신뢰도 상승"
+          },
+          {
+            "name": "프리미엄 연출 출현 증가",
+            "nameJa": "プレミアム演出出現アップ",
+            "effect": "프리미엄 연출 발생률 상승"
+          },
+          {
+            "name": "럭키 에어 출현 증가",
+            "nameJa": "ラッキーエアー出現アップ",
+            "effect": "럭키 에어 발생률 상승"
+          },
+          {
+            "name": "손 낙하 99%",
+            "nameJa": "手落下99%",
+            "effect": "손 낙하가 나온 시점에 당첨 확정급!?"
+          },
+          {
+            "name": "입상 시 손 낙하 출현 증가",
+            "nameJa": "入賞時手落下出現アップ",
+            "effect": "입상 시 손 낙하 예고 발생률 상승"
+          }
+        ]
+      },
+      {
+        "state": "우타 중 (RUSH 등)",
+        "items": [
+          {
+            "name": "프리미엄 연출 출현 증가",
+            "nameJa": "プレミアム演出出現アップ",
+            "effect": "프리미엄 연출 발생률 상승"
+          },
+          {
+            "name": "럭키 에어 출현 증가",
+            "nameJa": "ラッキーエアー出現アップ",
+            "effect": "럭키 에어 발생률 상승"
+          },
+          {
+            "name": "사다 조그 충격 설정",
+            "nameJa": "貞ジョグ衝撃設定",
+            "effect": "OFF 시 손 낙하 때 충격이 발생하지 않음"
+          },
+          {
+            "name": "럭키 에어 출력 설정",
+            "nameJa": "ラッキーエアー出力設定",
+            "effect": "OFF 시 럭키 에어가 발생하지 않음"
+          },
+          {
+            "name": "선(先)롤링 모드",
+            "nameJa": "先ローリングモード",
+            "effect": "입상 시 버튼이 롤링 & 적색 발광하면 대찬스"
+          }
+        ]
+      }
+    ],
+    "how": "대기 중이나 변동 중 십자 버튼으로 설정합니다.",
+    "images": [
+      {
+        "url": "./assets/images/media/custom/p-ring3-amadeji.webp",
+        "caption": "커스터마이즈 진입 조작 표시",
+        "width": 640,
+        "height": 211
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4663"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/4663"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

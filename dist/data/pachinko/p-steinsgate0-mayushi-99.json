@@ -350,5 +350,127 @@
       "sourceUrl": "https://p-town.dmm.com/machines/4886",
       "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아니며, 원본은 수치를 독자 조사라고 밝힙니다."
     }
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "커스텀 항목",
+        "items": [
+          {
+            "name": "선읽기 커스텀",
+            "nameJa": "先読みカスタム",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "(버튼) 진동 증가",
+            "nameJa": "（ボタン）バイブアップ",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "에어 고지 증가",
+            "nameJa": "エアー告知アップ",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "선알림",
+            "nameJa": "先バレ",
+            "effect": "열(熱) · 찬스 · OFF"
+          }
+        ]
+      }
+    ],
+    "note": "확인한 자료는 통상시와 RUSH 중을 나누지 않고 안내합니다.",
+    "images": [
+      {
+        "url": "./assets/images/media/custom/p-steinsgate0-mayushi-99.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 468
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4886"
+    },
+    "stats": [
+      {
+        "caption": "(버튼) 진동 증가",
+        "columns": [
+          "상태",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "통상시 · 버튼 진동",
+            "당첨 확정급!?"
+          ],
+          [
+            "RUSH 중 · 버튼 진동",
+            "10R 당첨 확정급!?"
+          ]
+        ]
+      },
+      {
+        "caption": "에어 고지 증가",
+        "columns": [
+          "상태",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "통상시 · 에어 고지",
+            "RUSH 돌입 당첨 확정급!?"
+          ],
+          [
+            "RUSH 중 · 에어 고지",
+            "당첨 확정급!?"
+          ]
+        ]
+      },
+      {
+        "caption": "선알림 설정별",
+        "columns": [
+          "커스텀 내용",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "찬스 · 선알림 전체",
+            "94.4%"
+          ],
+          [
+            "찬스 · 선알림 · 75.0%",
+            "81.7%"
+          ],
+          [
+            "찬스 · 선알림 · 99.7%",
+            "당첨 확정급!?"
+          ],
+          [
+            "열 · 선알림 전체",
+            "당첨 확정급!?"
+          ],
+          [
+            "열 · 선알림 · 소리+램프",
+            "당첨 확정급!?"
+          ],
+          [
+            "열 · 선알림 · 99.7%",
+            "RUSH 돌입 당첨 확정급!?"
+          ]
+        ]
+      }
+    ],
+    "statsSource": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4886"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/4886"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

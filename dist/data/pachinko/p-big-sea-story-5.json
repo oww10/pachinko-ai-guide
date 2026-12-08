@@ -90,5 +90,65 @@
       { "phase": "STEP 02 · 대당첨 판정", "title": "확변 60% / 통상 40%", "description": "대당첨 후 60%는 다음 대당첨까지 확변, 40%는 통상 대당첨(시단 100회)으로 갈립니다." },
       { "phase": "STEP 03 · 확변과 시단", "title": "확변 중에는 약 1/31.9", "description": "확변 중 대당첨 확률은 약 1/31.9입니다. 확변 대당첨이면 이어지고, 통상 대당첨이면 시단 100회 후 통상으로 돌아갑니다." }
     ]
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "My 바다(海) 커스텀",
+        "items": [
+          {
+            "name": "어군 기대도",
+            "nameJa": "魚群期待度",
+            "effect": "50% · 100% · 안 나옴"
+          },
+          {
+            "name": "고지 빈도",
+            "nameJa": "告知頻度",
+            "effect": "보통 · 100% · 안 나옴"
+          },
+          {
+            "name": "고지 방법",
+            "nameJa": "告知方法",
+            "effect": "평소 · 은밀"
+          },
+          {
+            "name": "예고 빈도",
+            "nameJa": "予告頻度",
+            "effect": "보통 · 많음 · 적음"
+          },
+          {
+            "name": "전조 예고",
+            "nameJa": "前兆予告",
+            "effect": "보통 · 적음 · 안 나옴"
+          },
+          {
+            "name": "BIG 프리미엄 빈도",
+            "nameJa": "BIGプレミアム頻度",
+            "effect": "보통 · 잘 나옴"
+          }
+        ]
+      }
+    ],
+    "how": "대기 중 PUSH 버튼으로 메뉴를 엽니다. 변동 중에는 십자 키 가운데 버튼으로 바꿀 수 있습니다.",
+    "note": "확인한 자료는 통상시와 RUSH 중을 나누지 않고 안내합니다.",
+    "images": [
+      {
+        "url": "./assets/images/media/custom/p-big-sea-story-5.webp",
+        "caption": "My 바다 커스텀 설정 화면",
+        "width": 640,
+        "height": 512
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4293"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/4293"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

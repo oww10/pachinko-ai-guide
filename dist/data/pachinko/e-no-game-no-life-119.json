@@ -283,5 +283,228 @@
       "sourceUrl": "https://p-town.dmm.com/machines/5078",
       "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
     }
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시 · TAKAO 커스텀",
+        "items": [
+          {
+            "name": "선읽기",
+            "nameJa": "先読み",
+            "effect": "없음 · 추천 · 찬스"
+          },
+          {
+            "name": "선(先)분노 알림 (先ギレ)",
+            "nameJa": "先ギレ",
+            "effect": "없음 · 청 · 적 · 금 · 백"
+          },
+          {
+            "name": "프리미엄 듬뿍",
+            "nameJa": "プレミアてんこ盛り",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "체크메이트 증가",
+            "nameJa": "チェックメイトアップ",
+            "effect": "OFF・ON"
+          }
+        ]
+      },
+      {
+        "state": "RUSH 중 · TAKAO 커스텀",
+        "items": [
+          {
+            "name": "선읽기",
+            "nameJa": "先読み",
+            "effect": "없음 · 추천 · 찬스"
+          },
+          {
+            "name": "선(先)분노 알림 (先ギレ)",
+            "nameJa": "先ギレ",
+            "effect": "없음 · 적"
+          },
+          {
+            "name": "버튼 진동 증가",
+            "nameJa": "ボタンバイブアップ",
+            "effect": "OFF・ON"
+          },
+          {
+            "name": "전원 버튼 고지 UP",
+            "nameJa": "電源ボタン告知UP",
+            "effect": "OFF・ON"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-no-game-no-life-119.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 512
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5078"
+    },
+    "stats": [
+      {
+        "caption": "[통상시] 선읽기 — 선읽기 예고",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "찬스",
+            "89.68%"
+          ]
+        ]
+      },
+      {
+        "caption": "[RUSH 중] 선읽기 — 선읽기 예고",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "찬스",
+            "91.98%"
+          ]
+        ]
+      },
+      {
+        "caption": "[통상시] 선분노 알림 — 연출",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "청",
+            "18.61%"
+          ],
+          [
+            "적",
+            "48.25%"
+          ],
+          [
+            "금",
+            "당첨 확정급"
+          ],
+          [
+            "백",
+            "35.09%"
+          ],
+          [
+            "백 · 버튼 PUSH → 녹",
+            "29.96%"
+          ],
+          [
+            "백 · 버튼 PUSH → 주황",
+            "15.08%"
+          ],
+          [
+            "백 · 버튼 PUSH → 분홍",
+            "40.24%"
+          ],
+          [
+            "백 · 버튼 PUSH → 녹&주황",
+            "17.19%"
+          ],
+          [
+            "백 · 버튼 PUSH → 주황&분홍",
+            "33.90%"
+          ],
+          [
+            "백 · 버튼 PUSH → 녹&분홍",
+            "당첨 확정급"
+          ],
+          [
+            "백 · 버튼 PUSH → 녹&주황&분홍",
+            "RUSH 돌입 당첨 확정급"
+          ]
+        ]
+      },
+      {
+        "caption": "[RUSH 중] 선분노 알림 — 연출",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "적",
+            "당첨 확정급"
+          ]
+        ]
+      },
+      {
+        "caption": "[통상시] 체크메이트 증가",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "ON",
+            "RUSH 돌입 당첨 확정급"
+          ]
+        ]
+      },
+      {
+        "caption": "[통상시] 프리미엄 듬뿍",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "ON",
+            "RUSH 돌입 당첨 확정급"
+          ]
+        ]
+      },
+      {
+        "caption": "[RUSH 중] 버튼 진동 증가",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "ON",
+            "당첨 확정급"
+          ]
+        ]
+      },
+      {
+        "caption": "[RUSH 중] 전원 버튼 고지 UP",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "ON",
+            "당첨 확정급"
+          ]
+        ]
+      }
+    ],
+    "statsSource": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5078"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/5078"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

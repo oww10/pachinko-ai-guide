@@ -331,5 +331,83 @@
       "sourceUrl": "https://p-town.dmm.com/machines/5011",
       "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
     }
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시",
+        "items": [
+          {
+            "name": "격투 (激闘)",
+            "nameJa": "激闘",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "심플",
+            "nameJa": "シンプル",
+            "effect": "연출 구성이 간단해짐 (일부 연출 미발생)"
+          }
+        ]
+      },
+      {
+        "state": "RUSH 중",
+        "items": [
+          {
+            "name": "노멀",
+            "nameJa": "ノーマル",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "선읽기 찬스",
+            "nameJa": "先読みチャンス",
+            "effect": "선읽기 예고의 신뢰도 상승"
+          },
+          {
+            "name": "몬도 선(先)파악",
+            "nameJa": "主水先分かり",
+            "effect": "전용 UI(칼) 연출로 나카무라 몬도 출진·몬도 호검 6000을 암시"
+          },
+          {
+            "name": "서프라이즈 임팩트",
+            "nameJa": "サプライズインパクト",
+            "effect": "서프라이즈 임팩트 출현율 상승"
+          }
+        ]
+      },
+      {
+        "state": "공통 · 특정 예고",
+        "items": [
+          {
+            "name": "원발 고지",
+            "nameJa": "一発告知",
+            "effect": "P-플래시와 Air-Vib 출현율 상승"
+          },
+          {
+            "name": "프리미엄",
+            "nameJa": "プレミアム",
+            "effect": "프리미엄 연출의 출현율 상승"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "./assets/images/media/custom/e-hissatsu-shigotonin-6.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 558
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5011"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/5011"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

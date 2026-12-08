@@ -358,5 +358,50 @@
       "sourceUrl": "https://www.newgin.co.jp/pub/machine/009acceleratoredition/specn3-k.html",
       "note": "게임 플로우는 p-town 이미지(제조사 공식 아님), 스펙표는 제조사 공식 이미지입니다. 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다."
     }
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시 · 모드",
+        "items": [
+          {
+            "name": "파티 모드",
+            "nameJa": "パーティーモード"
+          },
+          {
+            "name": "클래식 모드",
+            "nameJa": "クラシックモード",
+            "effect": "CR 사이보그 009 영상으로 진행되고 일부 연출이 바뀜"
+          },
+          {
+            "name": "제로제로나인 모드",
+            "nameJa": "ゼロゼロナインモード",
+            "effect": "도안이 과일로 바뀌는 특수 모드"
+          }
+        ]
+      },
+      {
+        "state": "시단 찬스존 중",
+        "items": [
+          {
+            "name": "연출 타입 선택",
+            "nameJa": "演出タイプ選択",
+            "effect": "2종류 중 선택 가능"
+          }
+        ]
+      }
+    ],
+    "note": "별도의 커스텀 설정표는 공개 자료에서 확인하지 못해, 고를 수 있는 모드만 실었습니다.",
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/4307"
+      },
+      {
+        "title": "P-BOMB 신기종 발표 기사",
+        "url": "https://p-bomb.co.jp/industry/new-machine/6148/"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }

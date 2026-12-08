@@ -296,5 +296,121 @@
     "gallery": {
       "sourceUrl": "https://daiichi777.jp/product/detail/237/inuyasha3-ama"
     }
+  },
+  "customization": {
+    "groups": [
+      {
+        "state": "통상시",
+        "items": [
+          {
+            "name": "노멀",
+            "nameJa": "ノーマル",
+            "effect": "기본 연출 밸런스"
+          },
+          {
+            "name": "열(熱) 선알림",
+            "nameJa": "熱バレ",
+            "effect": "입상 시 열 선알림 예고 추가. 신뢰도는 설정을 따름 (기대도 저 · 중 · 고)"
+          },
+          {
+            "name": "심플",
+            "nameJa": "シンプル",
+            "effect": "예고 출현율 하락 & 신뢰도 상승"
+          }
+        ]
+      },
+      {
+        "state": "통상시 · 특정 예고",
+        "items": [
+          {
+            "name": "링 진동 예고 출현율 UP",
+            "nameJa": "リンブル予告 出現率UP",
+            "effect": "변동 시작 시 진동 예고의 출현율·신뢰도 상승"
+          },
+          {
+            "name": "프리미엄 예고 출현율 UP",
+            "nameJa": "プレミア予告 出現率UP",
+            "effect": "프리미엄 연출 출현율 상승"
+          },
+          {
+            "name": "D-플래시 예고 출현율 UP",
+            "nameJa": "D-フラッシュ予告 出現率UP",
+            "effect": "D-플래시 예고 출현율 상승. D-플래시 예고는 초강력 찬스"
+          }
+        ]
+      },
+      {
+        "state": "통상시 · 편의 기능",
+        "items": [
+          {
+            "name": "오토 버튼",
+            "nameJa": "オートボタン",
+            "effect": "버튼 조작을 자동화"
+          },
+          {
+            "name": "진동 약하게",
+            "nameJa": "バイブ振動ひかえめ",
+            "effect": "진동이 약해짐"
+          }
+        ]
+      },
+      {
+        "state": "RUSH 중 · 모드 선택",
+        "items": [
+          {
+            "name": "섬멸 MODE",
+            "nameJa": "殲滅MODE",
+            "effect": "왕도 배틀 ST 방식"
+          },
+          {
+            "name": "일도양단 MODE",
+            "nameJa": "一刀両断MODE",
+            "effect": "한 번에 알려 주는 원발 고지 방식"
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "./assets/images/media/custom/p-inuyasha3-ooiri-ama.webp",
+        "caption": "커스텀 설정 화면",
+        "width": 640,
+        "height": 463
+      }
+    ],
+    "imageCredit": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5014"
+    },
+    "stats": [
+      {
+        "caption": "통상시 · 열 선알림 모드",
+        "columns": [
+          "패턴",
+          "신뢰도"
+        ],
+        "rows": [
+          [
+            "기대도 중 · 전체",
+            "약 80%"
+          ]
+        ]
+      }
+    ],
+    "statsSource": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5014"
+    },
+    "sources": [
+      {
+        "title": "DMMぱちタウン 기종 페이지",
+        "url": "https://p-town.dmm.com/machines/5014"
+      },
+      {
+        "title": "Daiichi 공식 자료",
+        "url": "https://www.daiichi777.jp/product/detail/237/inuyasha3-ama"
+      }
+    ],
+    "checkedAt": "2026-12-08"
   }
 }
