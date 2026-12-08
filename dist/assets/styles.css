@@ -620,3 +620,12 @@ dialog::backdrop { background: rgba(0, 0, 0, .6); backdrop-filter: blur(11px); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
+
+.fold-end .detail-fold-body > * + * { margin-top: 22px; }
+.end-group { display: grid; gap: 12px; min-width: 0; }
+.end-group + .end-group { border-top: 1px solid var(--line); padding-top: 18px; }
+.end-group .analysis-table th, .end-group .analysis-table td { white-space: pre-line; word-break: keep-all; }
+.end-photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.end-photos figure { margin: 0; }
+.end-photos img { display: block; width: 100%; height: auto; max-height: 220px; object-fit: contain; border-radius: 8px; }
+.end-photos figcaption { margin-top: 4px; font-size: 0.78rem; text-align: center; word-break: keep-all; }

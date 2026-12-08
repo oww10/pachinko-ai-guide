@@ -90,3 +90,18 @@ test('missing pachinko customization is advisory, a malformed one is an error', 
     assert.match(result.warnings.join('\n'), /연출 커스텀/);
   });
 });
+
+test('end screen tables must match their column count', () => {
+  fixture(({ root, machine, save }) => {
+    machine.endScreens = {
+      groups: [{ title: 'AT 종료 화면', tables: [{ caption: '시사', columns: ['화면', '시사'], rows: [['A']] }] }],
+      source: { title: 'source', url: 'https://example.com' },
+      checkedAt: '2026-01-01',
+    };
+    save();
+    assert.match(validateMachineData(root).errors.join('\n'), /endScreens/);
+    machine.endScreens.groups[0].tables[0].rows = [['A', '기본']];
+    save();
+    assert.deepEqual(validateMachineData(root).errors, []);
+  });
+});

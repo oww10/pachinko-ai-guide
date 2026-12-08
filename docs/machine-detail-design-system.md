@@ -120,6 +120,14 @@ dist/
 ]
 ```
 
+### `endScreens` (CZ·AT 종료 화면 시사, 슬롯 필수)
+
+`endScreens: {groups:[{title, tables?:[{caption,columns,rows,note?}], images?:[{url,caption,width,height}]}], note?, source:{title,url}, checkedAt}`
+
+- 화면 이름·보이스 칸은 `한글\n일본어 원문`으로 적는다.
+- 원문의 설명 문장은 옮기지 않고 시사 표와 출현율만 옮긴다.
+- 사진은 해당 화면을 알아볼 수 있는 것만 `dist/assets/images/media/ending/`에 둔다.
+
 ### `customization` (연출 커스텀, 파칭코 필수)
 
 ```json

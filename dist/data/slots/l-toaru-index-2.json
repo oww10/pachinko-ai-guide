@@ -704,5 +704,486 @@
       ],
       "loopNote": "천장은 표시 G수 800G+α(CZ·AT 당첨)와 실제 G수 1200G(AT 당첨). 설정 변경 시 표시 200G+α·실제 777G로 단축"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "AT 종료 화면",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "토우마 & 인덱스\n当麻＆インデックス",
+                "홀수 설정 시사"
+              ],
+              [
+                "미코토 & 쿠로코\n美琴＆黒子",
+                "짝수 설정 시사"
+              ],
+              [
+                "액셀러레이터 & 라스트 오더\n一方通行（アクセラレータ）＆ 打ち止め（ラストオーダー）",
+                "고설정 시사 [약]"
+              ],
+              [
+                "액셀러레이터 & 미사카 워스트\n一方通行（アクセラレータ）＆ 番外個体（ミサカワースト）",
+                "고설정 시사 [중]"
+              ],
+              [
+                "아리사 & 샤토아우라\nアリサ＆シャットアウラ",
+                "짝수 설정 확정급"
+              ],
+              [
+                "우이하루 & 미코토\n初春＆美琴",
+                "설정4 이상 확정급"
+              ],
+              [
+                "토우마 하렘\n当麻ハーレム",
+                "설정6 확정급"
+              ],
+              [
+                "아이템\nアイテム",
+                "남은 500G 이내 확정급"
+              ],
+              [
+                "스쿨\nスクール",
+                "남은 300G 이내 확정급"
+              ],
+              [
+                "그룹\nグループ",
+                "남은 150G 이내 확정급"
+              ],
+              [
+                "개구리 얼굴 의사\nカエル顔の医者",
+                "AT 부활 확정급"
+              ]
+            ]
+          },
+          {
+            "caption": "설정 시사 화면 출현율",
+            "columns": [
+              "설정",
+              "토우마 & 인덱스",
+              "미코토 & 쿠로코",
+              "액셀러레이터 & 라스트 오더",
+              "액셀러레이터 & 미사카 워스트"
+            ],
+            "rows": [
+              [
+                "1",
+                "45.8%",
+                "37.4%",
+                "15.4%",
+                "1.3%"
+              ],
+              [
+                "2",
+                "32.1%",
+                "39.2%",
+                "16.4%",
+                "2.3%"
+              ],
+              [
+                "3",
+                "43.6%",
+                "35.7%",
+                "17.4%",
+                "3.4%"
+              ],
+              [
+                "4",
+                "26.7%",
+                "32.7%",
+                "20.2%",
+                "8.0%"
+              ],
+              [
+                "5",
+                "37.1%",
+                "30.3%",
+                "21.2%",
+                "9.0%"
+              ],
+              [
+                "6",
+                "23.8%",
+                "29.1%",
+                "22.2%",
+                "10.0%"
+              ]
+            ],
+            "note": "※一方通行=액셀러레이터, 打ち止め=라스트 오더, 番外個体=미사카 워스트"
+          },
+          {
+            "caption": "설정 시사 화면 출현율",
+            "columns": [
+              "설정",
+              "아리사 & 샤토아우라",
+              "우이하루 & 미코토",
+              "토우마 하렘"
+            ],
+            "rows": [
+              [
+                "1",
+                "－",
+                "－",
+                "－"
+              ],
+              [
+                "2",
+                "10.0%",
+                "－",
+                "－"
+              ],
+              [
+                "3",
+                "－",
+                "－",
+                "－"
+              ],
+              [
+                "4",
+                "10.0%",
+                "2.4%",
+                "－"
+              ],
+              [
+                "5",
+                "－",
+                "2.4%",
+                "－"
+              ],
+              [
+                "6",
+                "10.0%",
+                "2.4%",
+                "2.4%"
+              ]
+            ],
+            "note": "※一方通行=액셀러레이터, 打ち止め=라스트 오더, 番外個体=미사카 워스트"
+          },
+          {
+            "caption": "홀수·짝수 설정 시사 화면 출현 비율",
+            "columns": [
+              "설정",
+              "홀수 설정 시사 화면",
+              "짝수 설정 시사 화면"
+            ],
+            "rows": [
+              [
+                "홀수 설정",
+                "약 55%",
+                "약 45%"
+              ],
+              [
+                "짝수 설정",
+                "약 45%",
+                "약 55%"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-1.webp",
+            "caption": "토우마 & 인덱스",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-2.webp",
+            "caption": "미코토 & 쿠로코",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-3.webp",
+            "caption": "액셀러레이터 & 라스트 오더",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-4.webp",
+            "caption": "액셀러레이터 & 미사카 워스트",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-5.webp",
+            "caption": "아리사 & 샤토아우라",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-6.webp",
+            "caption": "우이하루 & 미코토",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-7.webp",
+            "caption": "토우마 하렘",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-8.webp",
+            "caption": "아이템",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-9.webp",
+            "caption": "스쿨",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-10.webp",
+            "caption": "그룹",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-11.webp",
+            "caption": "개구리 얼굴 의사",
+            "width": 420,
+            "height": 194
+          }
+        ]
+      },
+      {
+        "title": "AT 종료 화면의 모드 계열 시사",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "아이템\nアイテム",
+                "남은 500G 이내 확정급"
+              ],
+              [
+                "스쿨\nスクール",
+                "남은 300G 이내 확정급"
+              ],
+              [
+                "그룹\nグループ",
+                "남은 150G 이내 확정급"
+              ],
+              [
+                "개구리 얼굴 의사\nカエル顔の医者",
+                "AT 부활 확정급"
+              ],
+              [
+                "토우마 & 인덱스\n当麻＆インデックス",
+                "홀수 설정 시사"
+              ],
+              [
+                "미코토 & 쿠로코\n美琴＆黒子",
+                "짝수 설정 시사"
+              ],
+              [
+                "액셀러레이터 & 라스트 오더\n一方通行（アクセラレータ） ＆打ち止め（ラストオーダー）",
+                "고설정 시사 [약]"
+              ],
+              [
+                "액셀러레이터 & 미사카 워스트\n一方通行（アクセラレータ） ＆番外個体（ミサカワースト）",
+                "고설정 시사 [중]"
+              ],
+              [
+                "아리사 & 샤토아우라\nアリサ＆シャットアウラ",
+                "짝수 설정 확정급"
+              ],
+              [
+                "우이하루 & 미코토\n初春＆美琴",
+                "설정4 이상 확정급"
+              ],
+              [
+                "토우마 하렘\n当麻ハーレム",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-12.webp",
+            "caption": "아이템",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-13.webp",
+            "caption": "스쿨",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-14.webp",
+            "caption": "그룹",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-15.webp",
+            "caption": "개구리 얼굴 의사",
+            "width": 420,
+            "height": 194
+          }
+        ]
+      },
+      {
+        "title": "어떤 수치 가산·CZ 종료 시 PUSH 화면",
+        "tables": [
+          {
+            "caption": "종료 시 PUSH 화면 시사",
+            "columns": [
+              "테두리",
+              "캐릭터",
+              "어떤 수치 가산 행위 (플러스 액션)",
+              "CZ"
+            ],
+            "rows": [
+              [
+                "청 테두리\n青枠",
+                "우이하루",
+                "각 캐릭터의 기본",
+                "기본 [약]"
+              ],
+              [
+                "청 테두리\n青枠",
+                "쿠로코",
+                "각 캐릭터의 기본",
+                "기본 [중]"
+              ],
+              [
+                "청 테두리\n青枠",
+                "시스터즈",
+                "각 캐릭터의 기본",
+                "기본 [중]"
+              ],
+              [
+                "청 테두리\n青枠",
+                "히로인 5명",
+                "각 캐릭터의 기본",
+                "기본 [중]"
+              ],
+              [
+                "청 테두리\n青枠",
+                "토우마",
+                "각 캐릭터의 기본",
+                "기본 [중]"
+              ],
+              [
+                "황 테두리\n黄枠",
+                "2명",
+                "남은 300G 이내 시사 [약]",
+                "남은 300G 이내 시사 [약]"
+              ],
+              [
+                "황 테두리\n黄枠",
+                "3명",
+                "남은 300G 이내 시사 [중]",
+                "남은 300G 이내 시사 [중]"
+              ],
+              [
+                "녹 테두리\n緑枠",
+                "녹 테두리",
+                "남은 300G 이내 확정급",
+                "남은 300G 이내 확정급"
+              ],
+              [
+                "적 테두리\n赤枠",
+                "적 테두리",
+                "남은 100G 이내 확정급",
+                "남은 100G 이내 확정급"
+              ],
+              [
+                "금 테두리\n金枠",
+                "금 테두리",
+                "천장 도달 확정급",
+                "천장 도달 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-16.webp",
+            "caption": "청 테두리: 우이하루",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-17.webp",
+            "caption": "청 테두리: 쿠로코",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-18.webp",
+            "caption": "청 테두리: 시스터즈",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-19.webp",
+            "caption": "청 테두리: 히로인 5명",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-20.webp",
+            "caption": "청 테두리: 토우마",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-21.webp",
+            "caption": "황 테두리: 2명",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-22.webp",
+            "caption": "황 테두리: 3명",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-23.webp",
+            "caption": "녹 테두리",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-24.webp",
+            "caption": "적 테두리",
+            "width": 420,
+            "height": 194
+          },
+          {
+            "url": "./assets/images/media/ending/l-toaru-index-2-25.webp",
+            "caption": "금 테두리",
+            "width": 420,
+            "height": 194
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5053"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

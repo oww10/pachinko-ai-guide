@@ -481,5 +481,109 @@
       ],
       "loopNote": "천국 선택률은 설정 1 21.9% ~ 설정 6 31.6%. ST 駆け抜け 후 천장은 스루 2회로 단축"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "보너스·ST 종료 화면의 모드 시사",
+        "tables": [
+          {
+            "caption": "종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "왼쪽을 보는 렌\nレン左向き",
+                "보너스 종료 시 기본"
+              ],
+              [
+                "오른쪽을 보는 렌\nレン右向き",
+                "SJ 종료 시 기본"
+              ],
+              [
+                "정면의 렌\nレン正面",
+                "통상B 이상 시사"
+              ],
+              [
+                "후카지로 & 렌\nフカ次郎＆レン",
+                "천국 기대도 약 50%"
+              ],
+              [
+                "렌과 실루엣\nレンとシルエット",
+                "찬스A 이상 확정급"
+              ],
+              [
+                "렌 클로즈업\nレンアップ",
+                "천국 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-sao-ggo-1.webp",
+            "caption": "모드 시사 계열 종료 화면 · 왼쪽을 보는 렌",
+            "width": 420,
+            "height": 181
+          },
+          {
+            "url": "./assets/images/media/ending/l-sao-ggo-2.webp",
+            "caption": "모드 시사 계열 종료 화면 · 오른쪽을 보는 렌",
+            "width": 420,
+            "height": 181
+          },
+          {
+            "url": "./assets/images/media/ending/l-sao-ggo-3.webp",
+            "caption": "모드 시사 계열 종료 화면 · 정면의 렌",
+            "width": 420,
+            "height": 181
+          },
+          {
+            "url": "./assets/images/media/ending/l-sao-ggo-4.webp",
+            "caption": "모드 시사 계열 종료 화면 · 후카지로 & 렌",
+            "width": 420,
+            "height": 181
+          },
+          {
+            "url": "./assets/images/media/ending/l-sao-ggo-5.webp",
+            "caption": "모드 시사 계열 종료 화면 · 렌과 실루엣",
+            "width": 420,
+            "height": 181
+          },
+          {
+            "url": "./assets/images/media/ending/l-sao-ggo-6.webp",
+            "caption": "모드 시사 계열 종료 화면 · 렌 클로즈업",
+            "width": 420,
+            "height": 181
+          },
+          {
+            "url": "./assets/images/media/ending/l-sao-ggo-7.webp",
+            "caption": "보너스에서 보상 획득 시 종료 화면 · 찬스 고지",
+            "width": 420,
+            "height": 181
+          },
+          {
+            "url": "./assets/images/media/ending/l-sao-ggo-8.webp",
+            "caption": "보너스에서 보상 획득 시 종료 화면 · 언제든 고지",
+            "width": 420,
+            "height": 181
+          },
+          {
+            "url": "./assets/images/media/ending/l-sao-ggo-9.webp",
+            "caption": "보너스에서 보상 획득 시 종료 화면 · 후고지",
+            "width": 420,
+            "height": 181
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5073"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

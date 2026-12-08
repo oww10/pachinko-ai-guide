@@ -460,5 +460,153 @@
       ],
       "loopNote": "상위 AT 종료 후 20G 엔딩을 거쳐 100G+α 引き戻し 상태(3주기 이내 CZ 농후)"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "AT 종료 화면",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "캐릭터",
+              "시사"
+            ],
+            "rows": [
+              [
+                "아무도 없음\n誰もいない",
+                "기본"
+              ],
+              [
+                "시류·효가·슌 (3명)\n紫龍・氷河・瞬（3人）",
+                "홀수 설정 시사"
+              ],
+              [
+                "시류·효가·슌·세이야 (4명)\n紫龍・氷河・瞬・星矢（4人）",
+                "짝수 설정 시사"
+              ],
+              [
+                "시류·효가·슌·세이야·잇키 (5명)\n紫龍・氷河・瞬・星矢・一輝（5人）",
+                "고설정 시사 [강]"
+              ],
+              [
+                "잇키\n一輝",
+                "부활 확정급"
+              ],
+              [
+                "달리는 청동 세인트들\n走る青銅聖闘士達",
+                "고설정 시사"
+              ],
+              [
+                "마린 & 샤이나\nマリン＆シャイナ",
+                "설정4 이상 확정급"
+              ],
+              [
+                "사오리\n沙織",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-seiya-ougon-1.webp",
+            "caption": "아무도 없음",
+            "width": 420,
+            "height": 186
+          },
+          {
+            "url": "./assets/images/media/ending/l-seiya-ougon-2.webp",
+            "caption": "시류·효가·슌",
+            "width": 420,
+            "height": 186
+          },
+          {
+            "url": "./assets/images/media/ending/l-seiya-ougon-3.webp",
+            "caption": "시류·효가·슌·세이야",
+            "width": 420,
+            "height": 186
+          },
+          {
+            "url": "./assets/images/media/ending/l-seiya-ougon-4.webp",
+            "caption": "시류·효가·슌·세이야·잇키",
+            "width": 420,
+            "height": 186
+          },
+          {
+            "url": "./assets/images/media/ending/l-seiya-ougon-5.webp",
+            "caption": "잇키",
+            "width": 420,
+            "height": 186
+          },
+          {
+            "url": "./assets/images/media/ending/l-seiya-ougon-6.webp",
+            "caption": "달리는 청동 세인트들",
+            "width": 420,
+            "height": 186
+          },
+          {
+            "url": "./assets/images/media/ending/l-seiya-ougon-7.webp",
+            "caption": "마린 & 샤이나",
+            "width": 420,
+            "height": 186
+          },
+          {
+            "url": "./assets/images/media/ending/l-seiya-ougon-8.webp",
+            "caption": "사오리",
+            "width": 420,
+            "height": 186
+          }
+        ]
+      },
+      {
+        "title": "쿠지럭키 트로피",
+        "tables": [
+          {
+            "caption": "쿠지럭키 트로피 시사",
+            "columns": [
+              "색",
+              "시사"
+            ],
+            "rows": [
+              [
+                "동",
+                "설정2 이상 확정급"
+              ],
+              [
+                "은",
+                "설정3 이상 확정급"
+              ],
+              [
+                "금",
+                "설정4 이상 확정급"
+              ],
+              [
+                "흰동가리 무늬",
+                "설정5 이상 확정급"
+              ],
+              [
+                "무지개",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-seiya-ougon-9.webp",
+            "caption": "쿠지럭키 트로피",
+            "width": 420,
+            "height": 97
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5104"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

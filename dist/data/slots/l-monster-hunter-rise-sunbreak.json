@@ -501,5 +501,284 @@
     "status": "needs-review",
     "checkedAt": "2026-11-24",
     "needsReviewFields": ["modelCode", "releaseDate", "settings", "slot.baseGames", "slot.czEntry", "slot.czBreakRate", "slot.czCeiling", "slot.atCeiling", "slot.resetCeiling", "analysis"]
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "AT 종료 화면",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "제이\nジェイ",
+                "홀수 설정 시사"
+              ],
+              [
+                "아를로\nアルロー",
+                "홀수 설정 시사"
+              ],
+              [
+                "갈레아스\nガレアス",
+                "홀수 설정 시사"
+              ],
+              [
+                "론디네\nロンディーネ",
+                "짝수 설정 시사"
+              ],
+              [
+                "루치카\nルーチカ",
+                "짝수 설정 시사"
+              ],
+              [
+                "피오레네 & 동반 아이루\nフィオレーネ＆オトモアイルー",
+                "고설정 시사 [약]"
+              ],
+              [
+                "칫체 & 동반 아이루 & 가루크\nチッチェ＆オトモアイルー＆ガルク",
+                "고설정 시사 [강]"
+              ],
+              [
+                "피오레네 & 론디네\nフィオレーネ＆ロンディーネ",
+                "설정2 부정"
+              ],
+              [
+                "제이 & 아를로 & 갈레아스\nジェイ＆アルロー＆ガレアス",
+                "설정3 부정"
+              ],
+              [
+                "히노에 & 미노토\nヒノエ＆ミノト",
+                "설정2 이상 확정급"
+              ],
+              [
+                "전원 집합\n全員集合",
+                "설정5 이상 확정급"
+              ],
+              [
+                "엔터 라이온\nエンタライオン",
+                "설정6 확정급"
+              ]
+            ]
+          },
+          {
+            "caption": "고설정 시사 출현율",
+            "columns": [
+              "설정",
+              "피오레네 & 동반 아이루",
+              "칫체 & 동반 아이루 & 가루크"
+            ],
+            "rows": [
+              [
+                "1",
+                "5.0%",
+                "0.5%"
+              ],
+              [
+                "2",
+                "5.0%",
+                "1.0%"
+              ],
+              [
+                "3",
+                "5.0%",
+                "2.0%"
+              ],
+              [
+                "4",
+                "10.0%",
+                "3.3%"
+              ],
+              [
+                "5",
+                "10.0%",
+                "3.9%"
+              ],
+              [
+                "6",
+                "10.0%",
+                "5.0%"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-1.webp",
+            "caption": "제이",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-2.webp",
+            "caption": "아를로",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-3.webp",
+            "caption": "갈레아스",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-4.webp",
+            "caption": "론디네",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-5.webp",
+            "caption": "루치카",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-6.webp",
+            "caption": "피오레네 & 동반 아이루",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-7.webp",
+            "caption": "칫체 & 동반 아이루 & 가루크",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-8.webp",
+            "caption": "피오레네 & 론디네",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-9.webp",
+            "caption": "제이 & 아를로 & 갈레아스",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-10.webp",
+            "caption": "히노에 & 미노토",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-11.webp",
+            "caption": "전원 집합",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-12.webp",
+            "caption": "엔터 라이온",
+            "width": 420,
+            "height": 236
+          }
+        ]
+      },
+      {
+        "title": "엔터 트로피",
+        "tables": [
+          {
+            "caption": "엔터 트로피 시사",
+            "columns": [
+              "색",
+              "시사"
+            ],
+            "rows": [
+              [
+                "동",
+                "설정2 이상 확정급"
+              ],
+              [
+                "은",
+                "설정3 이상 확정급"
+              ],
+              [
+                "금",
+                "설정4 이상 확정급"
+              ],
+              [
+                "단풍 무늬",
+                "설정5 이상 확정급"
+              ],
+              [
+                "무지개",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-13.webp",
+            "caption": "엔터 트로피",
+            "width": 420,
+            "height": 239
+          }
+        ]
+      },
+      {
+        "title": "CZ 종료 시 다음 BZ 레벨 시사",
+        "tables": [
+          {
+            "caption": "퀘스트·아이루 복권 종료 시 히든 버튼",
+            "columns": [
+              "순서",
+              "브레이크 존 후 퀘스트 실패 시 또는 아이루 복권 실패 시 PUSH 버튼을 누름"
+            ],
+            "rows": [
+              [
+                "효과\n効果",
+                "스피커 램프 색으로 다음 BZ 레벨을 시사"
+              ]
+            ]
+          },
+          {
+            "caption": " — 램프 색별 시사",
+            "columns": [
+              "램프 색",
+              "시사"
+            ],
+            "rows": [
+              [
+                "청",
+                "기본"
+              ],
+              [
+                "황",
+                "다음 HI 이상 기대도 상승"
+              ],
+              [
+                "녹",
+                "다음 HI 이상 확정급"
+              ],
+              [
+                "적",
+                "다음 SP 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-monster-hunter-rise-sunbreak-14.webp",
+            "caption": "CZ 종료 시 다음 BZ 레벨 시사",
+            "width": 420,
+            "height": 401
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5095"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

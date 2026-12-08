@@ -675,5 +675,225 @@
       ],
       "loopNote": "천장은 보너스간 950pt+α(약 600G). 설정 변경 후에는 600~699pt+α(약 400G)로 단축. 천장 보너스는 AT 확정이 아님"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "빅 보너스 종료 화면",
+        "tables": [
+          {
+            "caption": "빅 보너스 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "악곡 대응 화면\n楽曲対応画面",
+                "기본"
+              ],
+              [
+                "이로하 & 펠리시아\nいろは＆フェリシア",
+                "설정3·5·6 시사"
+              ],
+              [
+                "이로하 & 사나\nいろは＆さな",
+                "설정2·4·6 시사"
+              ],
+              [
+                "이로하 & 야치요 & 츠루노\nいろは＆やちよ＆鶴乃",
+                "고설정 시사 [약]"
+              ],
+              [
+                "이로하 & 야치요 & 모모코 팀\nいろは＆やちよ＆ももこチーム",
+                "고설정 시사 [강]"
+              ],
+              [
+                "미카즈키장 바캉스\nみかづき荘バケーション",
+                "설정2 이상 확정급"
+              ],
+              [
+                "2nd Season 키비주얼\n2nd Season キービジュアル",
+                "설정4 이상 확정급"
+              ],
+              [
+                "1st Season 키비주얼\n1st Season キービジュアル",
+                "설정5 이상 확정급"
+              ],
+              [
+                "작은 큐베\n小さいキュゥベえ",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-magireco-1.webp",
+            "caption": "악곡 대응 화면",
+            "width": 420,
+            "height": 301
+          },
+          {
+            "url": "./assets/images/media/ending/l-magireco-2.webp",
+            "caption": "이로하 & 펠리시아",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-magireco-3.webp",
+            "caption": "이로하 & 사나",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-magireco-4.webp",
+            "caption": "이로하 & 야치요 & 츠루노",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-magireco-5.webp",
+            "caption": "이로하 & 야치요 & 모모코 팀",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-magireco-6.webp",
+            "caption": "미카즈키장 바캉스",
+            "width": 420,
+            "height": 230
+          },
+          {
+            "url": "./assets/images/media/ending/l-magireco-7.webp",
+            "caption": "2nd Season 키비주얼",
+            "width": 420,
+            "height": 230
+          },
+          {
+            "url": "./assets/images/media/ending/l-magireco-8.webp",
+            "caption": "1st Season 키비주얼",
+            "width": 420,
+            "height": 230
+          },
+          {
+            "url": "./assets/images/media/ending/l-magireco-9.webp",
+            "caption": "작은 큐베",
+            "width": 420,
+            "height": 230
+          }
+        ]
+      },
+      {
+        "title": "AT 종료 화면",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "배경\n背景",
+                "기본"
+              ],
+              [
+                "마기우스\nマギウス",
+                "설정3·5·6 시사"
+              ],
+              [
+                "팀 미카즈키장\nチームみかづき荘",
+                "설정2·4·6 시사"
+              ],
+              [
+                "마도카 & 이로하\nまどか＆いろは",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-magireco-10.webp",
+            "caption": "배경",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-magireco-11.webp",
+            "caption": "마기우스",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-magireco-12.webp",
+            "caption": "팀 미카즈키장",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-magireco-13.webp",
+            "caption": "마도카 & 이로하",
+            "width": 420,
+            "height": 236
+          }
+        ]
+      },
+      {
+        "title": "종료 화면에서 서브 액정 터치 시 보이스",
+        "tables": [
+          {
+            "caption": "보이스별 시사",
+            "columns": [
+              "보이스",
+              "AT 미당첨 시",
+              "AT 당첨 시"
+            ],
+            "rows": [
+              [
+                "운명을 바꾸고 싶다면~\n運命を 変えたいなら～",
+                "기본",
+                "기본"
+              ],
+              [
+                "이 마을에서 마법소녀는~\nこの町で 魔法少女は～",
+                "300pt 이내 시사",
+                "얕은 게임 수 시사"
+              ],
+              [
+                "언니한테는 아직 누군가를~\nお姉ちゃんには まだ誰かを～",
+                "깊은 포인트 가능성이 낮음",
+                "100G 이내 시사"
+              ],
+              [
+                "언니가 행복을~\nお姉ちゃんが 幸せを～",
+                "더 깊은 포인트 가능성이 낮음",
+                "100G 이내 시사 & 150G 이내 확정급"
+              ],
+              [
+                "기적이란~\n奇跡って～",
+                "300pt 이내 시사",
+                "50G 이내 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-magireco-14.webp",
+            "caption": "종료 화면에서 서브 액정 터치 시 보이스",
+            "width": 420,
+            "height": 171
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4745"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

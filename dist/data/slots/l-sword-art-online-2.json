@@ -415,5 +415,211 @@
     "status": "needs-review",
     "checkedAt": "2026-11-24",
     "needsReviewFields": ["modelCode", "releaseDate", "slot.baseGames", "slot.czEntry", "slot.czBreakRate", "slot.czCeiling", "slot.atCeiling", "slot.resetCeiling", "analysis"]
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "AT 종료 화면",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "키리토 & 시논\nキリト＆シノン",
+                "기본"
+              ],
+              [
+                "교복\n制服",
+                "홀수 설정 시사"
+              ],
+              [
+                "소파\nソファー",
+                "짝수 설정 시사"
+              ],
+              [
+                "나뭇잎 사이 햇살\n木漏れ日",
+                "고설정 시사"
+              ],
+              [
+                "여름 축제\n夏祭り",
+                "고설정 시사 [강]"
+              ],
+              [
+                "어린 시절\n幼少期",
+                "설정5 이상 찬스 (설정6보다 5의 가능성이 높음)"
+              ],
+              [
+                "Y셔츠\nYシャツ",
+                "설정2 이상 확정급"
+              ],
+              [
+                "목욕\nお風呂",
+                "설정3 이상 확정급"
+              ],
+              [
+                "수영복\n水着",
+                "설정4 이상 확정급"
+              ],
+              [
+                "파자마\nパジャマ",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-sword-art-online-2-1.webp",
+            "caption": "키리토 & 시논",
+            "width": 420,
+            "height": 191
+          },
+          {
+            "url": "./assets/images/media/ending/l-sword-art-online-2-2.webp",
+            "caption": "교복",
+            "width": 420,
+            "height": 191
+          },
+          {
+            "url": "./assets/images/media/ending/l-sword-art-online-2-3.webp",
+            "caption": "소파",
+            "width": 420,
+            "height": 191
+          },
+          {
+            "url": "./assets/images/media/ending/l-sword-art-online-2-4.webp",
+            "caption": "나뭇잎 사이 햇살",
+            "width": 420,
+            "height": 191
+          },
+          {
+            "url": "./assets/images/media/ending/l-sword-art-online-2-5.webp",
+            "caption": "여름 축제",
+            "width": 420,
+            "height": 191
+          },
+          {
+            "url": "./assets/images/media/ending/l-sword-art-online-2-6.webp",
+            "caption": "어린 시절",
+            "width": 420,
+            "height": 191
+          },
+          {
+            "url": "./assets/images/media/ending/l-sword-art-online-2-7.webp",
+            "caption": "Y셔츠",
+            "width": 420,
+            "height": 191
+          },
+          {
+            "url": "./assets/images/media/ending/l-sword-art-online-2-8.webp",
+            "caption": "목욕",
+            "width": 420,
+            "height": 191
+          },
+          {
+            "url": "./assets/images/media/ending/l-sword-art-online-2-9.webp",
+            "caption": "수영복",
+            "width": 420,
+            "height": 191
+          },
+          {
+            "url": "./assets/images/media/ending/l-sword-art-online-2-10.webp",
+            "caption": "파자마",
+            "width": 420,
+            "height": 191
+          }
+        ]
+      },
+      {
+        "title": "코판다 트로피",
+        "tables": [
+          {
+            "caption": "코판다 트로피 시사",
+            "columns": [
+              "색",
+              "시사"
+            ],
+            "rows": [
+              [
+                "동",
+                "설정2 이상 확정급"
+              ],
+              [
+                "은",
+                "설정3 이상 확정급"
+              ],
+              [
+                "금",
+                "설정4 이상 확정급"
+              ],
+              [
+                "번개 무늬",
+                "설정5 이상 확정급"
+              ],
+              [
+                "무지개",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-sword-art-online-2-11.webp",
+            "caption": "코판다 트로피",
+            "width": 420,
+            "height": 253
+          }
+        ]
+      },
+      {
+        "title": "AT 종료 화면 PUSH 보이스",
+        "tables": [
+          {
+            "caption": "PUSH 보이스",
+            "columns": [
+              "대사",
+              "램프 색"
+            ],
+            "rows": [
+              [
+                "믿고 있으니까......\n信じてるから......",
+                "백"
+              ],
+              [
+                "같이 힘내자...... 응\n一緒に頑張ろ......ね",
+                "청"
+              ],
+              [
+                "나랑 맞붙을 때까지 이겨서 올라와\n私とあたるまで勝ち上がって来なさいよ",
+                "황"
+              ],
+              [
+                "키리토...... 네가 강한 이유를 보여 줘\nキリト......あなたの強さの理由を見させてもらうわ",
+                "녹"
+              ],
+              [
+                "헤카트Ⅱ...... 부탁이야. 약한 나에게 힘을 빌려줘.\nへカートⅡ......お願い。弱い私に、力を貸して。",
+                "적"
+              ],
+              [
+                "LUK에 몰빵했어 너!? 그래서였구나...\nLUKガン上げなのあなた!?だからかぁ...",
+                "자"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5025"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

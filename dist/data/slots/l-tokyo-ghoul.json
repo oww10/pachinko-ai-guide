@@ -467,5 +467,287 @@
     "needsReviewFields": ["slot.baseGames", "slot.czEntry", "slot.czBreakRate", "analysis"],
     "lastReviewedAt": "2026-11-04",
     "reviewedBy": "Codex"
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "AT 종료 화면",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "카네키 켄\n金木研",
+                "기본"
+              ],
+              [
+                "아몬 코타로 & 마도 아키라\n亜門鋼太朗＆真戸暁",
+                "홀수 설정 시사"
+              ],
+              [
+                "스즈야 쥬조 & 시노하라 유키노리\n鈴屋什造＆篠原幸紀",
+                "짝수 설정 시사"
+              ],
+              [
+                "카미시로 리제\n神代利世",
+                "설정1 부정"
+              ],
+              [
+                "후에구치 히나미 & 료코\n笛口雛実＆笛口リョーコ",
+                "고설정 시사 [약]"
+              ],
+              [
+                "요모 & 이토리 & 우타\n四方蓮示＆イトリ＆ウタ",
+                "고설정 시사 [강]"
+              ],
+              [
+                "카네키 켄 & 키리시마 토카\n金木研＆霧嶋董香",
+                "설정4 이상 확정급"
+              ],
+              [
+                "안테이크 전원 집합\nあんていく全員集合",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-1.webp",
+            "caption": "카네키 켄",
+            "width": 420,
+            "height": 184
+          },
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-2.webp",
+            "caption": "아몬 코타로 & 마도 아키라",
+            "width": 420,
+            "height": 184
+          },
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-3.webp",
+            "caption": "스즈야 쥬조 & 시노하라 유키노리",
+            "width": 420,
+            "height": 184
+          },
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-4.webp",
+            "caption": "카미시로 리제",
+            "width": 420,
+            "height": 184
+          },
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-5.webp",
+            "caption": "후에구치 히나미 & 료코",
+            "width": 420,
+            "height": 184
+          },
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-6.webp",
+            "caption": "요모 & 이토리 & 우타",
+            "width": 420,
+            "height": 184
+          },
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-7.webp",
+            "caption": "카네키 켄 & 키리시마 토카",
+            "width": 420,
+            "height": 184
+          },
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-8.webp",
+            "caption": "안테이크 전원 집합",
+            "width": 420,
+            "height": 184
+          }
+        ]
+      },
+      {
+        "title": "나미짱 트로피",
+        "tables": [
+          {
+            "caption": "나미짱 트로피 시사",
+            "columns": [
+              "색",
+              "시사"
+            ],
+            "rows": [
+              [
+                "흑",
+                "다음 트로피 출현 확정급"
+              ],
+              [
+                "동",
+                "설정2 이상 확정급"
+              ],
+              [
+                "은",
+                "설정3 이상 확정급"
+              ],
+              [
+                "금",
+                "설정4 이상 확정급"
+              ],
+              [
+                "구울 무늬",
+                "설정5 이상 확정급"
+              ],
+              [
+                "무지개",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-9.webp",
+            "caption": "나미짱 트로피",
+            "width": 420,
+            "height": 239
+          }
+        ]
+      },
+      {
+        "title": "CZ 종료 화면 엔드 카드",
+        "tables": [
+          {
+            "caption": "CZ 종료 시 엔드 카드 시사",
+            "columns": [
+              "카드",
+              "시사"
+            ],
+            "rows": [
+              [
+                "스즈야 쥬조\n鈴屋什造",
+                "짝수 설정 확정급"
+              ],
+              [
+                "올빼미",
+                "설정4 이상 확정급"
+              ],
+              [
+                "아리마 키쇼\n有馬貴将",
+                "설정6 확정급"
+              ],
+              [
+                "그 외\nその他",
+                "모드 시사"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-10.webp",
+            "caption": "스즈야 쥬조",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-11.webp",
+            "caption": "올빼미",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-12.webp",
+            "caption": "아리마 키쇼",
+            "width": 420,
+            "height": 236
+          }
+        ]
+      },
+      {
+        "title": "CZ 종료 화면의 체류 모드 시사",
+        "tables": [
+          {
+            "caption": "CZ 종료 시 엔드 카드 시사",
+            "columns": [
+              "카드",
+              "시사"
+            ],
+            "rows": [
+              [
+                "카네키 켄 A\n金木研A",
+                "기본"
+              ],
+              [
+                "카네키 켄 B\n金木研B",
+                "기본"
+              ],
+              [
+                "키리시마 토카\n霧嶋董香",
+                "통상B 이상 시사"
+              ],
+              [
+                "후에구치 히나미\n笛口雛実",
+                "통상B 이상 시사"
+              ],
+              [
+                "아몬 코타로\n亜門鋼太朗",
+                "통상B 이상 확정급"
+              ],
+              [
+                "마도 쿠레오\n真戸呉緒",
+                "통상C 이상 확정급"
+              ],
+              [
+                "카네키 켄 (구울)\n金木研（喰種）",
+                "찬스 이상 확정급"
+              ],
+              [
+                "키리시마 토카 (구울)\n霧嶋董香（喰種）",
+                "찬스 이상 확정급"
+              ],
+              [
+                "츠키야마 슈\n月山習",
+                "천국 준비 이상 확정급"
+              ],
+              [
+                "카미시로 리제\n神代利世",
+                "천국 확정급"
+              ],
+              [
+                "스즈야 쥬조\n鈴屋什造",
+                "짝수 설정 확정급 (설정 시사)"
+              ],
+              [
+                "올빼미",
+                "설정4 이상 확정급 (설정 시사)"
+              ],
+              [
+                "아리마 키쇼\n有馬貴将",
+                "설정6 확정급 (설정 시사)"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-13.webp",
+            "caption": "CZ 종료 화면의 체류 모드 시사",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-tokyo-ghoul-14.webp",
+            "caption": "CZ 종료 화면의 체류 모드 시사",
+            "width": 253,
+            "height": 420
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4742"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

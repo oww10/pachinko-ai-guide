@@ -567,6 +567,34 @@ function customizationSection(machine) {
   return foldSection("연출 커스텀", body, { className: "fold-custom" });
 }
 
+function endScreenSection(machine) {
+  const screens = machine.endScreens;
+  if (!screens?.groups?.length) return "";
+  const body = `
+    ${screens.groups.map((group) => `
+      <div class="end-group">
+        <h4>${escapeHtml(group.title)}</h4>
+        ${(group.tables || []).map(analysisTable).join("")}
+        ${group.images?.length ? `
+          <div class="end-photos">
+            ${group.images.map((image) => `
+              <figure>
+                <a href="${escapeHtml(image.url)}" target="_blank" rel="noreferrer noopener">
+                  <img src="${escapeHtml(image.url)}" alt="${escapeHtml(`${machine.nameKo} ${image.caption}`)}" width="${Number(image.width)}" height="${Number(image.height)}" loading="lazy" decoding="async">
+                </a>
+                <figcaption>${escapeHtml(image.caption)}</figcaption>
+              </figure>
+            `).join("")}
+          </div>
+        ` : ""}
+      </div>
+    `).join("")}
+    ${screens.note ? `<p class="analysis-note">${escapeHtml(screens.note)}</p>` : ""}
+    <p class="analysis-sources">표·사진 출처: <a href="${escapeHtml(screens.source.url)}" target="_blank" rel="noreferrer noopener">${escapeHtml(screens.source.title)} ↗</a> (비공식 매체 정보) · ${escapeHtml(screens.checkedAt)} 확인</p>
+  `;
+  return foldSection("CZ·AT 종료 화면 시사", body, { className: "fold-end" });
+}
+
 function payoutRows(items) {
   return items.map((item) => `
     <tr>
@@ -789,6 +817,7 @@ function renderDetail(machine) {
       ${foldSection("게임 플로우 한눈에 보기", visualGameFlow(machine), { className: "fold-visual" })}
       ${foldSection("플레이 흐름", `<ol class="flow-list">${machine.gameFlow.map((step) => `<li>${escapeHtml(step)}</li>`).join("")}</ol>`)}
       ${customizationSection(machine)}
+      ${endScreenSection(machine)}
       ${hamariSection(machine)}
       ${analysisSections(machine)}
       ${isSlot ? "" : payoutTable("초기 당첨 배분", machine.payouts.initial)}

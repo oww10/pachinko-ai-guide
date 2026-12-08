@@ -470,5 +470,181 @@
     "needsReviewFields": ["slot.baseGames", "slot.czEntry", "slot.czBreakRate", "analysis"],
     "lastReviewedAt": "2026-11-05",
     "reviewedBy": "Codex"
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "AT·보너스 종료 화면",
+        "tables": [
+          {
+            "caption": "보너스·AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "신지\nシンジ",
+                "홀수 설정 시사"
+              ],
+              [
+                "레이\nレイ",
+                "짝수 설정 시사"
+              ],
+              [
+                "마리\nマリ",
+                "고설정 시사 [약]"
+              ],
+              [
+                "아스카\nアスカ",
+                "고설정 시사 [강]"
+              ],
+              [
+                "모스라\nモスラ",
+                "설정1·3 부정"
+              ],
+              [
+                "X성인 레이\nXレイ",
+                "설정2·4 부정"
+              ],
+              [
+                "레이 배경\nレイ背景",
+                "설정2 이상 확정급"
+              ],
+              [
+                "고질라 & 초호기\nゴジラ＆初号機",
+                "설정4 이상 확정급"
+              ],
+              [
+                "전원 집합\n全員集合",
+                "설정5 이상 확정급"
+              ],
+              [
+                "카오루\nカヲル",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-godzilla-vs-evangelion-2-1.webp",
+            "caption": "신지",
+            "width": 420,
+            "height": 336
+          },
+          {
+            "url": "./assets/images/media/ending/l-godzilla-vs-evangelion-2-2.webp",
+            "caption": "레이",
+            "width": 420,
+            "height": 336
+          },
+          {
+            "url": "./assets/images/media/ending/l-godzilla-vs-evangelion-2-3.webp",
+            "caption": "마리",
+            "width": 420,
+            "height": 336
+          },
+          {
+            "url": "./assets/images/media/ending/l-godzilla-vs-evangelion-2-4.webp",
+            "caption": "아스카",
+            "width": 420,
+            "height": 336
+          },
+          {
+            "url": "./assets/images/media/ending/l-godzilla-vs-evangelion-2-5.webp",
+            "caption": "모스라",
+            "width": 420,
+            "height": 336
+          },
+          {
+            "url": "./assets/images/media/ending/l-godzilla-vs-evangelion-2-6.webp",
+            "caption": "X성인 레이",
+            "width": 420,
+            "height": 336
+          },
+          {
+            "url": "./assets/images/media/ending/l-godzilla-vs-evangelion-2-7.webp",
+            "caption": "레이 배경",
+            "width": 420,
+            "height": 336
+          },
+          {
+            "url": "./assets/images/media/ending/l-godzilla-vs-evangelion-2-8.webp",
+            "caption": "고질라 & 초호기",
+            "width": 420,
+            "height": 336
+          },
+          {
+            "url": "./assets/images/media/ending/l-godzilla-vs-evangelion-2-9.webp",
+            "caption": "전원 집합",
+            "width": 420,
+            "height": 336
+          },
+          {
+            "url": "./assets/images/media/ending/l-godzilla-vs-evangelion-2-10.webp",
+            "caption": "카오루",
+            "width": 420,
+            "height": 336
+          }
+        ]
+      },
+      {
+        "title": "보너스·AT 종료 화면 PUSH 보이스",
+        "tables": [
+          {
+            "caption": "PUSH 보이스 시사",
+            "columns": [
+              "보이스",
+              "시사"
+            ],
+            "rows": [
+              [
+                "신지 「제가 가겠습니다, 저에게 맡겨 주세요」\nシンジ「僕が行きます 僕に任せてください」",
+                "기본"
+              ],
+              [
+                "마리 「분부대로… 공주님!」\nマリ「仰せの通りに…お姫様っ！」",
+                "약 66%로 보너스 간 천장 250G 이내"
+              ],
+              [
+                "아스카 「난 안 져!」\nアスカ「私は負けないっ！」",
+                "보너스 간 최심 천장 부정 + 약 50%로 보너스 간 천장 400G 이내"
+              ],
+              [
+                "레이 「너는 죽지 않아, 내가 지킬 테니까」\nレイ「あなたは死なないわ 私が守るもの」",
+                "AT 간 천장 750G 이내 확정급"
+              ],
+              [
+                "리츠코 「말도 안 돼!」\nリツコ「ありえないわ！」",
+                "다음 고질라 보너스 기대도 약 50%"
+              ],
+              [
+                "미사토 「기적을 기다리기보다 필사의 노력이야!」\nミサト「奇跡を待つより捨て身の努力よ！」",
+                "다음 고질라 보너스 확정급"
+              ],
+              [
+                "겐도 「초호기의 추가 각성을 서둘러야 한다」\nゲンドウ「初号機の更なる覚醒を急がねばならん」",
+                "AT 간 천장 250G 이내 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-godzilla-vs-evangelion-2-11.webp",
+            "caption": "보너스·AT 종료 화면 PUSH 보이스",
+            "width": 420,
+            "height": 309
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5119"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

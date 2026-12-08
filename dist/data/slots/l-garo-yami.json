@@ -484,5 +484,405 @@
       ],
       "loopNote": "AT 중 승리를 이어가면 보너스가 반복되고 상승으로 매수를 늘린다. AT 종료 후 111G+α까지 속행 권장"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "첫당첨 보너스 종료 화면 (금색이 되어라! 포함)",
+        "tables": [
+          {
+            "caption": "첫당첨 보너스 종료 화면 (금색이 되어라! 포함) 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "류가\n流牙",
+                "기본"
+              ],
+              [
+                "리안\n莉杏",
+                "짝수 설정 시사 [약]"
+              ],
+              [
+                "후다\n符礼",
+                "짝수 설정 시사 [중]"
+              ],
+              [
+                "리안 메이드 차림\n莉杏メイド姿",
+                "짝수 설정 시사 [강]"
+              ],
+              [
+                "엔호\n燕邦",
+                "고설정 시사 [약]"
+              ],
+              [
+                "리베라\nリベラ",
+                "고설정 시사 [중]"
+              ],
+              [
+                "손시\n尊士",
+                "고설정 시사 [강]"
+              ],
+              [
+                "마도 호러 집합 (손시·리베라·엔호)\n魔導ホラー集合（尊士・リベラ・燕邦）",
+                "설정2 이상 확정급"
+              ],
+              [
+                "마계기사 집합 (칠흑 가로·젠·가이)\n魔戒騎士集合（漆黒牙狼・漸・牙射）",
+                "설정4 이상 확정급"
+              ],
+              [
+                "금색 가로\n金色ガロ",
+                "설정6 확정급"
+              ],
+              [
+                "자루바\nザルバ",
+                "부활 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-1.webp",
+            "caption": "류가",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-2.webp",
+            "caption": "리안",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-3.webp",
+            "caption": "후다",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-4.webp",
+            "caption": "리안 메이드 차림",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-5.webp",
+            "caption": "엔호",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-6.webp",
+            "caption": "리베라",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-7.webp",
+            "caption": "손시",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-8.webp",
+            "caption": "마도 호러 집합",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-9.webp",
+            "caption": "마계기사 집합",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-10.webp",
+            "caption": "금색 가로",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-11.webp",
+            "caption": "자루바",
+            "width": 420,
+            "height": 236
+          }
+        ]
+      },
+      {
+        "title": "AT 종료 화면",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "가로\n牙狼",
+                "기본"
+              ],
+              [
+                "젠",
+                "짝수 설정 시사 [약]"
+              ],
+              [
+                "가이\n牙射",
+                "고설정 시사 [약]"
+              ],
+              [
+                "리안\n莉杏",
+                "설정2 이상 확정급"
+              ],
+              [
+                "마계기사 집합\n魔戒騎士集合",
+                "설정4 이상 확정급"
+              ],
+              [
+                "가로 야미\n牙狼闇",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-12.webp",
+            "caption": "가로",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-13.webp",
+            "caption": "젠",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-14.webp",
+            "caption": "가이",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-15.webp",
+            "caption": "리안",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-16.webp",
+            "caption": "마계기사 집합",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-17.webp",
+            "caption": "가로 야미",
+            "width": 420,
+            "height": 236
+          }
+        ]
+      },
+      {
+        "title": "첫당첨 보너스 종료 화면 PUSH 보이스",
+        "tables": [
+          {
+            "caption": "첫당첨 보너스 종료 화면 PUSH 보이스 시사",
+            "columns": [
+              "캐릭터",
+              "보이스",
+              "시사"
+            ],
+            "rows": [
+              [
+                "류가\n流牙",
+                "이 거리를 지켜 주지\nこの街を守ってやるさ",
+                "기본"
+              ],
+              [
+                "류가\n流牙",
+                "무슨 일이 일어날 것 같아\n何かが起こりそうだ",
+                "통상B 이상 확정급"
+              ],
+              [
+                "류가\n流牙",
+                "나는 황금기사, 가로의 칭호를 이은 자다!\n俺は黄金騎士、 牙狼の称号を受け継ぐ者だ！",
+                "다음 천국 확정급"
+              ],
+              [
+                "리안\n莉杏",
+                "뭔가 있을지도\n何かあるかも",
+                "통상D 이상 확정급"
+              ],
+              [
+                "리안\n莉杏",
+                "멋져~\n素敵ね～",
+                "다음 천국 확정급"
+              ],
+              [
+                "후다\n符礼",
+                "이제부터는 내가 너를 지킨다\nこれからは俺がお前を守る",
+                "통상C 이상 확정급"
+              ],
+              [
+                "후다\n符礼",
+                "희망의 빛을 꺼뜨리지 마\n希望の光を絶やすな",
+                "다음 천국 확정급"
+              ],
+              [
+                "젠",
+                "괜찮지 않겠습니까요\nよろしいんじゃねぇでしょうか",
+                "통상E 이상 확정급"
+              ],
+              [
+                "젠",
+                "호러는 전부 없앤다\nホラーは全て葬る",
+                "다음 천국 확정급"
+              ],
+              [
+                "가이\n牙射",
+                "구스가미류의 이름을 걸고\n楠神流の名に懸けて",
+                "복귀 모드 이상 확정급"
+              ],
+              [
+                "가이\n牙射",
+                "다 같이 간다!\n全員で行くぞ！",
+                "다음 천국 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-18.webp",
+            "caption": "첫당첨 보너스 종료 화면 PUSH 보이스",
+            "width": 420,
+            "height": 236
+          }
+        ]
+      },
+      {
+        "title": "금색이 되어라! 종료 화면 PUSH 보이스",
+        "tables": [
+          {
+            "caption": "금색이 되어라! 종료 화면 PUSH 보이스 시사",
+            "columns": [
+              "캐릭터",
+              "보이스",
+              "시사"
+            ],
+            "rows": [
+              [
+                "엔호\n燕邦",
+                "나는 힘을 얻었다\n私は力を得た",
+                "기본"
+              ],
+              [
+                "엔호\n燕邦",
+                "어리석은 마계기사여\n愚かなる魔戒騎士",
+                "복귀 기대도 상승"
+              ],
+              [
+                "리베라\nリベラ",
+                "너도 호러가 될래?\nあなたもホラーになる？",
+                "기본"
+              ],
+              [
+                "리베라\nリベラ",
+                "정의는 지키는 게 아니야, 만드는 거야\n正義は守るものじゃない、 作るものよ",
+                "복귀 기대도 상승"
+              ],
+              [
+                "손시\n尊士",
+                "황금기사도 땅에 떨어졌군\n黄金騎士も地に落ちたものだな",
+                "기본"
+              ],
+              [
+                "손시\n尊士",
+                "잘 가라, 황금기사여\nさらば、黄金騎士よ",
+                "복귀 기대도 상승"
+              ],
+              [
+                "도세이\n滔星",
+                "이 땅은 이제부터 마도 호러의 성지가 된다\nこの地はこれから 魔導ホラーの聖地となる",
+                "복귀 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-19.webp",
+            "caption": "금색이 되어라! 종료 화면 PUSH 보이스",
+            "width": 420,
+            "height": 230
+          }
+        ]
+      },
+      {
+        "title": "톤톤 트로피",
+        "tables": [
+          {
+            "caption": "톤톤 트로피 시사",
+            "columns": [
+              "색",
+              "시사"
+            ],
+            "rows": [
+              [
+                "동",
+                "설정2 이상 확정급"
+              ],
+              [
+                "은",
+                "설정3 이상 확정급"
+              ],
+              [
+                "금",
+                "설정4 이상 확정급"
+              ],
+              [
+                "산세이 무늬",
+                "설정5 이상 확정급"
+              ],
+              [
+                "무지개",
+                "설정6 확정급"
+              ],
+              [
+                "흑",
+                "다음 종료 화면에서 동 트로피 이상 출현"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-20.webp",
+            "caption": "톤톤 트로피",
+            "width": 420,
+            "height": 236
+          },
+          {
+            "url": "./assets/images/media/ending/l-garo-yami-21.webp",
+            "caption": "톤톤 트로피",
+            "width": 420,
+            "height": 313
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5121"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

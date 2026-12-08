@@ -644,5 +644,301 @@
       ],
       "loopNote": "천장은 최대 6주기·CZ간 999G·AT/보너스간 1500G. 설정 변경 후에는 3주기·1000G로 단축"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "CZ·보너스 종료 화면",
+        "tables": [
+          {
+            "caption": "종료 화면 시사",
+            "columns": [
+              "패턴",
+              "시사"
+            ],
+            "rows": [
+              [
+                "백",
+                "기본"
+              ],
+              [
+                "청①\n青①",
+                "홀수 & 고설정 시사 [약]"
+              ],
+              [
+                "청②\n青②",
+                "짝수 설정 시사"
+              ],
+              [
+                "적①\n赤①",
+                "고설정 시사 [약]"
+              ],
+              [
+                "적②\n赤②",
+                "고설정 시사 [강]"
+              ],
+              [
+                "자",
+                "설정2 이상 확정급"
+              ],
+              [
+                "은",
+                "설정4 이상 확정급"
+              ],
+              [
+                "금",
+                "설정6 확정급"
+              ]
+            ]
+          },
+          {
+            "caption": "종료 화면 출현 비율",
+            "columns": [
+              "색",
+              "설정1",
+              "설정2",
+              "설정4",
+              "설정5",
+              "설정6"
+            ],
+            "rows": [
+              [
+                "백",
+                "약 74%",
+                "약 65%",
+                "약 60%",
+                "약 60%",
+                "약 60%"
+              ],
+              [
+                "청①",
+                "약 8%",
+                "약 5%",
+                "약 5%",
+                "약 10%",
+                "약 5%"
+              ],
+              [
+                "청②",
+                "약 8%",
+                "약 10%",
+                "약 10%",
+                "약 5%",
+                "약 10%"
+              ],
+              [
+                "적①",
+                "약 7%",
+                "약 7%",
+                "약 9%",
+                "약 9%",
+                "약 9%"
+              ],
+              [
+                "적②",
+                "약 3%",
+                "약 3%",
+                "약 6%",
+                "약 6%",
+                "약 6%"
+              ],
+              [
+                "자",
+                "－",
+                "약 10%",
+                "약 8%",
+                "약 8%",
+                "약 7%"
+              ],
+              [
+                "은",
+                "－",
+                "－",
+                "약 2%",
+                "약 2%",
+                "약 2%"
+              ],
+              [
+                "금",
+                "－",
+                "－",
+                "－",
+                "－",
+                "약 1%"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-valvrave-2-1.webp",
+            "caption": "백",
+            "width": 420,
+            "height": 196
+          },
+          {
+            "url": "./assets/images/media/ending/l-valvrave-2-2.webp",
+            "caption": "청①",
+            "width": 420,
+            "height": 196
+          },
+          {
+            "url": "./assets/images/media/ending/l-valvrave-2-3.webp",
+            "caption": "청②",
+            "width": 420,
+            "height": 196
+          },
+          {
+            "url": "./assets/images/media/ending/l-valvrave-2-4.webp",
+            "caption": "적①",
+            "width": 420,
+            "height": 196
+          },
+          {
+            "url": "./assets/images/media/ending/l-valvrave-2-5.webp",
+            "caption": "적②",
+            "width": 420,
+            "height": 196
+          },
+          {
+            "url": "./assets/images/media/ending/l-valvrave-2-6.webp",
+            "caption": "자",
+            "width": 420,
+            "height": 196
+          },
+          {
+            "url": "./assets/images/media/ending/l-valvrave-2-7.webp",
+            "caption": "은",
+            "width": 420,
+            "height": 196
+          },
+          {
+            "url": "./assets/images/media/ending/l-valvrave-2-8.webp",
+            "caption": "금",
+            "width": 420,
+            "height": 196
+          }
+        ]
+      },
+      {
+        "title": "AT 종료 화면 배경",
+        "tables": [
+          {
+            "caption": "AT(하라키리 챌린지) 종료 화면 배경별 시사",
+            "columns": [
+              "패턴",
+              "시사"
+            ],
+            "rows": [
+              [
+                "콕핏만\nコクピットのみ",
+                "기본"
+              ],
+              [
+                "디스플레이\nディスプレイ",
+                "설정6 확정급"
+              ]
+            ]
+          },
+          {
+            "caption": "AT 종료 화면 출현 비율",
+            "columns": [
+              "설정",
+              "콕핏만",
+              "디스플레이"
+            ],
+            "rows": [
+              [
+                "1",
+                "100%",
+                "－"
+              ],
+              [
+                "2",
+                "100%",
+                "－"
+              ],
+              [
+                "4",
+                "100%",
+                "－"
+              ],
+              [
+                "5",
+                "100%",
+                "－"
+              ],
+              [
+                "6",
+                "약 99%",
+                "약 1%"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-valvrave-2-9.webp",
+            "caption": "콕핏 배경만",
+            "width": 420,
+            "height": 317
+          },
+          {
+            "url": "./assets/images/media/ending/l-valvrave-2-10.webp",
+            "caption": "디스플레이 배경",
+            "width": 420,
+            "height": 310
+          }
+        ]
+      },
+      {
+        "title": "종료 시 PUSH 보이스",
+        "tables": [
+          {
+            "caption": "PUSH 보이스별 시사",
+            "columns": [
+              "보이스 (캐릭터)",
+              "시사"
+            ],
+            "rows": [
+              [
+                "지금의 우리에겐 이게 최선입니다 (하루토)\n今の僕たちにはこれが精一杯です（ハルト）",
+                "기본"
+              ],
+              [
+                "너치고는 적절한 판단이군 (엘엘프)\nお前にしては適切な判断だ（エルエルフ）",
+                "약 50%가 통상B 이상"
+              ],
+              [
+                "나는 괴물 같은 게 아니야! (하루토)\n僕は化け物なんかじゃない！（ハルト）",
+                "약 80%가 통상B 이상"
+              ],
+              [
+                "나이~스 (쇼코)\nナーーイス（ショーコ）",
+                "해당 또는 다음 주기 당첨 기대도 약 66%"
+              ],
+              [
+                "내가 나를 모르겠어 (마리에)\n自分で自分がわからない（マリエ）",
+                "해당 또는 다음 주기 당첨 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-valvrave-2-11.webp",
+            "caption": "종료 시 PUSH 보이스",
+            "width": 420,
+            "height": 320
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4885"
+    },
+    "checkedAt": "2026-12-08"
   }
 }
