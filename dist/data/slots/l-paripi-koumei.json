@@ -542,5 +542,193 @@
       ],
       "loopNote": "천장은 보너스간 1009G(설정 변경·駆け抜け 후 428G)와 20주기째. 엔딩 후 천하태평으로의 길을 거쳐 상위 ST 또는 究極孔明"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "ST 종료 화면",
+        "tables": [
+          {
+            "caption": "ST 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "BB 라운지\nBBラウンジ",
+                "기본 1"
+              ],
+              [
+                "에이코 & 공명 (청)\n英子と孔明青",
+                "기본 2"
+              ],
+              [
+                "에이코 & 공명 (황)\n英子と孔明黄",
+                "기본 3"
+              ],
+              [
+                "조운의 환영\n趙雲の幻影",
+                "짝수 설정 시사 [약]"
+              ],
+              [
+                "강유의 환영\n姜維の幻影",
+                "짝수 설정 시사 [강]"
+              ],
+              [
+                "저녁의 에이코\n英子夕方",
+                "고설정 시사 [약]"
+              ],
+              [
+                "밤의 에이코\n英子夜",
+                "고설정 시사 [강]"
+              ],
+              [
+                "에이코 & 적토마 쿵후\n英子と赤兎馬カンフー",
+                "설정2 이상 확정급"
+              ],
+              [
+                "주먹 맞대기\n拳を合わせる",
+                "설정3 이상 확정급"
+              ],
+              [
+                "에이코 & 나나미\n英子と七海",
+                "설정4 이상 확정급"
+              ],
+              [
+                "공명\n孔明",
+                "설정5 이상 확정급"
+              ],
+              [
+                "개구리\nカエル",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-1.webp",
+            "caption": "BB 라운지",
+            "width": 420,
+            "height": 233
+          },
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-2.webp",
+            "caption": "에이코 & 공명 (청)",
+            "width": 420,
+            "height": 232
+          },
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-3.webp",
+            "caption": "에이코 & 공명 (황)",
+            "width": 420,
+            "height": 233
+          },
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-4.webp",
+            "caption": "조운의 환영",
+            "width": 420,
+            "height": 233
+          },
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-5.webp",
+            "caption": "강유의 환영",
+            "width": 420,
+            "height": 233
+          },
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-6.webp",
+            "caption": "저녁의 에이코",
+            "width": 420,
+            "height": 232
+          },
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-7.webp",
+            "caption": "밤의 에이코",
+            "width": 420,
+            "height": 233
+          },
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-8.webp",
+            "caption": "에이코 & 적토마 쿵후",
+            "width": 420,
+            "height": 233
+          },
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-9.webp",
+            "caption": "주먹 맞대기",
+            "width": 420,
+            "height": 233
+          },
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-10.webp",
+            "caption": "에이코 & 나나미",
+            "width": 420,
+            "height": 233
+          },
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-11.webp",
+            "caption": "공명",
+            "width": 420,
+            "height": 233
+          },
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-12.webp",
+            "caption": "개구리",
+            "width": 420,
+            "height": 233
+          }
+        ]
+      },
+      {
+        "title": "케롯 트로피",
+        "tables": [
+          {
+            "caption": "케롯 트로피 시사",
+            "columns": [
+              "색",
+              "시사"
+            ],
+            "rows": [
+              [
+                "동",
+                "설정2 이상 확정급"
+              ],
+              [
+                "은",
+                "설정3 이상 확정급"
+              ],
+              [
+                "금",
+                "설정4 이상 확정급"
+              ],
+              [
+                "케롯 무늬",
+                "설정5 이상 확정급"
+              ],
+              [
+                "무지개",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-paripi-koumei-13.webp",
+            "caption": "케롯 트로피",
+            "width": 420,
+            "height": 216
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5057"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

@@ -437,5 +437,167 @@
       ],
       "loopNote": "ST 駆け抜け 후 보너스간 천장 699G+α로 단축. 설정1은 공개 값이 없어 설정 표에서 '—'"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "아오부타 저지 종료 화면",
+        "tables": [
+          {
+            "caption": "스탬프 시사",
+            "columns": [
+              "스탬프",
+              "시사"
+            ],
+            "rows": [
+              [
+                "사쿠타\n咲太",
+                "기본"
+              ],
+              [
+                "토모에\n朋絵",
+                "짝수 설정 시사"
+              ],
+              [
+                "노도카\nのどか",
+                "홀수 설정 시사"
+              ],
+              [
+                "리오\n理央",
+                "고설정 시사 [약]"
+              ],
+              [
+                "마이\n麻衣",
+                "고설정 시사 [강]"
+              ],
+              [
+                "吉(길)",
+                "설정3 이상 확정급"
+              ],
+              [
+                "良(양)",
+                "설정4 이상 확정급"
+              ],
+              [
+                "優(우)",
+                "설정5 이상 확정급"
+              ],
+              [
+                "極(극)",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-aobuta-1.webp",
+            "caption": "사쿠타",
+            "width": 420,
+            "height": 173
+          },
+          {
+            "url": "./assets/images/media/ending/l-aobuta-2.webp",
+            "caption": "토모에",
+            "width": 420,
+            "height": 173
+          },
+          {
+            "url": "./assets/images/media/ending/l-aobuta-3.webp",
+            "caption": "노도카",
+            "width": 420,
+            "height": 173
+          },
+          {
+            "url": "./assets/images/media/ending/l-aobuta-4.webp",
+            "caption": "리오",
+            "width": 420,
+            "height": 173
+          },
+          {
+            "url": "./assets/images/media/ending/l-aobuta-5.webp",
+            "caption": "마이",
+            "width": 420,
+            "height": 173
+          },
+          {
+            "url": "./assets/images/media/ending/l-aobuta-6.webp",
+            "caption": "카에데 · 吉(길) 스탬프",
+            "width": 420,
+            "height": 173
+          },
+          {
+            "url": "./assets/images/media/ending/l-aobuta-7.webp",
+            "caption": "쇼코 · 良(양) 스탬프",
+            "width": 420,
+            "height": 173
+          },
+          {
+            "url": "./assets/images/media/ending/l-aobuta-8.webp",
+            "caption": "바니 마이 · 優(우) 스탬프",
+            "width": 420,
+            "height": 173
+          },
+          {
+            "url": "./assets/images/media/ending/l-aobuta-9.webp",
+            "caption": "전원 집합 · 極(극) 스탬프",
+            "width": 420,
+            "height": 173
+          }
+        ]
+      },
+      {
+        "title": "드림 컬렉션 종료 화면 PUSH 보이스",
+        "tables": [
+          {
+            "caption": "드림 컬렉션 종료 화면 PUSH 보이스 시사",
+            "columns": [
+              "보이스",
+              "시사"
+            ],
+            "rows": [
+              [
+                "사쿠타 「힘내서 가보자」\n咲太「張り切っていくぞー」",
+                "기본"
+              ],
+              [
+                "사쿠타 「컨디션이 올라왔네!」\n咲太「調子があがって きたな！」",
+                "규정 포인트가 가깝다는 시사"
+              ],
+              [
+                "마이 「사쿠타가 나와의 미래를 골랐으면 해」\n麻衣「咲太には私との 未来を選んで欲しい」",
+                "남은 300pt 이하 찬스"
+              ],
+              [
+                "마이 「슬슬이려나?」\n麻衣「そろそろかしら？」",
+                "남은 300pt 이하 확정급"
+              ],
+              [
+                "카에데 「내일이 기대돼요! 내일이 기다려져요!」\nかえで「明日が楽しみです！ 明日が待ち遠しいです！」",
+                "남은 100pt 이하 확정급"
+              ],
+              [
+                "쇼코 「사람이 상식을 버릴 수 있는 건 꿈속뿐이니까요」\n翔子「人が常識を捨てられる のは夢の中だけですから」",
+                "21세트 완주 시가 아니면 규정 포인트 도달 + 쇼코 에피소드 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-aobuta-10.webp",
+            "caption": "드림 컬렉션 종료 화면 PUSH 보이스",
+            "width": 420,
+            "height": 173
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5064"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

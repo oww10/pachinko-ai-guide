@@ -131,6 +131,18 @@ export function validateMachineData(root) {
       } else if (machineType === 'pachinko') {
         warnings.push(`${label}: 연출 커스텀(customization) 없음`);
       }
+      const screens = machine.endScreens;
+      if (screens !== undefined) {
+        walkAssets(screens.groups, `${label}.endScreens.groups`);
+        const valid = Array.isArray(screens.groups) && screens.groups.length > 0
+          && screens.groups.every((group) => group?.title && (group.tables?.length || group.images?.length)
+            && (group.tables || []).every((table) => table?.caption && Array.isArray(table.columns) && table.rows?.length > 0
+              && table.rows.every((row) => Array.isArray(row) && row.length === table.columns.length)))
+          && screens.source?.title && screens.source?.url && screens.checkedAt;
+        if (!valid) errors.push(`${label}.endScreens: groups(title·tables 열 수 일치 또는 images)·source·checkedAt 필요`);
+      } else if (machineType === 'slot') {
+        warnings.push(`${label}: 종료 화면 시사(endScreens) 없음`);
+      }
       for (const field of ['keyStats', 'steps']) {
         const length = machine.visualGuide?.[field]?.length;
         if (length !== undefined && length !== 3) warnings.push(`${label}: ${field} ${length}개 (권장 3개)`);

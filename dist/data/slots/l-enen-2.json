@@ -585,5 +585,367 @@
       ],
       "loopNote": "천장은 통상 최대 850G+α·염염 루프간 2000G+α·함정 5회 스루. 설정 변경 후에는 650G+α·1500G+α로 단축"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "보너스 종료 화면",
+        "tables": [
+          {
+            "caption": "설정 시사 화면",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "A",
+                "기본"
+              ],
+              [
+                "B",
+                "고설정 시사"
+              ],
+              [
+                "C",
+                "고설정 시사 [강]"
+              ],
+              [
+                "D",
+                "설정4 이상 확정급"
+              ],
+              [
+                "E",
+                "설정5 이상 확정급"
+              ],
+              [
+                "F",
+                "설정6 확정급"
+              ]
+            ]
+          },
+          {
+            "caption": "보너스 종료 화면 배분 (비커스텀 시) — REG·액셀 보너스·잿불꽃 보너스 후",
+            "columns": [
+              "설정",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ],
+            "rows": [
+              [
+                "1",
+                "약 20%",
+                "약 3%",
+                "－",
+                "－",
+                "－"
+              ],
+              [
+                "2",
+                "약 22%",
+                "약 4%",
+                "－",
+                "－",
+                "－"
+              ],
+              [
+                "3",
+                "약 24%",
+                "약 5%",
+                "－",
+                "－",
+                "－"
+              ],
+              [
+                "4",
+                "약 26%",
+                "약 6%",
+                "약 5%",
+                "－",
+                "－"
+              ],
+              [
+                "5",
+                "약 28%",
+                "약 8%",
+                "약 3%",
+                "약 2%",
+                "－"
+              ],
+              [
+                "6",
+                "약 30%",
+                "약 9%",
+                "약 3%",
+                "약 2%",
+                "약 1%"
+              ]
+            ]
+          },
+          {
+            "caption": "엔엔 보너스 후",
+            "columns": [
+              "설정",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ],
+            "rows": [
+              [
+                "1",
+                "약 11%",
+                "약 3%",
+                "－",
+                "－",
+                "－"
+              ],
+              [
+                "2",
+                "약 12%",
+                "약 4%",
+                "－",
+                "－",
+                "－"
+              ],
+              [
+                "3",
+                "약 13%",
+                "약 4%",
+                "－",
+                "－",
+                "－"
+              ],
+              [
+                "4",
+                "약 14%",
+                "약 5%",
+                "약 5%",
+                "－",
+                "－"
+              ],
+              [
+                "5",
+                "약 16%",
+                "약 6%",
+                "약 3%",
+                "약 2%",
+                "－"
+              ],
+              [
+                "6",
+                "약 17%",
+                "약 7%",
+                "약 3%",
+                "약 2%",
+                "약 1%"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-enen-2-1.webp",
+            "caption": "설정 시사 A",
+            "width": 420,
+            "height": 264
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-2.webp",
+            "caption": "설정 시사 B",
+            "width": 420,
+            "height": 266
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-3.webp",
+            "caption": "설정 시사 C",
+            "width": 420,
+            "height": 266
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-4.webp",
+            "caption": "설정 시사 D",
+            "width": 420,
+            "height": 266
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-5.webp",
+            "caption": "설정 시사 E",
+            "width": 420,
+            "height": 280
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-6.webp",
+            "caption": "설정 시사 F",
+            "width": 420,
+            "height": 268
+          }
+        ]
+      },
+      {
+        "title": "보너스 종료 화면 시사",
+        "tables": [
+          {
+            "caption": "스톡 수 시사 화면",
+            "columns": [
+              "스톡 시사 화면",
+              "스톡 수"
+            ],
+            "rows": [
+              [
+                "A",
+                "남은 2개 이상 확정급"
+              ],
+              [
+                "B",
+                "남은 3개 이상 확정급"
+              ],
+              [
+                "C",
+                "남은 5개 이상 확정급"
+              ]
+            ]
+          },
+          {
+            "caption": "통상 모드 시사 화면",
+            "columns": [
+              "모드 시사 화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "1",
+                "모드B 이상 기대 큼"
+              ],
+              [
+                "2",
+                "모드D 이상 기대 큼"
+              ],
+              [
+                "3",
+                "모드E 기대 큼"
+              ]
+            ]
+          },
+          {
+            "caption": "설정 시사 화면",
+            "columns": [
+              "설정 시사 화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "A",
+                "기본"
+              ],
+              [
+                "B",
+                "고설정 시사"
+              ],
+              [
+                "C",
+                "고설정 시사 [강]"
+              ],
+              [
+                "D",
+                "설정4 이상 확정급"
+              ],
+              [
+                "E",
+                "설정5 이상 확정급"
+              ],
+              [
+                "F",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-enen-2-7.webp",
+            "caption": "스톡 시사 A",
+            "width": 420,
+            "height": 231
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-8.webp",
+            "caption": "스톡 시사 B",
+            "width": 420,
+            "height": 222
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-9.webp",
+            "caption": "스톡 시사 C",
+            "width": 420,
+            "height": 221
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-10.webp",
+            "caption": "모드 시사 1",
+            "width": 420,
+            "height": 264
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-11.webp",
+            "caption": "모드 시사 2",
+            "width": 420,
+            "height": 263
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-12.webp",
+            "caption": "모드 시사 3",
+            "width": 420,
+            "height": 266
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-13.webp",
+            "caption": "설정 시사 A",
+            "width": 420,
+            "height": 264
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-14.webp",
+            "caption": "설정 시사 B",
+            "width": 420,
+            "height": 266
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-15.webp",
+            "caption": "설정 시사 C",
+            "width": 420,
+            "height": 266
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-16.webp",
+            "caption": "설정 시사 D",
+            "width": 420,
+            "height": 266
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-17.webp",
+            "caption": "설정 시사 E",
+            "width": 420,
+            "height": 280
+          },
+          {
+            "url": "./assets/images/media/ending/l-enen-2-18.webp",
+            "caption": "설정 시사 F",
+            "width": 420,
+            "height": 268
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/4926"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

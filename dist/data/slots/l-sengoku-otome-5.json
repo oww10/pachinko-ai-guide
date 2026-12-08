@@ -438,5 +438,253 @@
       ],
       "loopNote": "AT 초당첨 시 일부는 전국소녀 보너스(30G)와 목욕 어택(8G·계속 약 80%)에 들어간다"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "출진 보너스 종료 화면",
+        "tables": [
+          {
+            "caption": "출진 보너스 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "可(가) 스탬프\n可スタンプ",
+                "설정2 이상 확정급"
+              ],
+              [
+                "吉(길) 스탬프\n吉スタンプ",
+                "설정3 이상 확정급"
+              ],
+              [
+                "良(양) 스탬프\n良スタンプ",
+                "설정4 이상 확정급"
+              ],
+              [
+                "優(우) 스탬프\n優スタンプ",
+                "설정5 이상 확정급"
+              ],
+              [
+                "極(극) 스탬프\n極スタンプ",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-1.webp",
+            "caption": "可(가) 스탬프",
+            "width": 420,
+            "height": 186
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-2.webp",
+            "caption": "吉(길) 스탬프",
+            "width": 420,
+            "height": 184
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-3.webp",
+            "caption": "良(양) 스탬프",
+            "width": 420,
+            "height": 186
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-4.webp",
+            "caption": "優(우) 스탬프",
+            "width": 420,
+            "height": 184
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-5.webp",
+            "caption": "極(극) 스탬프",
+            "width": 420,
+            "height": 186
+          }
+        ]
+      },
+      {
+        "title": "AT 종료 화면",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "노부나가\nノブナガ",
+                "기본"
+              ],
+              [
+                "마사무네 & 히데요시\nマサムネ＆ヒデヨシ",
+                "테이블B 이상 찬스"
+              ],
+              [
+                "모토나리 & 도세츠 & 소린\nモトナリ＆ ドウセツ＆ソウリン",
+                "테이블B 이상 찬스 + 1주기가 100G 이내 찬스"
+              ],
+              [
+                "적 집합\n敵集合",
+                "오토메 스트랩 모드: 요시테루 확정급"
+              ],
+              [
+                "이에야스 & 신겐 & 칸스케 & 요시모토\nイエヤス＆シンゲン ＆カンスケ＆ヨシモト",
+                "테이블B 이상 확정급, 테이블A라면 설정4 이상 확정급"
+              ],
+              [
+                "오토메 집합 A\n乙女集合A",
+                "천국 테이블 확정급, 천국이 부정되면 설정4 이상 확정급"
+              ],
+              [
+                "오토메 집합 B\n乙女集合B",
+                "천국 테이블 확정급 + 설정2 이상 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-6.webp",
+            "caption": "노부나가",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-7.webp",
+            "caption": "마사무네 & 히데요시",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-8.webp",
+            "caption": "모토나리 & 도세츠 & 소린",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-9.webp",
+            "caption": "적 집합",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-10.webp",
+            "caption": "이에야스 & 신겐 & 칸스케 & 요시모토",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-11.webp",
+            "caption": "오토메 집합 A",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-12.webp",
+            "caption": "오토메 집합 B",
+            "width": 420,
+            "height": 188
+          }
+        ]
+      },
+      {
+        "title": "AT 종료 화면 시사",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "노부나가\nノブナガ",
+                "기본"
+              ],
+              [
+                "마사무네 & 히데요시\nマサムネ＆ヒデヨシ",
+                "테이블B 이상 찬스"
+              ],
+              [
+                "모토나리 & 도세츠 & 소린\nモトナリ＆ ドウセツ＆ソウリン",
+                "테이블B 이상 찬스 + 1주기가 100G 이내 찬스"
+              ],
+              [
+                "적 집합\n敵集合",
+                "오토메 스트랩 모드: 요시테루 확정급"
+              ],
+              [
+                "이에야스 & 신겐 & 칸스케 & 요시모토\nイエヤス＆シンゲン ＆カンスケ＆ヨシモト",
+                "테이블B 이상 확정급, 테이블A라면 설정4 이상 확정급"
+              ],
+              [
+                "오토메 집합 A\n乙女集合A",
+                "천국 테이블 확정급, 천국이 부정되면 설정4 이상 확정급"
+              ],
+              [
+                "오토메 집합 B\n乙女集合B",
+                "천국 테이블 확정급 + 설정2 이상 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-13.webp",
+            "caption": "노부나가",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-14.webp",
+            "caption": "마사무네 & 히데요시",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-15.webp",
+            "caption": "모토나리 & 도세츠 & 소린",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-16.webp",
+            "caption": "적 집합",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-17.webp",
+            "caption": "이에야스 & 신겐 & 칸스케 & 요시모토",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-18.webp",
+            "caption": "오토메 집합 A",
+            "width": 420,
+            "height": 188
+          },
+          {
+            "url": "./assets/images/media/ending/l-sengoku-otome-5-19.webp",
+            "caption": "오토메 집합 B",
+            "width": 420,
+            "height": 188
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5009"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

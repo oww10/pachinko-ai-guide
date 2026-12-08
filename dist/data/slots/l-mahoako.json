@@ -482,5 +482,247 @@
       ],
       "loopNote": "AT간 천장 999G+α(설정 변경 시 799G+α). 보너스 당첨으로는 천장 G수가 리셋되지 않음"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "보너스 종료 화면",
+        "tables": [
+          {
+            "caption": "보너스 종료 화면 시사",
+            "columns": [
+              "테두리",
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "테두리 없음\n枠なし",
+                "테두리 없음",
+                "기본"
+              ],
+              [
+                "청 테두리\n青枠",
+                "에노르미타",
+                "홀수 설정 시사"
+              ],
+              [
+                "청 테두리\n青枠",
+                "트레스 마지아",
+                "짝수 설정 시사"
+              ],
+              [
+                "적 테두리\n赤枠",
+                "트레스 마지아",
+                "고설정 시사 [약]"
+              ],
+              [
+                "적 테두리\n赤枠",
+                "에노르미타",
+                "고설정 시사 [강]"
+              ],
+              [
+                "동 테두리\n銅枠",
+                "에노르미타",
+                "설정2 이상 확정급"
+              ],
+              [
+                "금 테두리\n金枠",
+                "트레스 마지아",
+                "설정4 이상 확정급"
+              ],
+              [
+                "금 테두리\n金枠",
+                "마지아 베제",
+                "설정5 이상 확정급"
+              ],
+              [
+                "무지개 테두리\n虹枠",
+                "트레스 마지아",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-mahoako-1.webp",
+            "caption": "테두리 없음 · 찬스 고지 시",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-2.webp",
+            "caption": "테두리 없음 · 완전 고지 시",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-3.webp",
+            "caption": "테두리 없음 · 후고지 시",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-4.webp",
+            "caption": "청 테두리: 에노르미타",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-5.webp",
+            "caption": "청 테두리: 트레스 마지아",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-6.webp",
+            "caption": "적 테두리: 트레스 마지아",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-7.webp",
+            "caption": "적 테두리: 에노르미타",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-8.webp",
+            "caption": "동 테두리: 에노르미타",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-9.webp",
+            "caption": "금 테두리: 트레스 마지아",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-10.webp",
+            "caption": "금 테두리: 마지아 베제",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-11.webp",
+            "caption": "무지개 테두리: 트레스 마지아",
+            "width": 420,
+            "height": 171
+          }
+        ]
+      },
+      {
+        "title": "AT 종료 화면 시사",
+        "tables": [
+          {
+            "caption": "AT 종료 화면·다음 백합 미터 MAX 시 보상 기대도",
+            "columns": [
+              "화면",
+              "보상 기대도"
+            ],
+            "rows": [
+              [
+                "에노르미타 사복\nエノルミータ私服",
+                "저"
+              ],
+              [
+                "우테나 + 베나리타\nうてな＋ヴェナリータ",
+                "중"
+              ],
+              [
+                "에노르미타 교복\nエノルミータ制服",
+                "강"
+              ],
+              [
+                "베나리타\nヴェナリータ",
+                "CZ 이상 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-mahoako-12.webp",
+            "caption": "에노르미타 사복",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-13.webp",
+            "caption": "우테나 + 베나리타",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-14.webp",
+            "caption": "에노르미타 교복",
+            "width": 420,
+            "height": 171
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-15.webp",
+            "caption": "베나리타",
+            "width": 420,
+            "height": 171
+          }
+        ]
+      },
+      {
+        "title": "긴짱 트로피",
+        "tables": [
+          {
+            "caption": "긴짱 트로피 시사",
+            "columns": [
+              "색",
+              "시사"
+            ],
+            "rows": [
+              [
+                "동",
+                "설정2 이상 확정급"
+              ],
+              [
+                "은",
+                "설정3 이상 확정급"
+              ],
+              [
+                "금",
+                "설정4 이상 확정급"
+              ],
+              [
+                "호랑이 무늬",
+                "설정5 이상 확정급"
+              ],
+              [
+                "무지개",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-mahoako-16.webp",
+            "caption": "긴짱 트로피",
+            "width": 420,
+            "height": 327
+          },
+          {
+            "url": "./assets/images/media/ending/l-mahoako-17.webp",
+            "caption": "긴짱 트로피",
+            "width": 420,
+            "height": 117
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5113"
+    },
+    "checkedAt": "2026-12-08"
   }
 }

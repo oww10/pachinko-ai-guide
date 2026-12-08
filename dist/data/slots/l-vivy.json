@@ -679,5 +679,207 @@
       ],
       "loopNote": "천장은 AT간 800G+α 또는 최대 6주기. 설정 변경 후에는 500G+α로 단축. 신작이라 설정별 일부 값은 조사 중"
     }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "AT 종료 화면",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "비비 & 에스텔라\nヴィヴィ＆エステラ",
+                "홀수 설정 시사"
+              ],
+              [
+                "비비: 해변\nヴィヴィ：ビーチ",
+                "짝수 설정 시사"
+              ],
+              [
+                "마츠모토 변형\nマツモト変形",
+                "짝수 설정 시사 [강]"
+              ],
+              [
+                "비비 & 마츠모토 ①\nヴィヴィ＆マツモト①",
+                "고설정 시사 [약]"
+              ],
+              [
+                "비비 & 마츠모토 ②\nヴィヴィ＆マツモト②",
+                "고설정 시사 [강]"
+              ],
+              [
+                "마츠모토\nマツモト",
+                "설정2 이상 확정급"
+              ],
+              [
+                "비비 정면\nヴィヴィ正面",
+                "설정4 이상 확정급"
+              ],
+              [
+                "미니 캐릭터 집합\nミニキャラ集合",
+                "설정5 이상 확정급"
+              ],
+              [
+                "전원 집합\n全員集合",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-vivy-1.webp",
+            "caption": "비비 & 에스텔라",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-2.webp",
+            "caption": "비비: 해변",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-3.webp",
+            "caption": "마츠모토 변형",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-4.webp",
+            "caption": "비비 & 마츠모토 ①",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-5.webp",
+            "caption": "비비 & 마츠모토 ②",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-6.webp",
+            "caption": "마츠모토",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-7.webp",
+            "caption": "비비 정면",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-8.webp",
+            "caption": "미니 캐릭터 집합",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-9.webp",
+            "caption": "전원 집합",
+            "width": 420,
+            "height": 185
+          }
+        ]
+      },
+      {
+        "title": "종료 시 카드 시사",
+        "tables": [
+          {
+            "caption": "카드별 시사",
+            "columns": [
+              "카드",
+              "시사"
+            ],
+            "rows": [
+              [
+                "백①\n白①",
+                "기본"
+              ],
+              [
+                "백②\n白②",
+                "통상B 시사"
+              ],
+              [
+                "청①\n青①",
+                "해당 주기 AT 기대도 약 50%"
+              ],
+              [
+                "청②\n青②",
+                "AT 당첨 시 오버드라이브 찬스"
+              ],
+              [
+                "적①\n赤①",
+                "해당 주기 AT 확정급"
+              ],
+              [
+                "적②\n赤②",
+                "AT 당첨 시 오버드라이브 확정급"
+              ],
+              [
+                "금",
+                "해당 주기 AT + 오버드라이브 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-vivy-10.webp",
+            "caption": "백①",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-11.webp",
+            "caption": "백②",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-12.webp",
+            "caption": "청①",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-13.webp",
+            "caption": "청②",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-14.webp",
+            "caption": "적①",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-15.webp",
+            "caption": "적②",
+            "width": 420,
+            "height": 185
+          },
+          {
+            "url": "./assets/images/media/ending/l-vivy-16.webp",
+            "caption": "금",
+            "width": 420,
+            "height": 185
+          }
+        ]
+      }
+    ],
+    "note": "여기에 없는 구간이나 화면의 시사는 이 출처에서 확인하지 못했습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5120"
+    },
+    "checkedAt": "2026-12-08"
   }
 }
