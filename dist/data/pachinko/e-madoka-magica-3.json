@@ -1,0 +1,313 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "e-madoka-magica-3",
+  "officialNameJa": "e 魔法少女まどか☆マギカ3 時間遡行〜始まりの願い〜",
+  "nameKo": "e 마법소녀 마도카☆마기카 3 시간역행 ~시작의 소원~",
+  "aliases": [
+    "まどマギ3",
+    "まどか☆マギカ",
+    "마도카 마기카",
+    "마마마",
+    "アルティメット超RUSH",
+    "ワルプルギスの夜"
+  ],
+  "modelCode": "e魔法少女まどか☆マギカ3LPM1",
+  "machineType": "pachinko",
+  "format": "e",
+  "maker": "京楽",
+  "brand": "京楽",
+  "releaseDate": "2026-03-02",
+  "probabilities": {
+    "base": "1/319.9",
+    "symbolHit": "1/319.9",
+    "charge": null,
+    "highState": null,
+    "rushHit": "1/82.4"
+  },
+  "rush": {
+    "nameJa": "アルティメット超RUSH",
+    "type": "ST(ラッキートリガー)",
+    "entryRatePercent": 70,
+    "totalEntryRatePercent": 70,
+    "continuationRatePercent": 80,
+    "spins": 130,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": [
+      "초당첨의 70%로 ST 돌입(LT 직행 1% 포함)",
+      "발푸르기스의 밤(ST 100회전, 실질 1/146.8)에서 당첨되면 LT 발동, 돌파율 약 50%",
+      "얼티밋 초 RUSH는 ST 130회전, 계속률 약 80%, 당첨의 75%가 약 3,000개"
+    ]
+  },
+  "payouts": {
+    "basis": "払い出し",
+    "initial": [
+      {
+        "label": "約1500個＋LT",
+        "payoutBalls": 1500,
+        "ratePercent": 1,
+        "destination": "アルティメット超RUSH",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約450個＋ST100",
+        "payoutBalls": 450,
+        "ratePercent": 69,
+        "destination": "ワルプルギスの夜",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約450個＋通常",
+        "payoutBalls": 450,
+        "ratePercent": 30,
+        "destination": "通常時(時短なし)",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "rush": [
+      {
+        "label": "約3000個",
+        "payoutBalls": 3000,
+        "ratePercent": 75,
+        "destination": "アルティメット超RUSH",
+        "confidence": "secondary",
+        "notes": []
+      },
+      {
+        "label": "約750個",
+        "payoutBalls": 750,
+        "ratePercent": 25,
+        "destination": "アルティメット超RUSH",
+        "confidence": "secondary",
+        "notes": []
+      }
+    ],
+    "extraTables": [
+      {
+        "title": "발푸르기스의 밤(ST 100회전) 중 배분",
+        "items": [
+          {
+            "label": "約1500個＋LT",
+            "payoutBalls": 1500,
+            "ratePercent": 100,
+            "destination": "アルティメット超RUSH",
+            "confidence": "secondary",
+            "notes": []
+          }
+        ]
+      }
+    ]
+  },
+  "border": {
+    "spinsPer1000Yen": 20.2,
+    "exchange": "4엔(등가·250개)",
+    "source": "p-town",
+    "condition": "전지원 중 출옥 증감 -5%, 통상 2,000회전(10시간) 기준",
+    "sourceUrl": "https://p-town.dmm.com/machines/4966",
+    "checkedAt": "2026-12-08"
+  },
+  "gameFlow": [
+    "초당첨의 70%로 ST 돌입(LT 직행 1% 포함)",
+    "발푸르기스의 밤(ST 100회전, 실질 1/146.8)에서 당첨되면 LT 발동, 돌파율 약 50%",
+    "얼티밋 초 RUSH는 ST 130회전, 계속률 약 80%, 당첨의 75%가 약 3,000개"
+  ],
+  "notes": [
+    "제조사 京楽 공식 사이트(kyoraku.co.jp)는 확인일에 응답하지 않았다. 값은 p-town 기재값(출처 구분 secondary)이며 게임 플로우 이미지도 p-town 것을 번역했다. 제조사 공식 값·공식 이미지가 아니다.",
+    "p-town 기본 스펙: 1/319.9(통상) · 1/146.8(ST 중 실질) · 1/82.4(LT 중 실질) · 상품구 1&1&1&4&5&1&15 · 대당첨 출옥 약 450·750·1,500·3,000개(지불·실질 획득) · 전동 서포트 0·100·130회. p-town 대당첨 비율 이미지(hit_rate.jpg)를 직접 판독했고 표마다 합계가 100%인 것을 확인했다.",
+    "보더 20.2회전/1,000엔(등가)은 p-town 산출값이며 전지원 중 출옥 증감 -5%, 통상 2,000회전 기준이다. 초당첨 1회당 기대 출옥은 3,969개(p-town 산출, 컴플리트 기능 미고려).",
+    "1,500개는 750개×2회, 3,000개는 750개×4회다. 카드의 계속률 80%와 회전수 130회는 LT(얼티밋 초 RUSH) 기준이고, 돌입률 70%는 그 앞 단계인 ST 돌입률이다.",
+    "기기 사진은 P-WORLD 기종 DB(ID 10429)에서 가져왔다. 한국어명 `e 마법소녀 마도카☆마기카 3 시간역행 ~시작의 소원~`과 작품·모드 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "title": "p-town 機種情報(スペック・ボーダー・大当り詳細)",
+      "url": "https://p-town.dmm.com/machines/4966",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 게임 플로우 이미지(flow.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4966/flow.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "p-town 대당첨 비율 이미지(hit_rate.jpg)",
+      "url": "https://cdn.p-town.dmm.com/machines/4966/hit_rate.jpg",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "title": "P-WORLD 기종 DB(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10429",
+      "type": "secondary",
+      "checkedAt": "2026-12-08"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "checkedAt": "2026-12-08",
+    "needsReviewFields": [
+      "nameKo",
+      "probabilities",
+      "payouts.initial",
+      "payouts.rush",
+      "rush.entryRatePercent",
+      "rush.continuationRatePercent"
+    ]
+  },
+  "visualGuide": {
+    "mainImage": {
+      "url": "./assets/images/official/madomagi3/machine.png",
+      "alt": "京楽 e 魔法少女まどか☆マギカ3 時間遡行〜始まりの願い〜 파칭코 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 DB",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10429"
+    },
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시부터 얼티밋 초 RUSH까지",
+        "url": "./assets/images/media/madomagi3/flow-ko.png",
+        "alt": "e 마법소녀 마도카☆마기카 3 시간역행 ~시작의 소원~ p-town 게임 플로우 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/4966"
+      }
+    ],
+    "keyStats": [
+      {
+        "value": "1/319.9",
+        "label": "통상시 대당첨"
+      },
+      {
+        "value": "70%",
+        "label": "ST 돌입"
+      },
+      {
+        "value": "80%",
+        "label": "LT 계속(약)"
+      }
+    ],
+    "distributionCharts": [
+      {
+        "title": "초기 당첨 배분",
+        "source": "initial",
+        "centerValue": "70%",
+        "centerLabel": "ST 돌입"
+      },
+      {
+        "title": "LT 중 배분",
+        "source": "rush",
+        "centerValue": "75%",
+        "centerLabel": "3000개"
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "e 마법소녀 마도카☆마기카 3 시간역행 ~시작의 소원~ 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "대당첨 1/319.9"
+      },
+      "initialConnector": "초당첨",
+      "initialAriaLabel": "초당첨 결과 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "69%",
+          "title": "약 450개 + ST",
+          "description": "마법소녀 BONUS 또는\n챌린지 성공",
+          "route": "→ 발푸르기스의 밤",
+          "tone": "rush"
+        },
+        {
+          "rate": "1%",
+          "title": "약 1,500개 + LT",
+          "description": "전회전 리치",
+          "route": "→ 얼티밋 초 RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "30%",
+          "title": "약 450개",
+          "description": "챌린지 실패",
+          "route": "→ 통상시",
+          "tone": "return"
+        }
+      ],
+      "mergeLabel": "우타 구간으로",
+      "rush": {
+        "eyebrow": "ST",
+        "title": "발푸르기스의 밤",
+        "detail": "ST 100회전 · 실질 1/146.8 · 돌파율 약 50%"
+      },
+      "rushConnector": "ST 100회전의 결과",
+      "rushAriaLabel": "발푸르기스의 밤 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "약 50%",
+          "title": "약 1,500개 + LT",
+          "description": "당첨",
+          "route": "→ 얼티밋 초 RUSH",
+          "tone": "premium"
+        },
+        {
+          "rate": "약 50%",
+          "title": "돌파 실패",
+          "description": "100회전 안에 당첨 없음",
+          "route": "→ 통상시",
+          "tone": "return"
+        }
+      ],
+      "secondaryConnector": "LT 발동",
+      "secondaryRush": {
+        "eyebrow": "LUCKY TRIGGER",
+        "title": "얼티밋 초 RUSH",
+        "detail": "ST 130회전 · 실질 1/82.4 · 계속률 약 80%"
+      },
+      "secondaryRushConnector": "LT 중 대당첨",
+      "secondaryAriaLabel": "LT 중 대당첨 결과 2가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "75%",
+          "title": "약 3,000개",
+          "description": "5R×4회",
+          "route": "↻ LT",
+          "tone": "premium"
+        },
+        {
+          "rate": "25%",
+          "title": "약 750개",
+          "description": "5R",
+          "route": "↻ LT",
+          "tone": "rush"
+        }
+      ],
+      "loopNote": "LT 중에는 대당첨할 때마다 ST 130회전이 다시 시작된다."
+    },
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "대당첨 노리기",
+        "description": "1/319.9의 대당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 02 · 초당첨",
+        "title": "70%로 ST",
+        "description": "ST 100회전의 발푸르기스의 밤에서 당첨을 노립니다."
+      },
+      {
+        "phase": "STEP 03 · RUSH",
+        "title": "얼티밋 초 RUSH",
+        "description": "당첨의 75%가 약 3,000개이며 계속률은 약 80%입니다."
+      }
+    ],
+    "gallery": {
+      "heading": "p-town 게임 플로우 · 한국어 번역본",
+      "linkLabel": "p-town 기종 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/4966",
+      "note": "이미지는 p-town에서 가져와 수치와 구성은 유지하고 일본어 안내를 PhotoCraft로 한국어 덧입힘 처리했습니다. 제조사 공식 이미지가 아닙니다."
+    }
+  }
+}
