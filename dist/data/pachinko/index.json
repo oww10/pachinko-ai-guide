@@ -1,9 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "category": "pachinko",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "e-hana-no-keiji-kumo", "file": "e-hana-no-keiji-kumo.json", "releaseDate": "2026-12-07" },
+    { "id": "e-shangri-la-frontier", "file": "e-shangri-la-frontier.json", "releaseDate": "2026-12-07" },
     { "id": "e-no-game-no-life-119", "file": "e-no-game-no-life-119.json", "releaseDate": "2026-11-02" },
     { "id": "p-drum-denonbu-4500", "file": "p-drum-denonbu-4500.json", "releaseDate": "2026-10-05" },
     { "id": "e-nakamori-akina-for-fans", "file": "e-nakamori-akina-for-fans.json", "releaseDate": "2026-10-05" },

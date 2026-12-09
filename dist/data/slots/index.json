@@ -1,9 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-09",
   "category": "slot",
   "selectionBasis": "owner-selected starter set; not a popularity ranking",
   "machines": [
+    { "id": "l-bancho-banzuke", "file": "l-bancho-banzuke.json", "releaseDate": "2026-12-07" },
+    { "id": "l-assault-lily", "file": "l-assault-lily.json", "releaseDate": "2026-12-07" },
     { "id": "l-vivy", "file": "l-vivy.json", "releaseDate": "2026-11-02" },
     { "id": "l-magireco", "file": "l-magireco.json", "releaseDate": "2025-04-07" },
     { "id": "l-enen-2", "file": "l-enen-2.json", "releaseDate": "2026-02-02" },

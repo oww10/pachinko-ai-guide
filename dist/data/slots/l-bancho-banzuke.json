@@ -1,0 +1,531 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "l-bancho-banzuke",
+  "nameKo": "스마스로 압인! 번장 번부",
+  "officialNameJa": "押忍！番長番付",
+  "modelCode": "L/押忍番長番付/PA7",
+  "machineType": "slot",
+  "format": "L",
+  "maker": "パオン・ディーピー",
+  "brand": "大都技研",
+  "releaseDate": "2026-12-07",
+  "aliases": [
+    "番長番付",
+    "番長5",
+    "번장번부",
+    "번장 번부",
+    "오스 반초"
+  ],
+  "verification": {
+    "status": "needs-review",
+    "needsReviewFields": [
+      "nameKo",
+      "analysis",
+      "endScreens"
+    ],
+    "lastReviewedAt": "2026-12-09",
+    "checkedAt": "2026-12-09",
+    "reviewedBy": "Claude"
+  },
+  "probabilities": {
+    "base": "설정1 AT 1/365.1",
+    "cz": "설정1 1/224.7",
+    "at": "설정1 AT 1/365.1"
+  },
+  "rush": {
+    "nameJa": "轟チャンス",
+    "type": "대결 + 보너스 연속형 AT",
+    "entryRatePercent": null,
+    "totalEntryRatePercent": null,
+    "continuationRatePercent": 60,
+    "spins": null,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": []
+  },
+  "slot": {
+    "type": "스마트 슬롯 · 대결+보너스 AT(토도로키 찬스)",
+    "netIncrease": "보너스 약 7.0매/G",
+    "baseGames": "50매당 약 32G",
+    "czEntry": "설정1 CZ 합산 1/224.7",
+    "czBreakRate": "챌린지 약 50%(설정1) · 배틀 약 72%",
+    "initialATCoins": "대결 승패와 종목에 따라 결정",
+    "primaryCeilingLabel": "천장 (G수·포인트)",
+    "czCeiling": "AT간 999G+α 또는 900pt",
+    "atCeiling": "999G+α 도달 시 AT 당첨",
+    "resetCeiling": "599G+α"
+  },
+  "settings": [
+    {
+      "setting": 1,
+      "czProbability": "1/224.7",
+      "atProbability": "1/365.1",
+      "payoutRate": "97.6%"
+    },
+    {
+      "setting": 2,
+      "czProbability": "1/207.4",
+      "atProbability": "1/315.6",
+      "payoutRate": "98.6%"
+    },
+    {
+      "setting": 3,
+      "czProbability": "1/223.4",
+      "atProbability": "1/359.7",
+      "payoutRate": "100.1%"
+    },
+    {
+      "setting": 4,
+      "czProbability": "1/199.6",
+      "atProbability": "1/282.1",
+      "payoutRate": "105.0%"
+    },
+    {
+      "setting": 5,
+      "czProbability": "1/220.8",
+      "atProbability": "1/344.1",
+      "payoutRate": "113.0%"
+    },
+    {
+      "setting": 6,
+      "czProbability": "1/194.8",
+      "atProbability": "1/272.3",
+      "payoutRate": "114.0%"
+    }
+  ],
+  "payouts": {
+    "basis": "枚",
+    "initial": [],
+    "rush": []
+  },
+  "gameFlow": [
+    "통상시는 게임마다 쌓이는 押忍 포인트가 규정값에 닿으면 CZ를 추첨한다. 레어 역은 방방 존(5G 포인트 특화)과 CZ 계기다.",
+    "CZ는 오토코미가키 챌린지(성공 기대 약 50%·설정1)와 오토코미가키 배틀(약 72%) 2종이며 성공하면 AT 토도로키 찬스다.",
+    "AT는 대결(10G+α) → 승리하면 빅토리 챠지, 패배하면 라이벌 보너스(70매) → 오왕상(계속 판정) 순으로 반복한다.",
+    "500매 획득 뒤 오왕상을 돌파하면 약 33%(설정1)로 상위 CZ CCC 저지먼트, 성공하면 상위 AT 토도로키 찬스 절(계속 약 82%)이다."
+  ],
+  "notes": [
+    "본 페이지의 확률은 장기 평균값이며 당첨이나 수익을 보장하지 않는다.",
+    "설정별 AT 초당첨·출옥률은 大都技研 공식 기본 정보 이미지(시뮬레이션 값)와 p-town 표가 일치한다. CZ 합산은 p-town 값이다.",
+    "설정 순서대로 AT 초당첨이 좋아지지 않는다(설정3·5가 2·4보다 무겁다).",
+    "한국어명과 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "type": "official",
+      "title": "大都技研 押忍！番長番付 機種情報",
+      "url": "https://www.daitogiken.com/contents/product/slot/banchobd/info.html",
+      "accessedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "supports": [
+        "설정별 AT 초당첨·출옥률",
+        "게임 플로우"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "DMMぱちタウン 機種情報",
+      "url": "https://p-town.dmm.com/machines/5127",
+      "accessedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "supports": [
+        "CZ 합산",
+        "천장",
+        "AT 구조",
+        "종료 화면·보이스"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "P-WORLD 機種データベース(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10595",
+      "accessedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "supports": [
+        "기기 사진"
+      ]
+    }
+  ],
+  "analysis": {
+    "notice": "DMMぱちタウン이 정리한 해석 값이며 제조사 공식 수치가 아닌 항목이 있습니다. 확인일 2026-12-09.",
+    "sections": [
+      {
+        "title": "천장과 리셋",
+        "kind": "mode",
+        "intro": "G수 천장과 押忍 포인트 천장이 있습니다.",
+        "tables": [
+          {
+            "caption": "천장",
+            "columns": [
+              "구분",
+              "조건",
+              "은혜"
+            ],
+            "rows": [
+              [
+                "AT간 G수",
+                "999G+α",
+                "AT 당첨"
+              ],
+              [
+                "押忍 포인트",
+                "900pt",
+                "CZ 당첨"
+              ],
+              [
+                "단축",
+                "설정 변경·AT 첫 대결 미승리·상위 AT 종료 후 599G+α",
+                "AT 당첨"
+              ]
+            ]
+          }
+        ],
+        "items": [
+          {
+            "label": "AT 종료 후",
+            "value": "70G까지 되찾기 확인 권장",
+            "note": "당첨 시 70G 이내에 알림"
+          }
+        ],
+        "sources": [
+          {
+            "title": "DMMぱちタウン",
+            "url": "https://p-town.dmm.com/machines/5127"
+          }
+        ]
+      },
+      {
+        "title": "설정 판별 요소",
+        "kind": "condition",
+        "intro": "CZ 합산은 짝수·고설정일수록 가볍습니다. 설정5는 한 번에 크게 터지는 쪽에 특화돼 있습니다.",
+        "tables": [],
+        "items": [
+          {
+            "label": "설정5의 특징",
+            "value": "서예·로보콘 금 패널, 상위 AT 중 거울 대결, 절권 임팩트가 가장 잘 나옴",
+            "note": "p-town 기재"
+          }
+        ],
+        "sources": [
+          {
+            "title": "DMMぱちタウン",
+            "url": "https://p-town.dmm.com/machines/5127"
+          }
+        ]
+      }
+    ]
+  },
+  "visualGuide": {
+    "keyStats": [
+      {
+        "value": "1/365.1",
+        "label": "설정1 AT 초당첨"
+      },
+      {
+        "value": "7.0매/G",
+        "label": "순증(약)"
+      },
+      {
+        "value": "114.0%",
+        "label": "설정6 기계할"
+      }
+    ],
+    "mainImage": {
+      "url": "./assets/images/official/l-bancho-banzuke/machine.png",
+      "alt": "스마스로 압인! 번장 번부 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10595"
+    },
+    "gallery": {
+      "sourceUrl": "https://www.daitogiken.com/contents/product/slot/banchobd/info.html"
+    },
+    "translatedImages": [
+      {
+        "phase": "공식 게임 플로우",
+        "title": "통상시·AT·상위 AT 흐름",
+        "url": "./assets/images/official/l-bancho-banzuke/flow-ko.png",
+        "alt": "大都技研 공식 게임 플로우 이미지의 한국어 번역본",
+        "sourceUrl": "https://www.daitogiken.com/contents/product/slot/banchobd/info.html"
+      }
+    ],
+    "distributionCharts": [],
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "押忍 포인트와 CZ",
+        "description": "규정 포인트 도달과 레어 역으로 CZ를 노린다. 오토코미가키 챌린지는 약 50%(설정1), 배틀은 약 72%. 천장은 AT간 999G+α."
+      },
+      {
+        "phase": "STEP 02 · AT",
+        "title": "대결 → 보너스 → 오왕상",
+        "description": "대결 평균 승률 70%. 이기면 종목별 빅토리 챠지로 매수를 얻고, 오왕상(평균 계속 60%)을 통과하면 다음 대결이다."
+      },
+      {
+        "phase": "STEP 03 · 상위",
+        "title": "CCC 저지먼트와 토도로키 찬스 절",
+        "description": "상위 CZ는 5G·성공 약 33%. 상위 AT는 강대결·거울 대결만 나오고 계속 기대 약 82%, 돌입 시 기대 약 3000매다."
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "압인 번장 번부 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "押忍 포인트·레어 역으로 CZ를 노림"
+      },
+      "initialConnector": "CZ·직격",
+      "initialAriaLabel": "AT 진입 경로 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "약 50%(설정1)",
+          "title": "오토코미가키 챌린지",
+          "description": "전반 10G+α 레벨 UP\n후반 3G에서 판정",
+          "route": "AT",
+          "tone": "rush"
+        },
+        {
+          "rate": "약 72%",
+          "title": "오토코미가키 배틀",
+          "description": "漢玉을 모아\n성공할 때마다 V 스톡",
+          "route": "AT",
+          "tone": "premium"
+        },
+        {
+          "rate": "999G+α",
+          "title": "천장·직격",
+          "description": "AT간 999G+α\n설정 변경 후 599G+α",
+          "route": "AT",
+          "tone": "rush"
+        }
+      ],
+      "mergeLabel": "AT 진입",
+      "rush": {
+        "eyebrow": "AT · 약 7.0매/G",
+        "title": "轟チャンス (토도로키 찬스)",
+        "detail": "대결 → 보너스 → 오왕상 · 평균 계속 약 60%(설정1)"
+      },
+      "rushConnector": "대결 결과",
+      "rushAriaLabel": "대결 결과 2가지",
+      "rushOutcomes": [
+        {
+          "rate": "평균 70%",
+          "title": "승리",
+          "description": "빅토리 챠지로\n종목별 매수 획득",
+          "route": "오왕상",
+          "tone": "rush"
+        },
+        {
+          "rate": "패배",
+          "title": "라이벌 보너스",
+          "description": "70매\n강 레어 역은 V 스톡 찬스",
+          "route": "오왕상",
+          "tone": "return"
+        }
+      ],
+      "secondaryConnector": "특정 조건 달성 후 계속 시",
+      "secondaryRush": {
+        "eyebrow": "上位CZ · 5G",
+        "title": "CCC 저지먼트",
+        "detail": "성공 기대 약 33% · 1000매 이상 획득이나 8연속이면 돌입 확정급"
+      },
+      "secondaryRushConnector": "결과",
+      "secondaryAriaLabel": "상위 CZ 결과 2가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "약 33%",
+          "title": "토도로키 찬스 절",
+          "description": "상위 AT\n계속 기대 약 82%",
+          "route": "상위 AT",
+          "tone": "premium"
+        },
+        {
+          "rate": "실패",
+          "title": "AT 계속",
+          "description": "토도로키 찬스로\n돌아간다",
+          "route": "↩ AT",
+          "tone": "return"
+        }
+      ],
+      "loopNote": "AT는 오왕상에서 떨어질 때까지 대결을 반복합니다."
+    }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "AT 종료 화면",
+        "tables": [
+          {
+            "caption": "AT 종료 화면 시사",
+            "columns": [
+              "화면",
+              "시사"
+            ],
+            "rows": [
+              [
+                "낮\n日中",
+                "기본"
+              ],
+              [
+                "뇌운\n雷雲",
+                "규정 포인트 250pt 이내 또는 되찾기 시사"
+              ],
+              [
+                "석양\n夕方",
+                "짝수 설정 시사"
+              ],
+              [
+                "소지로\n宗次郎",
+                "고설정 시사"
+              ],
+              [
+                "응원단\n応援団",
+                "설정4 이상 확정급"
+              ],
+              [
+                "스트레치\nストレッチ",
+                "설정5 기대 UP"
+              ],
+              [
+                "비어 걸\nビアガール",
+                "설정6 확정급"
+              ],
+              [
+                "불꽃놀이\n花火",
+                "엔딩 시 기본"
+              ],
+              [
+                "별하늘\n星空",
+                "부활 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-bancho-banzuke-1.webp",
+            "caption": "낮",
+            "width": 640,
+            "height": 512
+          },
+          {
+            "url": "./assets/images/media/ending/l-bancho-banzuke-2.webp",
+            "caption": "뇌운",
+            "width": 640,
+            "height": 512
+          },
+          {
+            "url": "./assets/images/media/ending/l-bancho-banzuke-3.webp",
+            "caption": "석양",
+            "width": 640,
+            "height": 512
+          },
+          {
+            "url": "./assets/images/media/ending/l-bancho-banzuke-4.webp",
+            "caption": "소지로",
+            "width": 640,
+            "height": 512
+          },
+          {
+            "url": "./assets/images/media/ending/l-bancho-banzuke-5.webp",
+            "caption": "응원단",
+            "width": 640,
+            "height": 512
+          },
+          {
+            "url": "./assets/images/media/ending/l-bancho-banzuke-6.webp",
+            "caption": "스트레치",
+            "width": 640,
+            "height": 512
+          },
+          {
+            "url": "./assets/images/media/ending/l-bancho-banzuke-7.webp",
+            "caption": "비어 걸",
+            "width": 640,
+            "height": 512
+          },
+          {
+            "url": "./assets/images/media/ending/l-bancho-banzuke-8.webp",
+            "caption": "불꽃놀이",
+            "width": 640,
+            "height": 512
+          },
+          {
+            "url": "./assets/images/media/ending/l-bancho-banzuke-9.webp",
+            "caption": "별하늘",
+            "width": 640,
+            "height": 512
+          }
+        ]
+      },
+      {
+        "title": "방방 존 종료 시 PUSH 보이스",
+        "tables": [
+          {
+            "caption": "PUSH 보이스 시사",
+            "columns": [
+              "캐릭터 / 대사",
+              "시사"
+            ],
+            "rows": [
+              [
+                "토도로키 / 鍛錬あるのみ！",
+                "기본"
+              ],
+              [
+                "토도로키 / よっしゃあ！",
+                "규정 포인트 200pt 이내 기대 UP [약]"
+              ],
+              [
+                "샤테이 / 鍛えるっす～",
+                "다음 AT 파란 V 시작 기대 UP"
+              ],
+              [
+                "보탄 / そろそろ始まるかなぁ？",
+                "규정 포인트 200pt 이내 기대 UP [강]"
+              ],
+              [
+                "소지로 / チャンスよろしく！",
+                "규정 포인트 200pt 이내 확정급"
+              ],
+              [
+                "카오루 / 仕上がってきたな！",
+                "CZ 전조 확정급 + 기대 UP"
+              ],
+              [
+                "마치코 / 轟く～ん！",
+                "CZ 본전조 확정급"
+              ],
+              [
+                "판다 / ぐお～！",
+                "오토코미가키 배틀 본전조 확정급"
+              ],
+              [
+                "코판다 / キュー！",
+                "오토코미가키 배틀 본전조 + 설정2 이상 확정급"
+              ],
+              [
+                "마이 / ゴーゴー！その調子だよ！",
+                "설정5 기대 UP"
+              ],
+              [
+                "미사오 / 応援するね！",
+                "CZ 본전조 + 설정4 이상 확정급"
+              ],
+              [
+                "코테츠 / ぐわ～っはっはっは！",
+                "CZ 본전조 + 설정6 확정급"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "번장 카드 등 통상 중 연출의 시사는 옮기지 않았습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5127"
+    },
+    "checkedAt": "2026-12-09"
+  }
+}
