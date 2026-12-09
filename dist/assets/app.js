@@ -191,9 +191,14 @@ function investCostYen(machine, setting, confidence = 0.8) {
   return Math.round((spins * 50 / games) * 20 / 100) * 100;
 }
 
+// 화면에 기준으로 보여줄 설정: AT 확률이 공개된 가장 낮은 설정(보통 설정1).
+function lowestSetting(machine) {
+  return machine.settings?.find((setting) => /1\/[\d.]+/.test(setting.atProbability || "")) ?? machine.settings?.[0];
+}
+
 function slotCardCzSpecs(machine) {
   return [
-    ["CZ 확률(설정1)", valueOrDash(machine.slot?.czEntry)],
+    [`CZ 확률(설정${lowestSetting(machine)?.setting ?? 1})`, valueOrDash(machine.slot?.czEntry)],
     ["CZ 돌파율", valueOrDash(machine.slot?.czBreakRate)]
   ];
 }
@@ -291,7 +296,7 @@ function machineCard(machine) {
   let moreHtml;
   if (isSlot) {
     mainSpecs = [
-      ["설정1 AT", valueOrDash(machine.settings?.[0]?.atProbability)],
+      [`설정${lowestSetting(machine)?.setting ?? 1} AT`, valueOrDash(lowestSetting(machine)?.atProbability)],
       ["설정6 기계할", valueOrDash(machine.settings?.[machine.settings.length - 1]?.payoutRate)],
       ["1,000엔당 게임", baseGamesNumber(machine) ? `약 ${baseGamesNumber(machine)}G` : "—"]
     ];
@@ -377,7 +382,7 @@ function detailSpecs(machine) {
       ["베이스", machine.slot?.baseGames],
       [`${costBasis(machine).label}까지 투자 (설정${lowestCostSetting(machine)?.setting ?? 1}·80%·천장 미반영)`, costText(investCostYen(machine, lowestCostSetting(machine)))],
       [`${costBasis(machine).label}까지 투자 (설정6·80%·천장 미반영)`, costText(investCostYen(machine, machine.settings?.[machine.settings.length - 1]))],
-      ["CZ 확률 (설정1)", machine.slot?.czEntry],
+      [`CZ 확률 (설정${lowestSetting(machine)?.setting ?? 1})`, machine.slot?.czEntry],
       ["CZ 돌파율", machine.slot?.czBreakRate],
       ["AT 초기", machine.slot?.initialATCoins],
       [machine.slot?.primaryCeilingLabel || "CZ 천장", machine.slot?.czCeiling],
