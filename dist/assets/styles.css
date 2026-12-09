@@ -133,7 +133,6 @@ p, li, dd, figcaption { text-wrap: pretty; }
   gap: 24px;
 }
 nav { display: flex; align-items: center; gap: 22px; }
-nav a { color: var(--text-soft); font-size: 14px; text-decoration: none; }
 .ghost-button {
   display: inline-flex;
   align-items: center;
@@ -523,6 +522,17 @@ dialog::backdrop { background: rgba(0, 0, 0, .6); backdrop-filter: blur(11px); }
   box-shadow: var(--shadow);
 }
 .ai-chat-shell { padding: 28px; }
+.recommend-group { margin-top: 18px; }
+.recommend-group p { margin: 0 0 8px; color: var(--muted); font-size: 12px; font-weight: 700; }
+.recommend-group div { display: flex; flex-wrap: wrap; gap: 8px; }
+.recommend-list { display: grid; gap: 8px; margin-top: 22px; }
+.recommend-item { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: center; gap: 14px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); text-align: left; cursor: pointer; }
+.recommend-item:hover, .recommend-item:focus-visible { border-color: var(--accent); }
+.recommend-item img { width: 56px; height: 72px; object-fit: contain; }
+.recommend-item b { display: block; font-size: 15px; }
+.recommend-item small { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; }
+.recommend-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; color: var(--muted); font-size: 12px; }
+.recommend-note { margin: 18px 0 0; color: var(--muted); font-size: 12px; }
 .ai-chat-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
 .ai-chat-header h2 { margin-bottom: 0; font-size: 29px; letter-spacing: -.05em; }
 .ai-model-label { margin-bottom: 4px; color: var(--accent-text); font-size: 11px; font-weight: 800; letter-spacing: .13em; }
@@ -566,7 +576,6 @@ dialog::backdrop { background: rgba(0, 0, 0, .6); backdrop-filter: blur(11px); }
 @media (max-width: 640px) {
   .shell { width: min(100% - 26px, 1180px); }
   .header-inner { min-height: 64px; }
-  nav > a { display: none; }
   .hero { padding-top: 36px; }
   .lede { font-size: 15px; }
   .hero-search { height: 58px; grid-template-columns: 1fr; padding-right: 15px; }
