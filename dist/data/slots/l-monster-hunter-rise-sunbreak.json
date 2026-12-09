@@ -18,6 +18,7 @@
   "slot": {
     "type": "스마트 슬롯 · 게임 수 상승형 AT",
     "netIncrease": "AT 약 2.7매/G · 상위 AT 약 6.6매/G",
+    "coinPriceYen": 3.2,
     "baseGames": "50매당 약 31.9G",
     "czEntry": "BREAK ZONE 1/111.4",
     "czBreakRate": "약 37~60%",
@@ -486,6 +487,24 @@
       "url": "https://1geki.jp/slot/l_mh_sun/",
       "accessedAt": "2026-11-24",
       "supports": ["해석 정보(모드·스루·引き戻し)", "베이스"]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "家スロNAVI スマスロ コイン単価ランキング",
+      "url": "https://homeslotnavi.xsrv.jp/sumasurokointankarankingu/",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
     }
   ],
   "notes": [

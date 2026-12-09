@@ -51,6 +51,7 @@
   "slot": {
     "type": "스마트 슬롯 · 보너스 경유 AT",
     "netIncrease": "AT 약 9.1매/G",
+    "coinPriceYen": 3.6,
     "baseGames": "50매당 약 32.9G",
     "czEntry": "1/156.6 (합산)",
     "czBreakRate": "牙狼MODE 약 51% · 마계 약 82% (설정1)",
@@ -164,6 +165,7 @@
       "url": "https://chonborista.com/?p=270768",
       "accessedAt": "2026-11-26",
       "supports": [
+        "코인 단가",
         "설정별 확률",
         "천장",
         "순증"
@@ -176,6 +178,15 @@
       "accessedAt": "2026-11-26",
       "supports": [
         "기기 사진"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],

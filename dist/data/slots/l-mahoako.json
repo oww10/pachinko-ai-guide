@@ -50,6 +50,7 @@
   "slot": {
     "type": "스마트 슬롯 · 의사 보너스 + AT",
     "netIncrease": "AT 약 2.5매/G · 상위 AT 약 5.0매/G",
+    "coinPriceYen": 3.2,
     "baseGames": "50매당 약 31.4G",
     "czEntry": "1/357.0 (합산)",
     "czBreakRate": "트란스마지아 약 42% · 패널 어택 약 59%",
@@ -144,6 +145,7 @@
       "url": "https://chonborista.com/?p=264698",
       "accessedAt": "2026-11-26",
       "supports": [
+        "코인 단가",
         "설정별 CZ·AT·기계할",
         "천장"
       ]
@@ -155,6 +157,15 @@
       "accessedAt": "2026-11-26",
       "supports": [
         "기기 사진"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],

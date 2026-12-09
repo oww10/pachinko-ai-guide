@@ -50,6 +50,7 @@
   "slot": {
     "type": "스마트 슬롯 · 아베시 관리형 AT(투신연무)",
     "netIncrease": "AT 약 4.0매/G",
+    "coinPriceYen": 3.5,
     "baseGames": "50매당 약 31.5G",
     "czEntry": "CZ 없음 (규정 아베시·직격으로 AT)",
     "czBreakRate": "승무혼 1개당 약 1/5 · 승무 정렬 약 50%",
@@ -183,6 +184,24 @@
       "accessedAt": "2026-11-27",
       "supports": [
         "기기 사진"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "家スロNAVI スマスロ コイン単価ランキング",
+      "url": "https://homeslotnavi.xsrv.jp/sumasurokointankarankingu/",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],

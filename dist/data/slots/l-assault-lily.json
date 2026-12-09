@@ -47,6 +47,7 @@
   "slot": {
     "type": "스마트 슬롯 · 보너스 + 차매수 관리형 AT",
     "netIncrease": "약 3.5매/G",
+    "coinPriceYen": 3.1,
     "baseGames": "50매당 약 31G",
     "czEntry": "설정별 CZ 확률 미공개",
     "czBreakRate": "리리 CZ 약 44% · 유유 CZ 약 43% · 슈츠엥겔 CZ 약 69%",
@@ -136,6 +137,7 @@
       "accessedAt": "2026-12-09",
       "checkedAt": "2026-12-09",
       "supports": [
+        "코인 단가",
         "베이스"
       ]
     },
@@ -146,6 +148,7 @@
       "accessedAt": "2026-12-09",
       "checkedAt": "2026-12-09",
       "supports": [
+        "코인 단가",
         "베이스"
       ]
     },

@@ -51,6 +51,7 @@
   "slot": {
     "type": "스마트 슬롯 · ST형 AT(리코리스 러시)",
     "netIncrease": "보너스 중 약 8.4매/G",
+    "coinPriceYen": 3.2,
     "baseGames": "50매당 약 31.8G",
     "czEntry": "1/198.7 (합산)",
     "czBreakRate": "약 53% (오포짓 배틀)",
@@ -143,6 +144,7 @@
       "url": "https://chonborista.com/?p=261631",
       "accessedAt": "2026-11-26",
       "supports": [
+        "코인 단가",
         "설정별 CZ·ST·출옥률",
         "천장",
         "게임 플로우"
@@ -155,6 +157,15 @@
       "accessedAt": "2026-11-26",
       "supports": [
         "기기 사진"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],

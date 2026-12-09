@@ -12,6 +12,31 @@ const ODDS_RANGES = [
   { id: "middle", label: "미들", min: 290, max: 349 },
   { id: "max", label: "MAX", min: 349, max: Infinity }
 ];
+// 슬롯 필터 두 줄: 순증(매/G, 일반 AT·보너스 기준)과 코인 단가(엔). min 이상 max 미만.
+const SLOT_FILTERS = [
+  {
+    key: "net",
+    title: "순증",
+    value: (machine) => Number(/약\s*([\d.]+)\s*매/.exec(machine.slot?.netIncrease || "")?.[1]) || null,
+    ranges: [
+      { id: "all", label: "전체" },
+      { id: "low", label: "저순증", hint: "3매 미만", min: 0, max: 3 },
+      { id: "mid", label: "중순증", hint: "3~5매", min: 3, max: 5 },
+      { id: "high", label: "고순증", hint: "5매 이상", min: 5, max: Infinity }
+    ]
+  },
+  {
+    key: "coin",
+    title: "코인 단가",
+    value: (machine) => machine.slot?.coinPriceYen ?? null,
+    ranges: [
+      { id: "all", label: "전체" },
+      { id: "mild", label: "마일드", hint: "3.2엔 이하", min: 0, max: 3.3 },
+      { id: "standard", label: "표준", hint: "3.3~3.6엔", min: 3.3, max: 3.7 },
+      { id: "rough", label: "거침", hint: "3.7엔 이상", min: 3.7, max: Infinity }
+    ]
+  }
+];
 
 const state = {
   machines: [],
@@ -20,6 +45,8 @@ const state = {
   year: "all",
   status: "all",
   odds: "all",
+  net: "all",
+  coin: "all",
   expanded: new Set(),
   aiBusy: false,
   lastAIRequestAt: 0
@@ -35,9 +62,12 @@ const elements = {
   categoryFilters: document.querySelector("#category-filters"),
   yearFilters: document.querySelector("#year-filters"),
   oddsFilters: document.querySelector("#odds-filters"),
+  slotFilters: document.querySelector("#slot-filters"),
   statusFilter: document.querySelector("#status-filter"),
   machineDialog: document.querySelector("#machine-dialog"),
   dialogContent: document.querySelector("#dialog-content"),
+  recommendDialog: document.querySelector("#recommend-dialog"),
+  recommendBody: document.querySelector("#recommend-body"),
   aiDialog: document.querySelector("#ai-dialog"),
   aiMachineSelect: document.querySelector("#ai-machine-select"),
   aiMessages: document.querySelector("#ai-messages"),
@@ -103,6 +133,15 @@ function hitDenominator(machine) {
   return Number(String(symbolHit ?? base ?? "").split("1/")[1]?.replaceAll(",", "")) || null;
 }
 
+function matchesSlotFilters(machine) {
+  return SLOT_FILTERS.every(({ key, value, ranges }) => {
+    if (state[key] === "all") return true;
+    const { min, max } = ranges.find((range) => range.id === state[key]);
+    const number = value(machine);
+    return number !== null && number >= min && number < max;
+  });
+}
+
 function matchesOdds(machine) {
   if (state.odds === "all") return true;
   const { min, max } = ODDS_RANGES.find((range) => range.id === state.odds);
@@ -117,7 +156,7 @@ function currentResults() {
     const matchesCategory = state.category === "all" || machine.machineType === state.category;
     const matchesYear = state.year === "all" || machine.releaseDate.startsWith(state.year);
     const matchesStatus = state.status === "all" || machine.verification.status === state.status;
-    return matchesQuery && matchesCategory && matchesYear && matchesStatus && matchesOdds(machine);
+    return matchesQuery && matchesCategory && matchesYear && matchesStatus && matchesOdds(machine) && matchesSlotFilters(machine);
   });
 }
 
@@ -138,6 +177,21 @@ function renderYearFilters() {
       type="button" data-year="${escapeHtml(year)}" aria-pressed="${year === state.year}">
       ${year === "all" ? "전체" : escapeHtml(year)}
     </button>
+  `).join("");
+}
+
+function renderSlotFilters() {
+  elements.slotFilters.hidden = state.category !== "slot";
+  elements.slotFilters.innerHTML = SLOT_FILTERS.map(({ key, title, ranges }) => `
+    <div class="filter-group" role="group" aria-label="${title}">
+      <span class="filter-caption">${title}</span>
+      ${ranges.map(({ id, label, hint }) => `
+        <button class="filter-pill ${id === state[key] ? "is-active" : ""}"
+          type="button" data-slot-filter="${key}" data-value="${id}" aria-pressed="${id === state[key]}">
+          ${label}${hint ? ` <small>${hint}</small>` : ""}
+        </button>
+      `).join("")}
+    </div>
   `).join("");
 }
 
@@ -352,11 +406,14 @@ function resetFilters() {
   state.year = "all";
   state.status = "all";
   state.odds = "all";
+  state.net = "all";
+  state.coin = "all";
   elements.search.value = "";
   elements.statusFilter.value = "all";
   renderCategoryFilters();
   renderYearFilters();
   renderOddsFilters();
+  renderSlotFilters();
   renderMachines();
 }
 
@@ -380,6 +437,7 @@ function detailSpecs(machine) {
       ["구분", machine.slot?.type],
       ["순증", machine.slot?.netIncrease],
       ["베이스", machine.slot?.baseGames],
+      ["코인 단가", machine.slot?.coinPriceYen ? `약 ${machine.slot.coinPriceYen.toFixed(1)}엔` : null],
       [`${costBasis(machine).label}까지 투자 (설정${lowestCostSetting(machine)?.setting ?? 1}·80%·천장 미반영)`, costText(investCostYen(machine, lowestCostSetting(machine)))],
       [`${costBasis(machine).label}까지 투자 (설정6·80%·천장 미반영)`, costText(investCostYen(machine, machine.settings?.[machine.settings.length - 1]))],
       [`CZ 확률 (설정${lowestSetting(machine)?.setting ?? 1})`, machine.slot?.czEntry],
@@ -890,6 +948,122 @@ function closeMachine(updateUrl = true) {
   }
 }
 
+// 추천: 종류 → 당첨 무게(확률 분모 min 이상 max 미만) → 중시하는 값이 큰 순서.
+const RECOMMEND_TYPES = {
+  pachinko: {
+    label: "파칭코",
+    weightTitle: "당첨 확률",
+    weights: [
+      { id: "light", label: "가볍게 (1/130 미만)", min: 0, max: 130 },
+      { id: "mid", label: "중간 (1/130~1/250)", min: 130, max: 250 },
+      { id: "heavy", label: "한방 (1/250 이상)", min: 250, max: Infinity }
+    ],
+    denominator: hitDenominator,
+    summary: (machine) => `당첨 확률 1/${hitDenominator(machine)}`,
+    focuses: [
+      { id: "entry", label: "RUSH 돌입률", value: rushEntryRate, text: (machine) => `RUSH 돌입률 ${rushEntryRate(machine)}%` },
+      { id: "continue", label: "계속률", value: (machine) => machine.rush.continuationRatePercent, text: (machine) => `계속률 ${machine.rush.continuationRatePercent}%` },
+      { id: "new", label: "최신 기종", value: (machine) => Date.parse(machine.releaseDate), text: (machine) => `${machine.releaseDate.replaceAll("-", ".")} 도입` }
+    ]
+  },
+  slot: {
+    label: "슬롯",
+    weightTitle: "AT 초당첨 확률",
+    weights: [
+      { id: "light", label: "가볍게 (1/350 미만)", min: 0, max: 350 },
+      { id: "mid", label: "중간 (1/350~1/400)", min: 350, max: 400 },
+      { id: "heavy", label: "무겁게 (1/400 이상)", min: 400, max: Infinity }
+    ],
+    denominator: (machine) => Number(lowestSetting(machine)?.atProbability?.split("1/")[1]?.replaceAll(",", "")) || null,
+    summary: (machine) => `설정${lowestSetting(machine).setting} AT ${lowestSetting(machine).atProbability}`,
+    focuses: [
+      { id: "payout", label: "설정6 기계할", value: (machine) => parseFloat(machine.settings.at(-1)?.payoutRate), text: (machine) => `설정${machine.settings.at(-1).setting} 기계할 ${machine.settings.at(-1).payoutRate}` },
+      { id: "base", label: "오래 돌리기 (베이스)", value: baseGamesNumber, text: (machine) => `1,000엔당 약 ${baseGamesNumber(machine)}G` },
+      { id: "new", label: "최신 기종", value: (machine) => Date.parse(machine.releaseDate), text: (machine) => `${machine.releaseDate.replaceAll("-", ".")} 도입` }
+    ]
+  }
+};
+
+const recommendChoice = { type: null, weight: null, focus: null, page: 0 };
+
+function recommendCandidates() {
+  const config = RECOMMEND_TYPES[recommendChoice.type];
+  const weight = config?.weights.find((item) => item.id === recommendChoice.weight);
+  const focus = config?.focuses.find((item) => item.id === recommendChoice.focus);
+  if (!weight || !focus) return null;
+  return state.machines
+    .filter((machine) => {
+      const denominator = machine.machineType === recommendChoice.type && config.denominator(machine);
+      return denominator && denominator >= weight.min && denominator < weight.max && Number.isFinite(focus.value(machine));
+    })
+    .sort((a, b) => focus.value(b) - focus.value(a));
+}
+
+function recommendGroup(field, title, options) {
+  const buttons = options.map(({ id, label }) => `
+    <button class="filter-pill ${recommendChoice[field] === id ? "is-active" : ""}" type="button"
+      data-field="${field}" data-value="${id}" aria-pressed="${recommendChoice[field] === id}">${label}</button>
+  `).join("");
+  return `<div class="recommend-group" role="group" aria-label="${title}"><p>${title}</p><div>${buttons}</div></div>`;
+}
+
+function recommendResults() {
+  const candidates = recommendCandidates();
+  if (!candidates) return `<p class="recommend-note">세 가지를 모두 고르면 3대를 추천합니다.</p>`;
+  if (!candidates.length) return `<p class="recommend-note">조건에 맞는 기종이 없습니다.</p>`;
+  const config = RECOMMEND_TYPES[recommendChoice.type];
+  const focus = config.focuses.find((item) => item.id === recommendChoice.focus);
+  const start = recommendChoice.page * 3;
+  const picks = candidates.slice(start, start + 3);
+  const items = picks.map((machine) => `
+    <button class="recommend-item" type="button" data-recommend-machine="${escapeHtml(machine.id)}">
+      <img src="./assets/images/thumbs/${escapeHtml(machine.id)}.webp" alt="" loading="lazy">
+      <span><b>${escapeHtml(machine.nameKo)}</b><small>${escapeHtml(focus.text(machine))} · ${escapeHtml(config.summary(machine))}</small></span>
+    </button>
+  `).join("");
+  const more = candidates.length > 3 ? `<button class="filter-pill" type="button" data-recommend-next>다시 추천</button>` : "";
+  return `
+    <div class="recommend-list">${items}</div>
+    <div class="recommend-foot"><span>조건에 맞는 ${candidates.length}대 중 ${start + 1}~${start + picks.length}번째</span>${more}</div>
+    <p class="recommend-note">공개 수치를 조건에 맞춰 정렬한 결과이며 당첨이나 수익을 보장하지 않습니다.</p>
+  `;
+}
+
+function renderRecommend() {
+  const config = RECOMMEND_TYPES[recommendChoice.type];
+  const types = Object.entries(RECOMMEND_TYPES).map(([id, { label }]) => ({ id, label }));
+  elements.recommendBody.innerHTML = recommendGroup("type", "① 종류", types)
+    + (config ? recommendGroup("weight", `② ${config.weightTitle}`, config.weights)
+      + recommendGroup("focus", "③ 중시하는 것", config.focuses) : "")
+    + recommendResults();
+}
+
+function openRecommend() {
+  if (!state.machines.length) return;
+  renderRecommend();
+  if (!elements.recommendDialog.open) elements.recommendDialog.showModal();
+}
+
+function handleRecommendClick(event) {
+  const button = event.target.closest("button");
+  if (!button) return;
+  const { field, value, recommendMachine } = button.dataset;
+  if (recommendMachine) {
+    openMachine(recommendMachine);
+    return;
+  }
+  if (field) {
+    if (field === "type" && recommendChoice.type !== value) Object.assign(recommendChoice, { weight: null, focus: null });
+    recommendChoice[field] = value;
+    recommendChoice.page = 0;
+  } else {
+    recommendChoice.page = (recommendChoice.page + 1) % Math.ceil(recommendCandidates().length / 3);
+  }
+  renderRecommend();
+  const selector = field ? `[data-field="${field}"][data-value="${value}"]` : "[data-recommend-next]";
+  elements.recommendBody.querySelector(selector)?.focus();
+}
+
 function populateAIMachines(selectedId) {
   const currentValue = selectedId || elements.aiMachineSelect.value || state.machines[0]?.id;
   elements.aiMachineSelect.innerHTML = state.machines.map((machine) => `
@@ -1079,9 +1253,21 @@ elements.categoryFilters.addEventListener("click", (event) => {
   if (!button) return;
   state.category = button.dataset.category;
   if (state.category !== "pachinko") state.odds = "all";
+  if (state.category !== "slot") Object.assign(state, { net: "all", coin: "all" });
   renderCategoryFilters();
   renderOddsFilters();
+  renderSlotFilters();
   renderMachines();
+});
+
+elements.slotFilters.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-slot-filter]");
+  if (!button) return;
+  const { slotFilter, value } = button.dataset;
+  state[slotFilter] = value;
+  renderSlotFilters();
+  renderMachines();
+  elements.slotFilters.querySelector(`[data-slot-filter="${slotFilter}"][data-value="${value}"]`)?.focus();
 });
 
 elements.oddsFilters.addEventListener("click", (event) => {
@@ -1133,6 +1319,13 @@ elements.dialogContent.addEventListener("click", (event) => {
   closeMachine();
   openAI(button.dataset.askMachine);
 });
+
+document.querySelector("[data-open-recommend]").addEventListener("click", openRecommend);
+document.querySelector("[data-close-recommend]").addEventListener("click", () => elements.recommendDialog.close());
+elements.recommendDialog.addEventListener("click", (event) => {
+  if (event.target === elements.recommendDialog) elements.recommendDialog.close();
+});
+elements.recommendBody.addEventListener("click", handleRecommendClick);
 
 document.querySelectorAll("[data-open-ai]").forEach((button) => {
   button.addEventListener("click", () => openAI());

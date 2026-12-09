@@ -51,6 +51,7 @@
   "slot": {
     "type": "스마트 슬롯 · 고순증 세트 계속형 AT(혁명 러시)",
     "netIncrease": "AT 약 9.0매/G",
+    "coinPriceYen": 4.2,
     "baseGames": "50매당 약 32.7G",
     "czEntry": "1/324 (전 설정 공통)",
     "czBreakRate": "도루시아 공방전 보너스 기대 약 60%",
@@ -158,6 +159,24 @@
       "accessedAt": "2026-11-27",
       "supports": [
         "기기 사진"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "家スロNAVI スマスロ コイン単価ランキング",
+      "url": "https://homeslotnavi.xsrv.jp/sumasurokointankarankingu/",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],
