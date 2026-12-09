@@ -169,9 +169,23 @@ function baseGamesNumber(machine) {
   return match ? Number(match[1]) : null;
 }
 
-function czCostYen(machine, setting, confidence = 0.8) {
+// 설정별 CZ(또는 보너스) 확률이 없는 기종은 AT 확률로 계산하고 라벨도 바꾼다.
+function costBasis(machine) {
+  const hasPrimary = machine.settings?.some((setting) => /1\/[\d.]+/.test(setting.czProbability || ""));
+  return hasPrimary
+    ? { key: "czProbability", label: machine.slot?.settingsPrimaryLabel || "CZ" }
+    : { key: "atProbability", label: "AT" };
+}
+
+// 설정1 값이 없는 기종(설정1 비탑재 등)은 값이 있는 가장 낮은 설정을 기준으로 한다.
+function lowestCostSetting(machine) {
+  const { key } = costBasis(machine);
+  return machine.settings?.find((setting) => /1\/[\d.]+/.test(setting[key] || "")) ?? machine.settings?.[0];
+}
+
+function investCostYen(machine, setting, confidence = 0.8) {
   const games = baseGamesNumber(machine);
-  const odds = /1\/([\d.]+)/.exec(setting?.czProbability || "");
+  const odds = /1\/([\d.]+)/.exec(setting?.[costBasis(machine).key] || "");
   if (!games || !odds) return null;
   const spins = Math.log(1 - confidence) / Math.log(1 - 1 / Number(odds[1]));
   return Math.round((spins * 50 / games) * 20 / 100) * 100;
@@ -223,8 +237,10 @@ function payoutStagesHtml(machine) {
 }
 
 function slotCardSecondSpecs(machine) {
+  const low = lowestCostSetting(machine);
+  const settingNote = low && low.setting !== 1 ? `설정${low.setting}·` : "";
   return [
-    ["CZ까지 투자(80%·천장 미반영)", valueOrDash(costText(czCostYen(machine, machine.settings?.[0])))],
+    [`${costBasis(machine).label}까지 투자(${settingNote}80%·천장 미반영)`, valueOrDash(costText(investCostYen(machine, low)))],
     ["AT 천장", valueOrDash(machine.slot?.atCeiling)]
   ];
 }
@@ -359,8 +375,8 @@ function detailSpecs(machine) {
       ["구분", machine.slot?.type],
       ["순증", machine.slot?.netIncrease],
       ["베이스", machine.slot?.baseGames],
-      ["CZ까지 투자 (설정1·80%·천장 미반영)", costText(czCostYen(machine, machine.settings?.[0]))],
-      ["CZ까지 투자 (설정6·80%·천장 미반영)", costText(czCostYen(machine, machine.settings?.[machine.settings.length - 1]))],
+      [`${costBasis(machine).label}까지 투자 (설정${lowestCostSetting(machine)?.setting ?? 1}·80%·천장 미반영)`, costText(investCostYen(machine, lowestCostSetting(machine)))],
+      [`${costBasis(machine).label}까지 투자 (설정6·80%·천장 미반영)`, costText(investCostYen(machine, machine.settings?.[machine.settings.length - 1]))],
       ["CZ 확률 (설정1)", machine.slot?.czEntry],
       ["CZ 돌파율", machine.slot?.czBreakRate],
       ["AT 초기", machine.slot?.initialATCoins],
