@@ -1,0 +1,466 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "l-assault-lily",
+  "nameKo": "스마스로 어썰트 릴리",
+  "officialNameJa": "Lアサルトリリィ",
+  "modelCode": "LアサルトリリィNA",
+  "machineType": "slot",
+  "format": "L",
+  "maker": "スパイキー",
+  "brand": "スパイキー",
+  "releaseDate": "2026-12-07",
+  "aliases": [
+    "アサルトリリィ",
+    "아사리리",
+    "어설트 릴리",
+    "어썰트릴리"
+  ],
+  "verification": {
+    "status": "needs-review",
+    "needsReviewFields": [
+      "nameKo",
+      "settings",
+      "slot",
+      "analysis",
+      "endScreens"
+    ],
+    "lastReviewedAt": "2026-12-09",
+    "checkedAt": "2026-12-09",
+    "reviewedBy": "Claude"
+  },
+  "probabilities": {
+    "base": "설정1 보너스+AT 1/273.4",
+    "cz": "—",
+    "at": "설정1 AT 1/417.7"
+  },
+  "rush": {
+    "nameJa": "アサルトリリィRUSH",
+    "type": "차매수 관리형 AT",
+    "entryRatePercent": null,
+    "totalEntryRatePercent": null,
+    "continuationRatePercent": null,
+    "spins": null,
+    "remainingHolds": null,
+    "timeShortSpins": null,
+    "gates": []
+  },
+  "slot": {
+    "type": "스마트 슬롯 · 보너스 + 차매수 관리형 AT",
+    "netIncrease": "약 3.5매/G",
+    "baseGames": "50매당 약 31G",
+    "czEntry": "설정별 CZ 확률 미공개",
+    "czBreakRate": "리리 CZ 약 44% · 유유 CZ 약 43% · 슈츠엥겔 CZ 약 69%",
+    "initialATCoins": "초기 150~700매",
+    "settingsPrimaryLabel": "보너스+AT",
+    "primaryCeilingLabel": "천장 (보너스간)",
+    "czCeiling": "보너스간 800G+α",
+    "atCeiling": "AT간 1400G+α 또는 AT 없는 보너스 4회 후",
+    "resetCeiling": "300G+α"
+  },
+  "settings": [
+    {
+      "setting": 1,
+      "czProbability": "1/273.4",
+      "atProbability": "1/417.7",
+      "payoutRate": "97.5%"
+    },
+    {
+      "setting": 2,
+      "czProbability": "1/266.6",
+      "atProbability": "1/401.0",
+      "payoutRate": "98.8%"
+    },
+    {
+      "setting": 3,
+      "czProbability": "1/257.0",
+      "atProbability": "1/377.4",
+      "payoutRate": "100.5%"
+    },
+    {
+      "setting": 4,
+      "czProbability": "1/243.5",
+      "atProbability": "1/345.9",
+      "payoutRate": "104.3%"
+    },
+    {
+      "setting": 5,
+      "czProbability": "1/232.3",
+      "atProbability": "1/320.4",
+      "payoutRate": "107.8%"
+    },
+    {
+      "setting": 6,
+      "czProbability": "1/220.6",
+      "atProbability": "1/296.8",
+      "payoutRate": "112.5%"
+    }
+  ],
+  "payouts": {
+    "basis": "枚",
+    "initial": [],
+    "rush": []
+  },
+  "gameFlow": [
+    "통상시는 규정 게임 수(100G 단위)로 보너스·AT를, 梨璃·夢結 포인트(500pt)로 CZ 릴리 챌린지를 추첨한다.",
+    "보너스는 25G·순증 약 3.5매/G이며 AT 기대 약 30%. 에피소드 보너스는 AT 확정급이다.",
+    "AT 어썰트 릴리 러시는 초기 150~700매의 차매수 관리형이고, 규정 G수의 휴지 습래에 이기면 특화 존이다.",
+    "특화 존에서 상위 AT CZ(라스트 불릿 저지먼트)를 얻어 성공하면 상위 AT 러시 슈퍼. 엔딩 도달로도 이행한다."
+  ],
+  "notes": [
+    "본 페이지의 확률은 장기 평균값이며 당첨이나 수익을 보장하지 않는다.",
+    "설정별 보너스+AT·AT·기계할은 p-town 독자 조사값이며 제조사 공식 자료로 대조하지 못했다.",
+    "베이스(50매당 약 31G)는 five-net과 ジャグラーズネット의 도입 전 게재값이다.",
+    "제조사 표기는 p-town의 スパイキー를 따랐다(일부 사이트는 七匠 표기).",
+    "종료 화면별 시사 내용은 아직 공개되지 않아 사진만 싣는다.",
+    "한국어명과 용어는 임시 번역이며 검수가 필요하다."
+  ],
+  "sources": [
+    {
+      "type": "secondary",
+      "title": "DMMぱちタウン 機種情報",
+      "url": "https://p-town.dmm.com/machines/5147",
+      "accessedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "supports": [
+        "설정별 확률·기계할",
+        "천장",
+        "게임 흐름",
+        "게임 플로우 이미지",
+        "종료 화면"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "five-net 機種情報",
+      "url": "https://www.five-net.jp/machines/s-2026-crossalpha-01",
+      "accessedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "supports": [
+        "베이스"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "ジャグラーズネット 解析",
+      "url": "https://jugglersnet.com/chumoku/assault-lily",
+      "accessedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "supports": [
+        "베이스"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "ちょんぼりすた 解析",
+      "url": "https://chonborista.com/slot/nanashow/270416",
+      "accessedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "supports": [
+        "CZ 성공 기대도"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "ジャグラーズネット 通常時解析",
+      "url": "https://jugglersnet.com/chumoku/assault-lily-tsuzyo",
+      "accessedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "supports": [
+        "CZ 성공 기대도"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "P-WORLD 機種データベース(기기 사진)",
+      "url": "https://www.p-world.co.jp/machine/database/10607",
+      "accessedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "supports": [
+        "기기 사진"
+      ]
+    }
+  ],
+  "analysis": {
+    "notice": "DMMぱちタウン이 정리한 해석 값이며 공식 수치가 아닙니다. 12-07 도입 신작이라 갱신될 수 있습니다. 확인일 2026-12-09.",
+    "sections": [
+      {
+        "title": "천장과 리셋",
+        "kind": "mode",
+        "intro": "G수 천장 2종과 보너스 스루 천장이 있습니다.",
+        "tables": [
+          {
+            "caption": "천장",
+            "columns": [
+              "구분",
+              "통상",
+              "설정 변경 시",
+              "은혜"
+            ],
+            "rows": [
+              [
+                "보너스간",
+                "800G+α",
+                "300G+α",
+                "보너스"
+              ],
+              [
+                "AT간",
+                "1400G+α",
+                "—",
+                "AT"
+              ],
+              [
+                "AT 없는 보너스",
+                "4회(5회째 AT)",
+                "3회(4회째 AT)",
+                "AT"
+              ]
+            ]
+          }
+        ],
+        "items": [
+          {
+            "label": "되찾기(소메이요시노 스테이지)",
+            "value": "종료 후 30G 안에 돌입 가능 · 20G · 되찾기 70% 이상",
+            "note": "되찾으면 초기 300매 이상"
+          }
+        ],
+        "sources": [
+          {
+            "title": "DMMぱちタウン",
+            "url": "https://p-town.dmm.com/machines/5147"
+          }
+        ]
+      }
+    ]
+  },
+  "visualGuide": {
+    "keyStats": [
+      {
+        "value": "1/273.4",
+        "label": "설정1 보너스+AT"
+      },
+      {
+        "value": "3.5매/G",
+        "label": "순증(약)"
+      },
+      {
+        "value": "112.5%",
+        "label": "설정6 기계할"
+      }
+    ],
+    "mainImage": {
+      "url": "./assets/images/official/l-assault-lily/machine.png",
+      "alt": "스마스로 어썰트 릴리 기기 외관",
+      "caption": "기기 외관",
+      "credit": "P-WORLD 기종 데이터베이스",
+      "sourceUrl": "https://www.p-world.co.jp/machine/database/10607"
+    },
+    "gallery": {
+      "heading": "DMMぱちタウン 게임 플로우 · 한국어 번역본",
+      "linkLabel": "매체 페이지",
+      "sourceUrl": "https://p-town.dmm.com/machines/5147",
+      "note": "제조사 공식 이미지가 아니라 DMMぱちタウン의 도표를 번역한 것입니다."
+    },
+    "translatedImages": [
+      {
+        "phase": "게임 플로우",
+        "title": "통상시·보너스·AT·상위 AT",
+        "url": "./assets/images/media/l-assault-lily/flow-ko.png",
+        "alt": "DMMぱちタウン 게임 플로우의 한국어 번역본",
+        "sourceUrl": "https://p-town.dmm.com/machines/5147"
+      }
+    ],
+    "distributionCharts": [],
+    "steps": [
+      {
+        "phase": "STEP 01 · 통상시",
+        "title": "게임 수와 두 가지 포인트",
+        "description": "100G 단위로 보너스·AT를 추첨하며 300G까지 당첨 기대 55% 이상. 포인트 500pt는 CZ 릴리 챌린지(10G)를 추첨한다."
+      },
+      {
+        "phase": "STEP 02 · 보너스·AT",
+        "title": "보너스에서 AT로",
+        "description": "보너스 25G의 AT 기대 약 30%. AT는 초기 150~700매이고 10·30·50·70·100G에서 휴지 습래를 추첨한다."
+      },
+      {
+        "phase": "STEP 03 · 특화·상위",
+        "title": "특화 존과 라스트 불릿",
+        "description": "휴지 배틀·참 스트라이크 등 특화 존에서 상위 AT CZ(4G)를 노린다. 실패할수록 다음 판정이 유리해진다."
+      }
+    ],
+    "flowDiagram": {
+      "ariaLabel": "스마스로 어썰트 릴리 게임 진행 흐름",
+      "normal": {
+        "eyebrow": "NORMAL",
+        "title": "통상시",
+        "detail": "규정 G수·포인트·레어 역"
+      },
+      "initialConnector": "당첨 경로",
+      "initialAriaLabel": "당첨 경로 3가지",
+      "initialOutcomes": [
+        {
+          "rate": "100G 단위",
+          "title": "보너스",
+          "description": "25G\nAT 기대 약 30%",
+          "route": "AT 추첨",
+          "tone": "rush"
+        },
+        {
+          "rate": "500pt",
+          "title": "릴리 챌린지(CZ)",
+          "description": "10G\n보너스·AT 추첨",
+          "route": "보너스·AT",
+          "tone": "rush"
+        },
+        {
+          "rate": "일부",
+          "title": "AT 직행",
+          "description": "직격·되찾기\n초당첨 일부",
+          "route": "AT",
+          "tone": "premium"
+        }
+      ],
+      "mergeLabel": "AT 진입",
+      "rush": {
+        "eyebrow": "AT · 약 3.5매/G",
+        "title": "アサルトリリィRUSH",
+        "detail": "차매수 관리형 · 초기 150~700매"
+      },
+      "rushConnector": "AT 중 주요 분기",
+      "rushAriaLabel": "AT 중 분기 3가지",
+      "rushOutcomes": [
+        {
+          "rate": "규정 G수",
+          "title": "휴지 습래",
+          "description": "4~5G 배틀\n이기면 특화 존",
+          "route": "특화",
+          "tone": "rush"
+        },
+        {
+          "rate": "10GST",
+          "title": "고확",
+          "description": "대응 역마다\n매수 추가",
+          "route": "상승",
+          "tone": "rush"
+        },
+        {
+          "rate": "BAR 당첨",
+          "title": "루나틱 트랜서",
+          "description": "10G+α\n매G 추가 기대",
+          "route": "특화",
+          "tone": "premium"
+        }
+      ],
+      "secondaryConnector": "특화 존에서 상위 AT CZ 획득",
+      "secondaryRush": {
+        "eyebrow": "上位ATCZ · 4G",
+        "title": "라스트 불릿 저지먼트",
+        "detail": "4종 판정 · 최대 4번째에는 성공 확정급"
+      },
+      "secondaryRushConnector": "결과",
+      "secondaryAriaLabel": "상위 AT CZ 결과 2가지",
+      "secondaryOutcomes": [
+        {
+          "rate": "성공",
+          "title": "러시 슈퍼",
+          "description": "상위 AT\n휴지 습래 천장 70G",
+          "route": "상위 AT",
+          "tone": "premium"
+        },
+        {
+          "rate": "실패",
+          "title": "AT 계속",
+          "description": "다음 판정의\n종류가 올라간다",
+          "route": "↩ AT",
+          "tone": "return"
+        }
+      ],
+      "loopNote": "상위 AT 종료 후 일부는 초당첨이 AT가 되는 리프레인 모드로 갑니다."
+    }
+  },
+  "endScreens": {
+    "groups": [
+      {
+        "title": "보너스·AT 종료 화면",
+        "tables": [
+          {
+            "caption": "나미짱 트로피(AT 종료 화면)",
+            "columns": [
+              "표시",
+              "시사"
+            ],
+            "rows": [
+              [
+                "트로피 출현",
+                "설정2 이상 확정급"
+              ]
+            ]
+          }
+        ],
+        "images": [
+          {
+            "url": "./assets/images/media/ending/l-assault-lily-1.webp",
+            "caption": "보너스 종료 화면",
+            "width": 640,
+            "height": 289
+          },
+          {
+            "url": "./assets/images/media/ending/l-assault-lily-2.webp",
+            "caption": "AT 종료 화면 예 1",
+            "width": 640,
+            "height": 290
+          },
+          {
+            "url": "./assets/images/media/ending/l-assault-lily-3.webp",
+            "caption": "AT 종료 화면 예 2",
+            "width": 640,
+            "height": 283
+          },
+          {
+            "url": "./assets/images/media/ending/l-assault-lily-4.webp",
+            "caption": "나미짱 트로피",
+            "width": 640,
+            "height": 535
+          }
+        ]
+      },
+      {
+        "title": "특정 획득 매수 표시",
+        "tables": [
+          {
+            "caption": "획득 매수 시사",
+            "columns": [
+              "표시",
+              "시사"
+            ],
+            "rows": [
+              [
+                "246 OVER",
+                "짝수 설정 확정급"
+              ],
+              [
+                "456 OVER",
+                "설정4 이상 확정급"
+              ],
+              [
+                "555 OVER",
+                "설정5 이상 확정급"
+              ],
+              [
+                "666 OVER",
+                "설정6 확정급"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "보너스 종료 화면에는 설정 시사 패턴이 있고 AT 종료 화면은 사진 테두리 색에 주목하라고만 안내돼 있습니다. 화면별 의미는 아직 공개되지 않았습니다.",
+    "source": {
+      "title": "DMMぱちタウン",
+      "url": "https://p-town.dmm.com/machines/5147"
+    },
+    "checkedAt": "2026-12-09"
+  }
+}
