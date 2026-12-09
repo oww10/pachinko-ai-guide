@@ -51,6 +51,7 @@
   "slot": {
     "type": "스마트 슬롯 · 게임 수 관리형 AT(환상살해 러시)",
     "netIncrease": "AT 약 4.0매/G · 엔딩 중 약 7.0매/G",
+    "coinPriceYen": 4.1,
     "baseGames": "50매당 약 30.8G",
     "czEntry": "규정 G수 도달 (초전자포·액셀러레이터 합산)",
     "czBreakRate": "초전자포 찬스 약 52% · 액셀러레이터 찬스 약 80%",
@@ -172,6 +173,24 @@
         "설정별 AT·CZ",
         "AT 직격",
         "고확 이행률"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "家スロNAVI スマスロ コイン単価ランキング",
+      "url": "https://homeslotnavi.xsrv.jp/sumasurokointankarankingu/",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],

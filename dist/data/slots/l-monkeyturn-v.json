@@ -49,6 +49,7 @@
   "slot": {
     "type": "스마트 슬롯 · 시나리오 관리형 AT(SG 러시)",
     "netIncrease": "AT 약 2.5매/G · 아오시마 SG 약 4.0매/G",
+    "coinPriceYen": 3.1,
     "baseGames": "50매당 약 32G",
     "czEntry": "자료 없음 (설정별 CZ 확률 미공개)",
     "czBreakRate": "초발 챌린지 약 50% · 그랜드슬램 약 60%",
@@ -173,6 +174,24 @@
         "설정별 AT",
         "AT 직격",
         "라이벌 모드 설정차"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "家スロNAVI スマスロ コイン単価ランキング",
+      "url": "https://homeslotnavi.xsrv.jp/sumasurokointankarankingu/",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],

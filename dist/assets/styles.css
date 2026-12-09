@@ -215,6 +215,10 @@ nav { display: flex; align-items: center; gap: 22px; }
 .filter-group { display: flex; flex-wrap: wrap; gap: 8px; }
 #odds-filters { margin-top: 16px; }
 #odds-filters[hidden] { display: none; }
+#slot-filters { display: grid; gap: 10px; margin-top: 16px; }
+#slot-filters[hidden] { display: none; }
+.filter-caption { align-self: center; min-width: 62px; color: var(--muted); font-size: 12px; font-weight: 700; }
+#slot-filters small { color: var(--muted); font-size: 11px; }
 .filter-pill {
   min-width: 62px;
   height: 38px;

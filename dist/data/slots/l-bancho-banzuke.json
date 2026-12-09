@@ -46,6 +46,7 @@
   "slot": {
     "type": "스마트 슬롯 · 대결+보너스 AT(토도로키 찬스)",
     "netIncrease": "보너스 약 7.0매/G",
+    "coinPriceYen": 3.4,
     "baseGames": "50매당 약 32G",
     "czEntry": "설정1 CZ 합산 1/224.7",
     "czBreakRate": "챌린지 약 50%(설정1) · 배틀 약 72%",
@@ -143,6 +144,24 @@
       "checkedAt": "2026-12-09",
       "supports": [
         "기기 사진"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "ジャグラーズネット 解析",
+      "url": "https://jugglersnet.com/chumoku/bancho-banduke",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],

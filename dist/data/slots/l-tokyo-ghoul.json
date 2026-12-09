@@ -19,6 +19,7 @@
   "slot": {
     "type": "스마트 슬롯 · 차감 매수 관리형 AT",
     "netIncrease": "약 4.0매/G",
+    "coinPriceYen": 4.1,
     "baseGames": "50매당 약 31G",
     "czEntry": "1/262.6 (합산)",
     "czBreakRate": "약 50~75%",
@@ -455,6 +456,24 @@
       "url": "https://1geki.jp/slot/l_tokyoghoul/",
       "accessedAt": "2026-11-24",
       "supports": ["해석 정보(모드·스루·引き戻し)"]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "家スロNAVI スマスロ コイン単価ランキング",
+      "url": "https://homeslotnavi.xsrv.jp/sumasurokointankarankingu/",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
     }
   ],
   "notes": [

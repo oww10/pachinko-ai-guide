@@ -50,6 +50,7 @@
   "slot": {
     "type": "스마트 슬롯 · 보너스 경유 ST형",
     "netIncrease": "보너스 약 4.2매/G",
+    "coinPriceYen": 3.3,
     "baseGames": "50매당 약 31G",
     "czEntry": "1/213.6 (합산)",
     "czBreakRate": "삼가의 예 약 33% · 에이코의 시련 약 50% · 석병팔진 약 85%",
@@ -166,6 +167,24 @@
       "accessedAt": "2026-11-26",
       "supports": [
         "기기 사진"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "家スロNAVI スマスロ コイン単価ランキング",
+      "url": "https://homeslotnavi.xsrv.jp/sumasurokointankarankingu/",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],

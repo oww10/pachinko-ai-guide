@@ -51,6 +51,7 @@
   "slot": {
     "type": "스마트 슬롯 · 포인트 관리형 보너스 + 게임 수 관리형 AT(마기아 러시)",
     "netIncrease": "AT 약 2.6매/G",
+    "coinPriceYen": 3.2,
     "baseGames": "50매당 약 32.6G",
     "czEntry": "규정 포인트 도달 · 마기아 챌린지(스이카 계기)",
     "czBreakRate": "마기아 챌린지 기대 약 40%",
@@ -205,6 +206,24 @@
       "accessedAt": "2026-11-27",
       "supports": [
         "기기 사진"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "家スロNAVI スマスロ コイン単価ランキング",
+      "url": "https://homeslotnavi.xsrv.jp/sumasurokointankarankingu/",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],

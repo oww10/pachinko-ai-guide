@@ -50,6 +50,7 @@
   "slot": {
     "type": "스마트 슬롯 · 보너스 경유 ST형",
     "netIncrease": "보너스 약 3.4매/G · 상위 ST 약 7.1매/G",
+    "coinPriceYen": 3.5,
     "baseGames": "50매당 약 31G",
     "czEntry": "자료 없음 (설정별 CZ 확률 미공개)",
     "czBreakRate": "예스 맘 ST 기대 약 50%",
@@ -165,6 +166,24 @@
       "accessedAt": "2026-11-26",
       "supports": [
         "기기 사진"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "ちょんぼりすた 解析",
+      "url": "https://chonborista.com/slot/kyoraku-slot/267264/",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "ジャグラーズネット 解析",
+      "url": "https://jugglersnet.com/chumoku/gun-gale-online",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],

@@ -12,6 +12,31 @@ const ODDS_RANGES = [
   { id: "middle", label: "미들", min: 290, max: 349 },
   { id: "max", label: "MAX", min: 349, max: Infinity }
 ];
+// 슬롯 필터 두 줄: 순증(매/G, 일반 AT·보너스 기준)과 코인 단가(엔). min 이상 max 미만.
+const SLOT_FILTERS = [
+  {
+    key: "net",
+    title: "순증",
+    value: (machine) => Number(/약\s*([\d.]+)\s*매/.exec(machine.slot?.netIncrease || "")?.[1]) || null,
+    ranges: [
+      { id: "all", label: "전체" },
+      { id: "low", label: "저순증", hint: "3매 미만", min: 0, max: 3 },
+      { id: "mid", label: "중순증", hint: "3~5매", min: 3, max: 5 },
+      { id: "high", label: "고순증", hint: "5매 이상", min: 5, max: Infinity }
+    ]
+  },
+  {
+    key: "coin",
+    title: "코인 단가",
+    value: (machine) => machine.slot?.coinPriceYen ?? null,
+    ranges: [
+      { id: "all", label: "전체" },
+      { id: "mild", label: "마일드", hint: "3.2엔 이하", min: 0, max: 3.3 },
+      { id: "standard", label: "표준", hint: "3.3~3.6엔", min: 3.3, max: 3.7 },
+      { id: "rough", label: "거침", hint: "3.7엔 이상", min: 3.7, max: Infinity }
+    ]
+  }
+];
 
 const state = {
   machines: [],
@@ -20,6 +45,8 @@ const state = {
   year: "all",
   status: "all",
   odds: "all",
+  net: "all",
+  coin: "all",
   expanded: new Set(),
   aiBusy: false,
   lastAIRequestAt: 0
@@ -35,6 +62,7 @@ const elements = {
   categoryFilters: document.querySelector("#category-filters"),
   yearFilters: document.querySelector("#year-filters"),
   oddsFilters: document.querySelector("#odds-filters"),
+  slotFilters: document.querySelector("#slot-filters"),
   statusFilter: document.querySelector("#status-filter"),
   machineDialog: document.querySelector("#machine-dialog"),
   dialogContent: document.querySelector("#dialog-content"),
@@ -105,6 +133,15 @@ function hitDenominator(machine) {
   return Number(String(symbolHit ?? base ?? "").split("1/")[1]?.replaceAll(",", "")) || null;
 }
 
+function matchesSlotFilters(machine) {
+  return SLOT_FILTERS.every(({ key, value, ranges }) => {
+    if (state[key] === "all") return true;
+    const { min, max } = ranges.find((range) => range.id === state[key]);
+    const number = value(machine);
+    return number !== null && number >= min && number < max;
+  });
+}
+
 function matchesOdds(machine) {
   if (state.odds === "all") return true;
   const { min, max } = ODDS_RANGES.find((range) => range.id === state.odds);
@@ -119,7 +156,7 @@ function currentResults() {
     const matchesCategory = state.category === "all" || machine.machineType === state.category;
     const matchesYear = state.year === "all" || machine.releaseDate.startsWith(state.year);
     const matchesStatus = state.status === "all" || machine.verification.status === state.status;
-    return matchesQuery && matchesCategory && matchesYear && matchesStatus && matchesOdds(machine);
+    return matchesQuery && matchesCategory && matchesYear && matchesStatus && matchesOdds(machine) && matchesSlotFilters(machine);
   });
 }
 
@@ -140,6 +177,21 @@ function renderYearFilters() {
       type="button" data-year="${escapeHtml(year)}" aria-pressed="${year === state.year}">
       ${year === "all" ? "전체" : escapeHtml(year)}
     </button>
+  `).join("");
+}
+
+function renderSlotFilters() {
+  elements.slotFilters.hidden = state.category !== "slot";
+  elements.slotFilters.innerHTML = SLOT_FILTERS.map(({ key, title, ranges }) => `
+    <div class="filter-group" role="group" aria-label="${title}">
+      <span class="filter-caption">${title}</span>
+      ${ranges.map(({ id, label, hint }) => `
+        <button class="filter-pill ${id === state[key] ? "is-active" : ""}"
+          type="button" data-slot-filter="${key}" data-value="${id}" aria-pressed="${id === state[key]}">
+          ${label}${hint ? ` <small>${hint}</small>` : ""}
+        </button>
+      `).join("")}
+    </div>
   `).join("");
 }
 
@@ -354,11 +406,14 @@ function resetFilters() {
   state.year = "all";
   state.status = "all";
   state.odds = "all";
+  state.net = "all";
+  state.coin = "all";
   elements.search.value = "";
   elements.statusFilter.value = "all";
   renderCategoryFilters();
   renderYearFilters();
   renderOddsFilters();
+  renderSlotFilters();
   renderMachines();
 }
 
@@ -382,6 +437,7 @@ function detailSpecs(machine) {
       ["구분", machine.slot?.type],
       ["순증", machine.slot?.netIncrease],
       ["베이스", machine.slot?.baseGames],
+      ["코인 단가", machine.slot?.coinPriceYen ? `약 ${machine.slot.coinPriceYen.toFixed(1)}엔` : null],
       [`${costBasis(machine).label}까지 투자 (설정${lowestCostSetting(machine)?.setting ?? 1}·80%·천장 미반영)`, costText(investCostYen(machine, lowestCostSetting(machine)))],
       [`${costBasis(machine).label}까지 투자 (설정6·80%·천장 미반영)`, costText(investCostYen(machine, machine.settings?.[machine.settings.length - 1]))],
       [`CZ 확률 (설정${lowestSetting(machine)?.setting ?? 1})`, machine.slot?.czEntry],
@@ -1197,9 +1253,21 @@ elements.categoryFilters.addEventListener("click", (event) => {
   if (!button) return;
   state.category = button.dataset.category;
   if (state.category !== "pachinko") state.odds = "all";
+  if (state.category !== "slot") Object.assign(state, { net: "all", coin: "all" });
   renderCategoryFilters();
   renderOddsFilters();
+  renderSlotFilters();
   renderMachines();
+});
+
+elements.slotFilters.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-slot-filter]");
+  if (!button) return;
+  const { slotFilter, value } = button.dataset;
+  state[slotFilter] = value;
+  renderSlotFilters();
+  renderMachines();
+  elements.slotFilters.querySelector(`[data-slot-filter="${slotFilter}"][data-value="${value}"]`)?.focus();
 });
 
 elements.oddsFilters.addEventListener("click", (event) => {

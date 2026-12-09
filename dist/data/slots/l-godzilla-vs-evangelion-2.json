@@ -18,6 +18,7 @@
   "slot": {
     "type": "스마트 슬롯 · 보너스 경유 게임 수 추가형 AT",
     "netIncrease": "약 5.2매/G",
+    "coinPriceYen": 3.7,
     "baseGames": "50매당 약 30G",
     "czBreakRate": "약 50%",
     "initialATCoins": "50G 이상",
@@ -458,6 +459,24 @@
       "url": "https://1geki.jp/slot/l_goji_eva2/",
       "accessedAt": "2026-11-24",
       "supports": ["해석 정보(모드·스루·引き戻し)"]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "家スロNAVI スマスロ コイン単価ランキング",
+      "url": "https://homeslotnavi.xsrv.jp/sumasurokointankarankingu/",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
     }
   ],
   "notes": [

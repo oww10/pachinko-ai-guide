@@ -51,6 +51,7 @@
   "slot": {
     "type": "스마트 슬롯 · 의사 보너스 연속형(BIG·슈퍼 BIG·REG)",
     "netIncrease": "보너스 약 9.0매/G",
+    "coinPriceYen": 4.2,
     "baseGames": "50매당 약 31.0G (설정1)",
     "czEntry": "챈스메 규정 회수·G수 소화 (CZ 확률 미공개)",
     "czBreakRate": "보너스 기대 약 58%",
@@ -180,6 +181,24 @@
       "supports": [
         "기기 사진",
         "型式·導入일"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "マメスロ スマスロのコイン単価まとめ",
+      "url": "https://slomame.com/archives/3186",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
+      ]
+    },
+    {
+      "type": "secondary",
+      "title": "家スロNAVI スマスロ コイン単価ランキング",
+      "url": "https://homeslotnavi.xsrv.jp/sumasurokointankarankingu/",
+      "accessedAt": "2026-12-09",
+      "supports": [
+        "코인 단가"
       ]
     }
   ],
